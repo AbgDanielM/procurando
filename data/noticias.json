@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El recurso de nulidad laboral en perspectiva garantista. A propósito del libro de Eduardo González Lara",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/el-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez-PNsfpeLriZjt54cmUbMBmB3hnnyOho.jpg"
+  },
+  {
+   "titulo": "Organización de las Naciones Unidas",
+   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/organizacion-de-las-naciones-unidas",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Forganizacion-de-las-naciones-unidas-aEFYhhkiPZPsuhEf8OJt5xBPfoX6Cw.jpg"
+  },
+  {
+   "titulo": "La voluntad Jurídica",
+   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/la-voluntad-juridica",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-06%2Fpexels-7876052-msHOcn5hAanNu1LePfz9QoOlZ7fHQ3.jpg"
+  },
+  {
+   "titulo": "Declaración Universal de los Derechos Humanos",
+   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/declaracion-universal-de-los-derechos-humanos-2",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdeclaracion-universal-de-los-derechos-humanos-2-RrbOjU4mU9QCndQG8frGG5n5GWrpLN.png"
+  },
+  {
+   "titulo": "Bloque de Constitucionalidad",
+   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/bloque-de-constitucionalidad-2",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fbloque-de-constitucionalidad-2-16qNw9X0CB0aufn4NkiaUZaLlHUjsM.jpg"
+  },
+  {
    "titulo": "TC avala inhabilidad de funcionaria del Ministerio Público acogida a la suspensión condicional del procedimiento",
    "enlace": "https://www.diarioconstitucional.cl/judicial/tc-avala-inhabilidad-de-funcionaria-del-ministerio-publico-acogida-a-la-suspension-condicional-del",
    "fecha": "2026-11-28",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/ac-contra-ministro-rabat",
    "fecha": "2026-11-28",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-540813be-1795876661070-zzGNRL71lxQsqjG3QyqeH8yYHb3rN7.jpg"
-  },
-  {
-   "titulo": "¿Unidad punitiva o estatutos diferenciados? El debate sobre el pluralismo penal y la igualdad ante la ley en Chile.",
-   "enlace": "https://www.diarioconstitucional.cl/contrapunto/unidad-punitiva-o-estatutos-diferenciados-el-debate-sobre-el-pluralismo-penal-y-la-igualdad-ante-la-3",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-acfb4f78-1795872823818-UuJcCuvqHYlzBSXgbbEju9BKOH0h93.jpg"
-  },
-  {
-   "titulo": "Alerta legal: Nueva Ley de Protección de Datos Personales se posterga al 15 de octubre de 2027",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/alerta-legal-nueva-ley-de-proteccion-de-datos-personales-se-posterga-al-15-de-octubre-de-2027",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Falerta-legal-nueva-ley-de-proteccion-de-datos-personales-se-posterga-al-15-de-octubre-de-2027-Njy0RRQeG0wJdGG5i54RudO4stYcbv.jpg"
-  },
-  {
-   "titulo": "Los valores extranjeros, incluidos los ETF, se benefician del proyecto de ley de reforma de los mercados de capitales chilenos – “MK4”",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/los-valores-extranjeros-incluidos-los-etf-se-benefician-del-proyecto-de-ley-de-reforma-de-los",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-e4ba1143-1795872759299-B2DmBom025yGly28lXkhmkSwVxRt4L.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago resuelve que controversia por crédito sujeto a reorganización judicial debe resolverse ante la justicia ordinaria y no arbitral",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-resuelve-que-controversia-por-credito-sujeto-a-reorganizacion-judicial-debe",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-f945ecef-1795873676218-C4QHVk9MVZnHvd8JTFFo9ZXVqyCE19.jpg"
-  },
-  {
-   "titulo": "Destrabar la construcción",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/destrabar-la-construccion",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdestrabar-la-construccion-TUXYSOXaTcAdgCUOOibMQM4tSzqB4Z.jpg"
   }
  ]
 }
