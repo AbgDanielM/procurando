@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "TC avala inhabilidad de funcionaria del Ministerio Público acogida a la suspensión condicional del procedimiento",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/tc-avala-inhabilidad-de-funcionaria-del-ministerio-publico-acogida-a-la-suspension-condicional-del",
+   "fecha": "2026-11-28",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-avala-inhabilidad-de-funcionaria-del-ministerio-publico-acogida-a-la-suspension-condicional-del-oP7CBgZJY3DGovf60aI8fnrbKigdCm.jpg"
+  },
+  {
    "titulo": "El retardo en las inscripciones conservatorias tras la entrada en vigencia de la Ley N.º 21.772",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-retardo-en-las-inscripciones-conservatorias-tras-la-entrada-en-vigencia-de-la-ley-no-21772",
    "fecha": "2026-11-28",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/opinion/destrabar-la-construccion",
    "fecha": "2026-11-28",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdestrabar-la-construccion-TUXYSOXaTcAdgCUOOibMQM4tSzqB4Z.jpg"
-  },
-  {
-   "titulo": "Tribunal Constitucional avala reforma al sistema político, pero excluye del control preventivo las normas sobre comités parlamentarios",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-reforma-al-sistema-politico-pero-excluye-del-control-preventivo-las",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-reforma-al-sistema-politico-pero-excluye-del-control-preventivo-las-2KNwRxZpuAXqj1kWRWjlAdFavFIlru.jpg"
   }
  ]
 }
