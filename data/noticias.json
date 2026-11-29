@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El Prosumo: ¿Cuándo dejaremos de pagar por trabajar gratis?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-prosumo-cuando-dejaremos-de-pagar-por-trabajar-gratis",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-9b32170b-1795993684849-gQSp5ui4a5ED8EgFy4mUwIuY6RD3eJ.jpg"
+  },
+  {
    "titulo": "Berríos Palavecino Abogados realizó la preinauguración de sus nuevas oficinas en Las Condes",
    "enlace": "https://www.diarioconstitucional.cl/firma-legal/berrios-palavecino-abogados-realizo-la-preinauguracion-de-sus-nuevas-oficinas-en-las-condes",
    "fecha": "2026-11-29",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/noruega-anula-permisos-petroleros-por-omitir-emisiones-en-la-evaluacion",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-5851559-NVFpc8sL2mt6jqIpScKK7pktTBVhnn.jpg"
-  },
-  {
-   "titulo": "Corte de Antofagasta avala negativa de libertad condicional a condenado por receptación de vehículo motorizado",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo-KWXIDxAkNmdQAPo27xL9bYc6EN019S.jpg"
   }
  ]
 }
