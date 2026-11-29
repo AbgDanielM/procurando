@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contraloría aclara que beneficios para deudores del CAE pueden otorgarse de manera independiente",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-aclara-que-beneficios-para-deudores-del-cae-pueden-otorgarse-de-manera-independiente",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-0dc8c405-1795901423546-VFuExfqTP5BDkRTSd4NURnuxVo061D.jpg"
+  },
+  {
+   "titulo": "El juicio político en paraguay: una mutación hacia un “voto de desconfianza”, por Jorge Alejandro Melgarejo Raggini",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/el-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro-irWplT9t9N3vnJKgnRdjh0XkzPU3b4.webp"
+  },
+  {
+   "titulo": "Iniciativa busca eliminar exigencia de orden médica para exámenes de detección del virus del papiloma humano",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/iniciativa-busca-eliminar-exigencia-de-orden-medica-para-examenes-de-deteccion-del-virus-del",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Finiciativa-busca-eliminar-exigencia-de-orden-medica-para-examenes-de-deteccion-del-virus-del-4Y0spZDtOZH1m1gGcwafkzsLyvoz1V.jpg"
+  },
+  {
+   "titulo": "Noruega anula permisos petroleros por omitir emisiones en la evaluación",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/noruega-anula-permisos-petroleros-por-omitir-emisiones-en-la-evaluacion",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-5851559-NVFpc8sL2mt6jqIpScKK7pktTBVhnn.jpg"
+  },
+  {
    "titulo": "Corte de Antofagasta avala negativa de libertad condicional a condenado por receptación de vehículo motorizado",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo",
    "fecha": "2026-11-29",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/opinion/el-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez",
    "fecha": "2026-11-28",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez-PNsfpeLriZjt54cmUbMBmB3hnnyOho.jpg"
-  },
-  {
-   "titulo": "Organización de las Naciones Unidas",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/organizacion-de-las-naciones-unidas",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Forganizacion-de-las-naciones-unidas-aEFYhhkiPZPsuhEf8OJt5xBPfoX6Cw.jpg"
-  },
-  {
-   "titulo": "La voluntad Jurídica",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/la-voluntad-juridica",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-06%2Fpexels-7876052-msHOcn5hAanNu1LePfz9QoOlZ7fHQ3.jpg"
-  },
-  {
-   "titulo": "Declaración Universal de los Derechos Humanos",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/declaracion-universal-de-los-derechos-humanos-2",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdeclaracion-universal-de-los-derechos-humanos-2-RrbOjU4mU9QCndQG8frGG5n5GWrpLN.png"
-  },
-  {
-   "titulo": "Bloque de Constitucionalidad",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/bloque-de-constitucionalidad-2",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fbloque-de-constitucionalidad-2-16qNw9X0CB0aufn4NkiaUZaLlHUjsM.jpg"
   }
  ]
 }
