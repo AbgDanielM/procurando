@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Antofagasta avala negativa de libertad condicional a condenado por receptación de vehículo motorizado",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo-KWXIDxAkNmdQAPo27xL9bYc6EN019S.jpg"
+  },
+  {
+   "titulo": "Corte Suprema mantiene condena por robo a botillería pese a ausencia de la víctima en juicio oral",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral-oajB637EcSJRTZPBOu4aLfrKYLtl8e.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago mantiene condenas de hasta trece años de presidio por homicidio de mujer en Cerrillos pese a deficiencias investigativas",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en-NL0EMfGhaqfZG9gUz0zTocYderCx5q.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca prohibir sustancias químicas peligrosas en productos plásticos y establece multas de hasta 1.000 UTA",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/proyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece-7yPBZouhhI4LpK3PCslUeDv1oqaHQb.jpg"
+  },
+  {
    "titulo": "CIJ admite que un Estado no afectado reclame reparación por genocidio",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-admite-que-un-estado-no-afectado-reclame-reparacion-por-genocidio",
    "fecha": "2026-11-29",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/educacion-civica/bloque-de-constitucionalidad-2",
    "fecha": "2026-11-28",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fbloque-de-constitucionalidad-2-16qNw9X0CB0aufn4NkiaUZaLlHUjsM.jpg"
-  },
-  {
-   "titulo": "TC avala inhabilidad de funcionaria del Ministerio Público acogida a la suspensión condicional del procedimiento",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/tc-avala-inhabilidad-de-funcionaria-del-ministerio-publico-acogida-a-la-suspension-condicional-del",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-avala-inhabilidad-de-funcionaria-del-ministerio-publico-acogida-a-la-suspension-condicional-del-oP7CBgZJY3DGovf60aI8fnrbKigdCm.jpg"
-  },
-  {
-   "titulo": "El retardo en las inscripciones conservatorias tras la entrada en vigencia de la Ley N.º 21.772",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-retardo-en-las-inscripciones-conservatorias-tras-la-entrada-en-vigencia-de-la-ley-no-21772",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-af2fdcb8-1795883247069-8G7TF4FL9UuxtmyrQFeaCBBLsEHQeE.jpg"
-  },
-  {
-   "titulo": "¿Puede un SERVIU comprar un inmueble sin escritura pública?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/puede-un-serviu-comprar-un-inmueble-sin-escritura-publica",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-08%2Fpexels-8482519-jPpORR24JiL371usHXtSBhYabVUv2M.jpg"
-  },
-  {
-   "titulo": "Se publica ley que posterga la entrada en vigencia de la Ley de Protección de Datos Personales al 15 de octubre de 2027 y amplía el consejo directivo de la agencia",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/se-publica-ley-que-posterga-la-entrada-en-vigencia-de-la-ley-de-proteccion-de-datos-personales-al-15",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fse-publica-ley-que-posterga-la-entrada-en-vigencia-de-la-ley-de-proteccion-de-datos-personales-al-15-eHwVMbUdL0nkJsDvkQNHlhC8hUvTtH.jpg"
   }
  ]
 }
