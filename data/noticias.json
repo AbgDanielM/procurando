@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corporación Municipal de Castro recurre al TC para impugnar cobro de facturas por servicios que afirma no haber recibido",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/corporacion-municipal-de-castro-recurre-al-tc-para-impugnar-cobro-de-facturas-por-servicios-que",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorporacion-municipal-de-castro-recurre-al-tc-para-impugnar-cobro-de-facturas-por-servicios-que-YTXScVn87WtAelrtxLJKeCuaLOULIJ.jpg"
+  },
+  {
+   "titulo": "Alemania proyecta castigar el acoso verbal callejero sin contacto físico",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/alemania-proyecta-castigar-el-acoso-verbal-callejero-sin-contacto-fisico",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-43e7635e-1795930281923-EruOk5t2ZnVfPbWkeMkRW1GBwsJLH9.jpg"
+  },
+  {
+   "titulo": "Corte de Concepción confirma multa a empresa de seguridad por aplicar jornada excepcional en faena no autorizada",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-confirma-multa-a-empresa-de-seguridad-por-aplicar-jornada-excepcional-en-faena",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-concepcion-confirma-multa-a-empresa-de-seguridad-por-aplicar-jornada-excepcional-en-faena-V6UEUoPGlawQKIjlMImzSYZ1bt18KT.jpg"
+  },
+  {
    "titulo": "Contraloría aclara que beneficios para deudores del CAE pueden otorgarse de manera independiente",
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-aclara-que-beneficios-para-deudores-del-cae-pueden-otorgarse-de-manera-independiente",
    "fecha": "2026-11-29",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-admite-que-un-estado-no-afectado-reclame-reparacion-por-genocidio",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-6735f8f7-1795929601255-WvLPSIIBllpbC9diROwS9tR79On55E.jpg"
-  },
-  {
-   "titulo": "Corte Suprema de Estados Unidos evaluará si confiscar avión por cerveza viola la Octava Enmienda",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-de-estados-unidos-evaluara-si-confiscar-avion-por-cerveza-viola-la-octava-enmienda",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-972257ed-1795929364603-JA0b8buF72ZblsOcrLGLIRhlW7fgFl.jpg"
-  },
-  {
-   "titulo": "TEDH admite devoluciones de migrantes solo en casos excepcionales",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tedh-admite-devoluciones-de-migrantes-solo-en-casos-excepcionales",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-6e101bb4-1795929230794-ghKZjiwChy1WvKLDLyVO8kb8WEKWEd.jpg"
-  },
-  {
-   "titulo": "El recurso de nulidad laboral en perspectiva garantista. A propósito del libro de Eduardo González Lara",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/el-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez-PNsfpeLriZjt54cmUbMBmB3hnnyOho.jpg"
   }
  ]
 }
