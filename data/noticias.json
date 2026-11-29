@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "De la sobrevivencia a la garantía de los derechos fundamentales: Los desafíos pendientes de la prematurez en Chile",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/de-la-sobrevivencia-a-la-garantia-de-los-derechos-fundamentales-los-desafios-pendientes-de-la",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fde-la-sobrevivencia-a-la-garantia-de-los-derechos-fundamentales-los-desafios-pendientes-de-la-fe0q22LjgDYy6ELbJroNtrYuULzwCO.jpg"
+  },
+  {
    "titulo": "Paula Flores Zúñiga: ¿Hasta qué punto una pericia psicológica puede influir en una decisión judicial?",
    "enlace": "https://www.diarioconstitucional.cl/entrevistas/paula-flores-zuniga-hasta-que-punto-una-pericia-psicologica-puede-influir-en-una-decision-judicial",
    "fecha": "2026-11-29",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral-oajB637EcSJRTZPBOu4aLfrKYLtl8e.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago mantiene condenas de hasta trece años de presidio por homicidio de mujer en Cerrillos pese a deficiencias investigativas",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en-NL0EMfGhaqfZG9gUz0zTocYderCx5q.jpg"
   }
  ]
 }
