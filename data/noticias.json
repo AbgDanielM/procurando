@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema revoca fallo que ordenaba financiar hospitalización psiquiátrica privada de adolescente con riesgo suicida",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-revoca-fallo-que-ordenaba-financiar-hospitalizacion-psiquiatrica-privada-de",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-revoca-fallo-que-ordenaba-financiar-hospitalizacion-psiquiatrica-privada-de-xxY3tw6AoafKsm2howbuqxbvscpwlf.jpg"
+  },
+  {
    "titulo": "Corporación Municipal de Castro recurre al TC para impugnar cobro de facturas por servicios que afirma no haber recibido",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/corporacion-municipal-de-castro-recurre-al-tc-para-impugnar-cobro-de-facturas-por-servicios-que",
    "fecha": "2026-11-29",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/proyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece-7yPBZouhhI4LpK3PCslUeDv1oqaHQb.jpg"
-  },
-  {
-   "titulo": "CIJ admite que un Estado no afectado reclame reparación por genocidio",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-admite-que-un-estado-no-afectado-reclame-reparacion-por-genocidio",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-6735f8f7-1795929601255-WvLPSIIBllpbC9diROwS9tR79On55E.jpg"
   }
  ]
 }
