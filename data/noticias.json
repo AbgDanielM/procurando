@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Berríos Palavecino Abogados realizó la preinauguración de sus nuevas oficinas en Las Condes",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/berrios-palavecino-abogados-realizo-la-preinauguracion-de-sus-nuevas-oficinas-en-las-condes",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-fdc8661d-1795971196573-fNTGTCI1tUgbksfQts62ekdTDhF5pe.jpg"
+  },
+  {
    "titulo": "De la sobrevivencia a la garantía de los derechos fundamentales: Los desafíos pendientes de la prematurez en Chile",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/de-la-sobrevivencia-a-la-garantia-de-los-derechos-fundamentales-los-desafios-pendientes-de-la",
    "fecha": "2026-11-29",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-antofagasta-avala-negativa-de-libertad-condicional-a-condenado-por-receptacion-de-vehiculo-KWXIDxAkNmdQAPo27xL9bYc6EN019S.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene condena por robo a botillería pese a ausencia de la víctima en juicio oral",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-condena-por-robo-a-botilleria-pese-a-ausencia-de-la-victima-en-juicio-oral-oajB637EcSJRTZPBOu4aLfrKYLtl8e.jpg"
   }
  ]
 }
