@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "CIJ admite que un Estado no afectado reclame reparación por genocidio",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-admite-que-un-estado-no-afectado-reclame-reparacion-por-genocidio",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-6735f8f7-1795929601255-WvLPSIIBllpbC9diROwS9tR79On55E.jpg"
+  },
+  {
+   "titulo": "Corte Suprema de Estados Unidos evaluará si confiscar avión por cerveza viola la Octava Enmienda",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-de-estados-unidos-evaluara-si-confiscar-avion-por-cerveza-viola-la-octava-enmienda",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-972257ed-1795929364603-JA0b8buF72ZblsOcrLGLIRhlW7fgFl.jpg"
+  },
+  {
+   "titulo": "TEDH admite devoluciones de migrantes solo en casos excepcionales",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tedh-admite-devoluciones-de-migrantes-solo-en-casos-excepcionales",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-6e101bb4-1795929230794-ghKZjiwChy1WvKLDLyVO8kb8WEKWEd.jpg"
+  },
+  {
    "titulo": "El recurso de nulidad laboral en perspectiva garantista. A propósito del libro de Eduardo González Lara",
    "enlace": "https://www.diarioconstitucional.cl/opinion/el-recurso-de-nulidad-laboral-en-perspectiva-garantista-a-proposito-del-libro-de-eduardo-gonzalez",
    "fecha": "2026-11-28",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/se-publica-ley-que-posterga-la-entrada-en-vigencia-de-la-ley-de-proteccion-de-datos-personales-al-15",
    "fecha": "2026-11-28",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fse-publica-ley-que-posterga-la-entrada-en-vigencia-de-la-ley-de-proteccion-de-datos-personales-al-15-eHwVMbUdL0nkJsDvkQNHlhC8hUvTtH.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma que municipio deberá restituir terreno particular donde funciona una estación médica rural",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-que-municipio-debera-restituir-terreno-particular-donde-funciona-una-estacion",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-que-municipio-debera-restituir-terreno-particular-donde-funciona-una-estacion-I7Zud10jt5iVlgbe10lxW5ANPmfoPW.jpg"
-  },
-  {
-   "titulo": "Justicia colombiana insta al gobierno a incluir garantías de acceso a medicamentos en Plan Nacional de Desarrollo",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-colombiana-insta-al-gobierno-a-incluir-garantias-de-acceso-a-medicamentos-en-plan-nacional",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-colombiana-insta-al-gobierno-a-incluir-garantias-de-acceso-a-medicamentos-en-plan-nacional-4nSCAzhofsD4XpY5Mlgzg0nb5Vw2TH.jpg"
-  },
-  {
-   "titulo": "AC contra ministro Rabat",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/ac-contra-ministro-rabat",
-   "fecha": "2026-11-28",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-540813be-1795876661070-zzGNRL71lxQsqjG3QyqeH8yYHb3rN7.jpg"
   }
  ]
 }
