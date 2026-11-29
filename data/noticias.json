@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Paula Flores Zúñiga: ¿Hasta qué punto una pericia psicológica puede influir en una decisión judicial?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/paula-flores-zuniga-hasta-que-punto-una-pericia-psicologica-puede-influir-en-una-decision-judicial",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fpaula-flores-zuniga-hasta-que-punto-una-pericia-psicologica-puede-influir-en-una-decision-judicial-vlq2L84O7HhXV5rTVqKc8sK2S8Sth3.jpg"
+  },
+  {
    "titulo": "Corte Suprema revoca fallo que ordenaba financiar hospitalización psiquiátrica privada de adolescente con riesgo suicida",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-revoca-fallo-que-ordenaba-financiar-hospitalizacion-psiquiatrica-privada-de",
    "fecha": "2026-11-29",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-mantiene-condenas-de-hasta-trece-anos-de-presidio-por-homicidio-de-mujer-en-NL0EMfGhaqfZG9gUz0zTocYderCx5q.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley busca prohibir sustancias químicas peligrosas en productos plásticos y establece multas de hasta 1.000 UTA",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-prohibir-sustancias-quimicas-peligrosas-en-productos-plasticos-y-establece-7yPBZouhhI4LpK3PCslUeDv1oqaHQb.jpg"
   }
  ]
 }
