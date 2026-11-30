@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Tribunal Constitucional avala restricciones a la casación en la forma en juicios especiales de arrendamiento",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-restricciones-a-la-casacion-en-la-forma-en-juicios-especiales-de",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-restricciones-a-la-casacion-en-la-forma-en-juicios-especiales-de-PF5kW7PoN4yNuJdwhX690UJ8E8XtBI.jpg"
+  },
+  {
+   "titulo": "Entel debe restituir descuento del seguro de cesantía a trabajador despedido injustificadamente por necesidades de la empresa",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/entel-debe-restituir-descuento-del-seguro-de-cesantia-a-trabajador-despedido-injustificadamente-por",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fentel-debe-restituir-descuento-del-seguro-de-cesantia-a-trabajador-despedido-injustificadamente-por-NqWunudTO6TqymDTTbDjxdhF6FkIhu.jpg"
+  },
+  {
+   "titulo": "Corte de Copiapó acoge amparo y declara prescrita acción penal por hechos de marzo de 2020",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020-uO8rJLI9YMRz10WcP6DXyhRM0TZCSQ.jpg"
+  },
+  {
    "titulo": "Corte Suprema rechaza recurso de exfuncionarios de Carabineros que buscaban hacer cumplir dictamen de Contraloría",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-exfuncionarios-de-carabineros-que-buscaban-hacer-cumplir-dictamen",
    "fecha": "2026-11-30",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de-oSnMplNWrCr960IHjhU5DVBlvXyqoa.jpg"
-  },
-  {
-   "titulo": "Corte de Copiapó rechaza nulidad de Fiscalía y mantiene absolución por amenazas en contexto de violencia intrafamiliar",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-copiapo-rechaza-nulidad-de-fiscalia-y-mantiene-absolucion-por-amenazas-en-contexto-de",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-rechaza-nulidad-de-fiscalia-y-mantiene-absolucion-por-amenazas-en-contexto-de-VRROuzyqGxJ0hw8zHCF26xYLRuQpWq.jpg"
-  },
-  {
-   "titulo": "Diagnosticar para fortalecer la orgánica procesal laboral",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/diagnosticar-para-fortalecer-la-organica-procesal-laboral",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdiagnosticar-para-fortalecer-la-organica-procesal-laboral-85e6awtyqUggUZZ3uxqwV7q5X6a47s.jpg"
-  },
-  {
-   "titulo": "El Prosumo: ¿Cuándo dejaremos de pagar por trabajar gratis?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-prosumo-cuando-dejaremos-de-pagar-por-trabajar-gratis",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-9b32170b-1795993684849-gQSp5ui4a5ED8EgFy4mUwIuY6RD3eJ.jpg"
   }
  ]
 }
