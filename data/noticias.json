@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Suplementos alimenticios, qué exige la ley chilena para venderlos",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/suplementos-alimenticios-que-exige-la-ley-chilena-para-venderlos",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsuplementos-alimenticios-que-exige-la-ley-chilena-para-venderlos-iFY0pjZtEfSJMkExMhMM8RSsHWCKVR.jpg"
+  },
+  {
    "titulo": "Divorcio unilateral y cláusula de dureza: ¿puede divorciarse quien no paga la pensión?, por María Graciela Astorga",
    "enlace": "https://www.diarioconstitucional.cl/judicial/divorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria",
    "fecha": "2026-11-30",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-de-funcionario-de-rengo-porque-contraloria-ya-habia-dejado-sin",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fia-alta-1795994237576-FE3ziKZWbhCeI62vLQWVL2ZjGSBgU1.png"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de funcionario de Carabineros que buscaba acumular días de feriado pendientes",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2-qXhjton5hxegbIX1LBwFKejmITEuoU.jpg"
   }
  ]
 }
