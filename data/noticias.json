@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Divorcio unilateral y cláusula de dureza: ¿puede divorciarse quien no paga la pensión?, por María Graciela Astorga",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/divorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdivorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria-bDvoqwxH3kKJR9TxcdFTKCXxPRc64t.jpg"
+  },
+  {
    "titulo": "Tribunal Constitucional avala restricciones a la casación en la forma en juicios especiales de arrendamiento",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-restricciones-a-la-casacion-en-la-forma-en-juicios-especiales-de",
    "fecha": "2026-11-30",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2-qXhjton5hxegbIX1LBwFKejmITEuoU.jpg"
-  },
-  {
-   "titulo": "Corte de Copiapó deja sin efecto rechazo de residencia y orden de abandono por falta de fundamentación",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de-oSnMplNWrCr960IHjhU5DVBlvXyqoa.jpg"
   }
  ]
 }
