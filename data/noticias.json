@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Talca invalida resolución que puso término a sumario contra funcionaria municipal por falta de competencia de quien la suscribió.",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-invalida-resolucion-que-puso-termino-a-sumario-contra-funcionaria-municipal-por-falta",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-talca-invalida-resolucion-que-puso-termino-a-sumario-contra-funcionaria-municipal-por-falta-gQSquGiAjVyMgPiVnuXaIoSjRdx7Vi.jpg"
+  },
+  {
+   "titulo": "Libro de Sebastián Bozzo entrega herramientas para proteger los datos personales y ejercer los derechos digitales",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/libro-de-sebastian-bozzo-entrega-herramientas-para-proteger-los-datos-personales-y-ejercer-los",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Flibro-de-sebastian-bozzo-entrega-herramientas-para-proteger-los-datos-personales-y-ejercer-los-C51VMgZdfhywA5Ugs1zZbu8qvjJ8fX.jpg"
+  },
+  {
    "titulo": "Presentan reforma constitucional que busca autorizar un cuarto retiro del 10% de los fondos previsionales",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/presentan-reforma-constitucional-que-busca-autorizar-un-cuarto-retiro-del-10-por-ciento-de-los",
    "fecha": "2026-11-30",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/diputados-buscan-agravar-penas-por-administracion-desleal-de-empresas-estatales-tras-irregularidades",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdiputados-buscan-agravar-penas-por-administracion-desleal-de-empresas-estatales-tras-irregularidades-J9JBEvPCuxMiQ8LE8lxEuTs83akCHC.jpg"
-  },
-  {
-   "titulo": "Tribunal Constitucional avala facultad del SII para interrumpir la prescripción tributaria mediante notificación administrativa",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-facultad-del-sii-para-interrumpir-la-prescripcion-tributaria-mediante",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-facultad-del-sii-para-interrumpir-la-prescripcion-tributaria-mediante-aWyLh8TICKgPcWIVgdcAuQXAd8lJIW.jpg"
-  },
-  {
-   "titulo": "Corte de Copiapó deja sin efecto apercibimiento que obligaba a imputados a desbloquear celulares mediante reconocimiento facial",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-deja-sin-efecto-apercibimiento-que-obligaba-a-imputados-a-desbloquear-celulares",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-deja-sin-efecto-apercibimiento-que-obligaba-a-imputados-a-desbloquear-celulares-gh627PFgbNWRX8rP29RFAEO0yWjotL.jpg"
   }
  ]
 }
