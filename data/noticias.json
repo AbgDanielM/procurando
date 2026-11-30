@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema rechaza protección de funcionario de Rengo porque Contraloría ya había dejado sin efecto su desvinculación",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-de-funcionario-de-rengo-porque-contraloria-ya-habia-dejado-sin",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fia-alta-1795994237576-FE3ziKZWbhCeI62vLQWVL2ZjGSBgU1.png"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de funcionario de Carabineros que buscaba acumular días de feriado pendientes",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-funcionario-de-carabineros-que-buscaba-acumular-dias-de-feriado-2-qXhjton5hxegbIX1LBwFKejmITEuoU.jpg"
+  },
+  {
+   "titulo": "Corte de Copiapó deja sin efecto rechazo de residencia y orden de abandono por falta de fundamentación",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-deja-sin-efecto-rechazo-de-residencia-y-orden-de-abandono-por-falta-de-oSnMplNWrCr960IHjhU5DVBlvXyqoa.jpg"
+  },
+  {
    "titulo": "Corte de Copiapó rechaza nulidad de Fiscalía y mantiene absolución por amenazas en contexto de violencia intrafamiliar",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-copiapo-rechaza-nulidad-de-fiscalia-y-mantiene-absolucion-por-amenazas-en-contexto-de",
    "fecha": "2026-11-30",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/alemania-proyecta-castigar-el-acoso-verbal-callejero-sin-contacto-fisico",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-43e7635e-1795930281923-EruOk5t2ZnVfPbWkeMkRW1GBwsJLH9.jpg"
-  },
-  {
-   "titulo": "Corte de Concepción confirma multa a empresa de seguridad por aplicar jornada excepcional en faena no autorizada",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-confirma-multa-a-empresa-de-seguridad-por-aplicar-jornada-excepcional-en-faena",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-concepcion-confirma-multa-a-empresa-de-seguridad-por-aplicar-jornada-excepcional-en-faena-V6UEUoPGlawQKIjlMImzSYZ1bt18KT.jpg"
-  },
-  {
-   "titulo": "Contraloría aclara que beneficios para deudores del CAE pueden otorgarse de manera independiente",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-aclara-que-beneficios-para-deudores-del-cae-pueden-otorgarse-de-manera-independiente",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-0dc8c405-1795901423546-VFuExfqTP5BDkRTSd4NURnuxVo061D.jpg"
-  },
-  {
-   "titulo": "El juicio político en paraguay: una mutación hacia un “voto de desconfianza”, por Jorge Alejandro Melgarejo Raggini",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/el-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro-irWplT9t9N3vnJKgnRdjh0XkzPU3b4.webp"
   }
  ]
 }
