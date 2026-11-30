@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema rechaza recurso que buscaba financiar medicamento de alto costo para niña con enfermedad de Morquio",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-que-buscaba-financiar-medicamento-de-alto-costo-para-nina-con",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-que-buscaba-financiar-medicamento-de-alto-costo-para-nina-con-BwPqvPvGihCCxc4wbauawyerzCB7WK.jpg"
+  },
+  {
+   "titulo": "¿Puede una universidad expulsar a estudiante por incumplir reiteradamente el reglamento?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/puede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fpuede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento-sclJLvhGoaipw1unhUgbdJ6Ki3mB2f.jpg"
+  },
+  {
+   "titulo": "@DiarioConstitucionalcl  Suscribirse Proyecto de ley busca endurecer penas e incorporar castración química  3  0  Compartir  Remix  Proyecto de ley busca endurecer penas e incorporar castración química",
+   "enlace": "https://www.diarioconstitucional.cl/videos/diarioconstitucionalcl-suscribirse-proyecto-de-ley-busca-endurecer-penas-e-incorporar-castracion",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fdiarioconstitucionalcl-suscribirse-proyecto-de-ley-busca-endurecer-penas-e-incorporar-castracion-zy0kwsFxjQPRucWxmqROj4GdDoXCYG.jpg"
+  },
+  {
    "titulo": "Corte de Talca invalida resolución que puso término a sumario contra funcionaria municipal por falta de competencia de quien la suscribió.",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-invalida-resolucion-que-puso-termino-a-sumario-contra-funcionaria-municipal-por-falta",
    "fecha": "2026-11-30",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020-uO8rJLI9YMRz10WcP6DXyhRM0TZCSQ.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de exfuncionarios de Carabineros que buscaban hacer cumplir dictamen de Contraloría",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-exfuncionarios-de-carabineros-que-buscaban-hacer-cumplir-dictamen",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-exfuncionarios-de-carabineros-que-buscaban-hacer-cumplir-dictamen-XIXlWIPxUDV2rQTQ0I80pQ7NsvzhTw.webp"
-  },
-  {
-   "titulo": "Corte Suprema establece que contratos de trabajadores contratados durante la pandemia no se transforman en indefinidos pese a sucesivas renovaciones",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-establece-que-contratos-de-trabajadores-contratados-durante-la-pandemia-no-se",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-establece-que-contratos-de-trabajadores-contratados-durante-la-pandemia-no-se-0bS3NVaUVZdCSIHVyoqUlSI53X0x71.jpg"
-  },
-  {
-   "titulo": "Diputados buscan agravar penas por administración desleal de empresas estatales tras irregularidades en Codelco",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/diputados-buscan-agravar-penas-por-administracion-desleal-de-empresas-estatales-tras-irregularidades",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdiputados-buscan-agravar-penas-por-administracion-desleal-de-empresas-estatales-tras-irregularidades-J9JBEvPCuxMiQ8LE8lxEuTs83akCHC.jpg"
   }
  ]
 }
