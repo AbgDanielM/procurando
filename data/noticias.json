@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Copiapó rechaza nulidad de Fiscalía y mantiene absolución por amenazas en contexto de violencia intrafamiliar",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-copiapo-rechaza-nulidad-de-fiscalia-y-mantiene-absolucion-por-amenazas-en-contexto-de",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-rechaza-nulidad-de-fiscalia-y-mantiene-absolucion-por-amenazas-en-contexto-de-VRROuzyqGxJ0hw8zHCF26xYLRuQpWq.jpg"
+  },
+  {
+   "titulo": "Diagnosticar para fortalecer la orgánica procesal laboral",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/diagnosticar-para-fortalecer-la-organica-procesal-laboral",
+   "fecha": "2026-11-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdiagnosticar-para-fortalecer-la-organica-procesal-laboral-85e6awtyqUggUZZ3uxqwV7q5X6a47s.jpg"
+  },
+  {
    "titulo": "El Prosumo: ¿Cuándo dejaremos de pagar por trabajar gratis?",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-prosumo-cuando-dejaremos-de-pagar-por-trabajar-gratis",
    "fecha": "2026-11-29",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/el-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro",
    "fecha": "2026-11-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-juicio-politico-en-paraguay-una-mutacion-hacia-un-voto-de-desconfianza-por-jorge-alejandro-irWplT9t9N3vnJKgnRdjh0XkzPU3b4.webp"
-  },
-  {
-   "titulo": "Iniciativa busca eliminar exigencia de orden médica para exámenes de detección del virus del papiloma humano",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/iniciativa-busca-eliminar-exigencia-de-orden-medica-para-examenes-de-deteccion-del-virus-del",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Finiciativa-busca-eliminar-exigencia-de-orden-medica-para-examenes-de-deteccion-del-virus-del-4Y0spZDtOZH1m1gGcwafkzsLyvoz1V.jpg"
-  },
-  {
-   "titulo": "Noruega anula permisos petroleros por omitir emisiones en la evaluación",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/noruega-anula-permisos-petroleros-por-omitir-emisiones-en-la-evaluacion",
-   "fecha": "2026-11-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-5851559-NVFpc8sL2mt6jqIpScKK7pktTBVhnn.jpg"
   }
  ]
 }
