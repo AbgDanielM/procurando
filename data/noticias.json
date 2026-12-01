@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante-paUWMe68NuG1TevcOBPpgeFRWde6SY.jpg"
+  },
+  {
+   "titulo": "Corte de Copiapó confirma que jefes de turno de empresa minera están sujetos a limitación de jornada laboral",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada-dhI2PSaxeSxHmaui9fmUItT0kFsjXq.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de unificación de kinesiólogo contratado a honorarios como agente público del SAG",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-rechaza-recurso-de-unificacion-de-kinesiologo-contratado-a-honorarios-como-agente",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-unificacion-de-kinesiologo-contratado-a-honorarios-como-agente-MzVeVQRX2GEvUb5CastwskA2tyh2bU.webp"
+  },
+  {
    "titulo": "Corte confirma multa de 350 UTM a clínica por exigir pagos anticipados en hospitalizaciones",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones",
    "fecha": "2026-12-01",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-niega-reconsiderar-traslado-de-patente-de-alcoholes-sin-uso",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-17546506-4YB8RvtvZdBYU4nVLq8pPFGaTqBr6R.jpg"
-  },
-  {
-   "titulo": "Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el salar de Surire",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7d46d319-1796090055683-KLQMvFviSRd7hnyAvwadYAkyMc27XP.avif"
-  },
-  {
-   "titulo": "Municipio acusa daños a estatua de Baquedano recién reinstalada y pide sanciones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/municipio-acusa-danos-a-estatua-de-baquedano-recien-reinstalada-y-pide-sanciones",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4b22e5c3-1796091423162-wgqEE0tWq0aAGZlsEVmC81xcHbwu6q.jpg"
-  },
-  {
-   "titulo": "En defensa del empleo y la función pública",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/en-defensa-del-empleo-y-la-funcion-publica",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fen-defensa-del-empleo-y-la-funcion-publica-4JXiEAj2SRU5WVOeAjMdCDpz1yMkfr.jpg"
   }
  ]
 }
