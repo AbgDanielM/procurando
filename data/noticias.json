@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Antofagasta ordena fijar audiencia para debatir solicitud de unificación de penas rechazada de plano",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-antofagasta-ordena-fijar-audiencia-para-debatir-solicitud-de-unificacion-de-penas-rechazada",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-49459b9d-1796161374202-qp5FMzTbjh6GPlAC0rXu6ixcda7WKd.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca limitar los traslados judiciales de internos y dar prioridad a los informes de Gendarmería",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-limitar-los-traslados-judiciales-de-internos-y-dar-prioridad-a-los-informes-de",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-limitar-los-traslados-judiciales-de-internos-y-dar-prioridad-a-los-informes-de-KDmADtkJ0ObX1SY8VBkh2ZNzxeBMiI.jpg"
+  },
+  {
+   "titulo": "Corte Suprema declara inadmisible recurso de casación en la forma por no reclamarse oportunamente el vicio procesal",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-declara-inadmisible-recurso-de-casacion-en-la-forma-por-no-reclamarse-oportunamente-el",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-inadmisible-recurso-de-casacion-en-la-forma-por-no-reclamarse-oportunamente-el-QgEw87WE909nkNH6RbHOqquLgaTLzU.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca aumentar las penas por secuestro y reducir de 24 a 8 horas el plazo para configurar su modalidad agravada",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-aumentar-las-penas-por-secuestro-y-reducir-de-24-a-8-horas-el-plazo-para",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-aumentar-las-penas-por-secuestro-y-reducir-de-24-a-8-horas-el-plazo-para-FOFdktGh6Xum5FqlBFX63QXDBEJ4QJ.jpg"
+  },
+  {
+   "titulo": "Brasil: Misoginia, la ley sanciona la ofensa, pero no la violencia, por Ana Carolina Lopes Olsen y Camila Salmoria",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/brasil-misoginia-la-ley-sanciona-la-ofensa-pero-no-la-violencia-por-ana-carolina-lopes-olsen-y",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f050877c-1796155185670-Zhl6RuZdSpf7XTx334Wwzl1dHtnWrI.webp"
+  },
+  {
    "titulo": "Condenan a cinco años de presidio a hombre hallado con más de 17 kilos de marihuana en Independencia",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-de-presidio-a-hombre-hallado-con-mas-de-17-kilos-de-marihuana-en-independencia",
    "fecha": "2026-12-01",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones-CYfn2snyHWzilOUJrdRzp1BDpp8r0M.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago confirma clausura de clínica odontológica por funcionar sin patente municipal",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-clausura-de-clinica-odontologica-por-funcionar-sin-patente-municipal",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-clausura-de-clinica-odontologica-por-funcionar-sin-patente-municipal-QyWjkkY3fserDkq9YUI7H9IKDgA1mp.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula sanción a colegio por incumplimientos durante huelga legal de sus trabajadores",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-sancion-a-colegio-por-incumplimientos-durante-huelga-legal-de-sus-trabajadores",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-anula-sancion-a-colegio-por-incumplimientos-durante-huelga-legal-de-sus-trabajadores-sFQeyCIDXgZ6iFtftxxygZtJVAECPu.jpg"
-  },
-  {
-   "titulo": "Corte Suprema condena al Fisco por pagar facturas a una empresa que ya había cedido los créditos",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-condena-al-fisco-por-pagar-facturas-a-una-empresa-que-ya-habia-cedido-los-creditos",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-condena-al-fisco-por-pagar-facturas-a-una-empresa-que-ya-habia-cedido-los-creditos-JDSmfvHd0FBNn1fzpYf9mTVy0l1GYN.jpg"
-  },
-  {
-   "titulo": "Gobierno propone eliminar requisito de escolaridad para obtener licencia de conducir y ampliar plazos de renovación",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/gobierno-propone-eliminar-requisito-de-escolaridad-para-obtener-licencia-de-conducir-y-ampliar",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-847aeb7a-1796094222482-UwA8MLbfNjLvfXj6zEchS1SrUBD3rJ.jpg"
-  },
-  {
-   "titulo": "Proponen exhibir fotografías de prófugos condenados por delitos sexuales en baños de establecimientos comerciales",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-exhibir-fotografias-de-profugos-condenados-por-delitos-sexuales-en-banos-de",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43e6fe35-1796092891122-BiFIQlkwgtoUB0SU8KqvUO91FyIDal.jpg"
   }
  ]
 }
