@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Condenan a cinco años de presidio a hombre hallado con más de 17 kilos de marihuana en Independencia",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-de-presidio-a-hombre-hallado-con-mas-de-17-kilos-de-marihuana-en-independencia",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a6fb2ef0-1796147265322-nlQAeuHG081SJYrDaDCHiOid7digi9.jpg"
+  },
+  {
+   "titulo": "Condenan a 541 días de presidio efectivo a hombre que golpeó en el rostro a carabinero que intentaba detener a su pareja",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-541-dias-de-presidio-efectivo-a-hombre-que-golpeo-en-el-rostro-a-carabinero-que-intentaba",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ea6224fc-1796146958280-X2lGiJd6cIP0VdKGImpjkdk5Oqhny0.jpg"
+  },
+  {
+   "titulo": "Corte Suprema revisará si asilados pierden derecho a green card",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-revisara-si-asilados-pierden-derecho-a-green-card",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-16151394-W96MqxM9FtRbPNajesSYLGwaubgWXj.jpg"
+  },
+  {
    "titulo": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
    "fecha": "2026-12-01",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-exhibir-fotografias-de-profugos-condenados-por-delitos-sexuales-en-banos-de",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43e6fe35-1796092891122-BiFIQlkwgtoUB0SU8KqvUO91FyIDal.jpg"
-  },
-  {
-   "titulo": "Un sistema de más de 140 normas despoja a las afganas de derechos básicos desde 2021",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/un-sistema-de-mas-de-140-normas-despoja-a-las-afganas-de-derechos-basicos-desde-2021",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-31093788-84IqUeP3gdfWFGOTt9KW1a8sGeFebr.jpg"
-  },
-  {
-   "titulo": "Tribunal de Contratación Pública ordena a Subsecretaría del Deporte devolver garantía cobrada sin resolver previamente los descargos del proveedor",
-   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-ordena-a-subsecretaria-del-deporte-devolver-garantia-cobrada-sin",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-4390df4d-1795187434944-dJWjIJCuji7pPZOJelU1QiRKoMOmjB.jpg"
-  },
-  {
-   "titulo": "Contraloría niega reconsiderar traslado de patente de alcoholes sin uso",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-niega-reconsiderar-traslado-de-patente-de-alcoholes-sin-uso",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-17546506-4YB8RvtvZdBYU4nVLq8pPFGaTqBr6R.jpg"
   }
  ]
 }
