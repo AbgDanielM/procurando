@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "En defensa del empleo y la función pública",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/en-defensa-del-empleo-y-la-funcion-publica",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fen-defensa-del-empleo-y-la-funcion-publica-4JXiEAj2SRU5WVOeAjMdCDpz1yMkfr.jpg"
+  },
+  {
+   "titulo": "El agua, ¿un derecho garantizado en Chile?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-agua-un-derecho-garantizado-en-chile",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-agua-un-derecho-garantizado-en-chile-d0f4PDBlYlePjg6GNv3M34UcoBbEi5.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley propone incorporar la enseñanza obligatoria de inteligencia artificial en los colegios",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-incorporar-la-ensenanza-obligatoria-de-inteligencia-artificial-en-los",
+   "fecha": "2026-11-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-propone-incorporar-la-ensenanza-obligatoria-de-inteligencia-artificial-en-los-CRTmLN5VJJrJpGIuSXWzEz1Cowbiwo.jpg"
+  },
+  {
    "titulo": "Corte Suprema rechaza recurso que buscaba financiar medicamento de alto costo para niña con enfermedad de Morquio",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-que-buscaba-financiar-medicamento-de-alto-costo-para-nina-con",
    "fecha": "2026-11-30",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/divorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdivorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria-bDvoqwxH3kKJR9TxcdFTKCXxPRc64t.jpg"
-  },
-  {
-   "titulo": "Tribunal Constitucional avala restricciones a la casación en la forma en juicios especiales de arrendamiento",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-restricciones-a-la-casacion-en-la-forma-en-juicios-especiales-de",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-restricciones-a-la-casacion-en-la-forma-en-juicios-especiales-de-PF5kW7PoN4yNuJdwhX690UJ8E8XtBI.jpg"
-  },
-  {
-   "titulo": "Entel debe restituir descuento del seguro de cesantía a trabajador despedido injustificadamente por necesidades de la empresa",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/entel-debe-restituir-descuento-del-seguro-de-cesantia-a-trabajador-despedido-injustificadamente-por",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fentel-debe-restituir-descuento-del-seguro-de-cesantia-a-trabajador-despedido-injustificadamente-por-NqWunudTO6TqymDTTbDjxdhF6FkIhu.jpg"
-  },
-  {
-   "titulo": "Corte de Copiapó acoge amparo y declara prescrita acción penal por hechos de marzo de 2020",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-acoge-amparo-y-declara-prescrita-accion-penal-por-hechos-de-marzo-de-2020-uO8rJLI9YMRz10WcP6DXyhRM0TZCSQ.jpg"
   }
  ]
 }
