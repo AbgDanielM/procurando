@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema admite abono de prisión preventiva sufrida en causa anterior que concluyó con sentencia absolutoria",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-admite-abono-de-prision-preventiva-sufrida-en-causa-anterior-que-concluyo-con",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-admite-abono-de-prision-preventiva-sufrida-en-causa-anterior-que-concluyo-con-QthDcuVC1uZTGfPkFOHLWmryIvlaRC.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de profesor jubilado que buscaba agilizar su solicitud de reparación por la deuda histórica docente",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-profesor-jubilado-que-buscaba-agilizar-su-solicitud-de-reparacion",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-profesor-jubilado-que-buscaba-agilizar-su-solicitud-de-reparacion-ieQCgxdi2qzvuV9KAP4ibqwtngPcFN.jpg"
+  },
+  {
    "titulo": "Corte de Antofagasta ordena fijar audiencia para debatir solicitud de unificación de penas rechazada de plano",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-antofagasta-ordena-fijar-audiencia-para-debatir-solicitud-de-unificacion-de-penas-rechazada",
    "fecha": "2026-12-01",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada-dhI2PSaxeSxHmaui9fmUItT0kFsjXq.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de unificación de kinesiólogo contratado a honorarios como agente público del SAG",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-rechaza-recurso-de-unificacion-de-kinesiologo-contratado-a-honorarios-como-agente",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-unificacion-de-kinesiologo-contratado-a-honorarios-como-agente-MzVeVQRX2GEvUb5CastwskA2tyh2bU.webp"
-  },
-  {
-   "titulo": "Corte confirma multa de 350 UTM a clínica por exigir pagos anticipados en hospitalizaciones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones-CYfn2snyHWzilOUJrdRzp1BDpp8r0M.jpg"
   }
  ]
 }
