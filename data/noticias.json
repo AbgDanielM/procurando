@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Gobierno propone eliminar requisito de escolaridad para obtener licencia de conducir y ampliar plazos de renovación",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/gobierno-propone-eliminar-requisito-de-escolaridad-para-obtener-licencia-de-conducir-y-ampliar",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-847aeb7a-1796094222482-UwA8MLbfNjLvfXj6zEchS1SrUBD3rJ.jpg"
+  },
+  {
+   "titulo": "Proponen exhibir fotografías de prófugos condenados por delitos sexuales en baños de establecimientos comerciales",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-exhibir-fotografias-de-profugos-condenados-por-delitos-sexuales-en-banos-de",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43e6fe35-1796092891122-BiFIQlkwgtoUB0SU8KqvUO91FyIDal.jpg"
+  },
+  {
+   "titulo": "Un sistema de más de 140 normas despoja a las afganas de derechos básicos desde 2021",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/un-sistema-de-mas-de-140-normas-despoja-a-las-afganas-de-derechos-basicos-desde-2021",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-31093788-84IqUeP3gdfWFGOTt9KW1a8sGeFebr.jpg"
+  },
+  {
+   "titulo": "Tribunal de Contratación Pública ordena a Subsecretaría del Deporte devolver garantía cobrada sin resolver previamente los descargos del proveedor",
+   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-ordena-a-subsecretaria-del-deporte-devolver-garantia-cobrada-sin",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-4390df4d-1795187434944-dJWjIJCuji7pPZOJelU1QiRKoMOmjB.jpg"
+  },
+  {
+   "titulo": "Contraloría niega reconsiderar traslado de patente de alcoholes sin uso",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-niega-reconsiderar-traslado-de-patente-de-alcoholes-sin-uso",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-17546506-4YB8RvtvZdBYU4nVLq8pPFGaTqBr6R.jpg"
+  },
+  {
+   "titulo": "Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el salar de Surire",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7d46d319-1796090055683-KLQMvFviSRd7hnyAvwadYAkyMc27XP.avif"
+  },
+  {
+   "titulo": "Municipio acusa daños a estatua de Baquedano recién reinstalada y pide sanciones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/municipio-acusa-danos-a-estatua-de-baquedano-recien-reinstalada-y-pide-sanciones",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4b22e5c3-1796091423162-wgqEE0tWq0aAGZlsEVmC81xcHbwu6q.jpg"
+  },
+  {
    "titulo": "En defensa del empleo y la función pública",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/en-defensa-del-empleo-y-la-funcion-publica",
    "fecha": "2026-11-30",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/videos/puede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fpuede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento-sclJLvhGoaipw1unhUgbdJ6Ki3mB2f.jpg"
-  },
-  {
-   "titulo": "@DiarioConstitucionalcl  Suscribirse Proyecto de ley busca endurecer penas e incorporar castración química  3  0  Compartir  Remix  Proyecto de ley busca endurecer penas e incorporar castración química",
-   "enlace": "https://www.diarioconstitucional.cl/videos/diarioconstitucionalcl-suscribirse-proyecto-de-ley-busca-endurecer-penas-e-incorporar-castracion",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fdiarioconstitucionalcl-suscribirse-proyecto-de-ley-busca-endurecer-penas-e-incorporar-castracion-zy0kwsFxjQPRucWxmqROj4GdDoXCYG.jpg"
-  },
-  {
-   "titulo": "Corte de Talca invalida resolución que puso término a sumario contra funcionaria municipal por falta de competencia de quien la suscribió.",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-invalida-resolucion-que-puso-termino-a-sumario-contra-funcionaria-municipal-por-falta",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-talca-invalida-resolucion-que-puso-termino-a-sumario-contra-funcionaria-municipal-por-falta-gQSquGiAjVyMgPiVnuXaIoSjRdx7Vi.jpg"
-  },
-  {
-   "titulo": "Libro de Sebastián Bozzo entrega herramientas para proteger los datos personales y ejercer los derechos digitales",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/libro-de-sebastian-bozzo-entrega-herramientas-para-proteger-los-datos-personales-y-ejercer-los",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Flibro-de-sebastian-bozzo-entrega-herramientas-para-proteger-los-datos-personales-y-ejercer-los-C51VMgZdfhywA5Ugs1zZbu8qvjJ8fX.jpg"
-  },
-  {
-   "titulo": "Presentan reforma constitucional que busca autorizar un cuarto retiro del 10% de los fondos previsionales",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/presentan-reforma-constitucional-que-busca-autorizar-un-cuarto-retiro-del-10-por-ciento-de-los",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fpresentan-reforma-constitucional-que-busca-autorizar-un-cuarto-retiro-del-10-por-ciento-de-los-c5tixSFjX1nXnGg7WMIIosoXPvdFrH.jpg"
-  },
-  {
-   "titulo": "Corte de Talca confirma condenas por tráfico de drogas y avala agravante de agrupación delictual",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-talca-confirma-condenas-por-trafico-de-drogas-y-avala-agravante-de-agrupacion-delictual",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-talca-confirma-condenas-por-trafico-de-drogas-y-avala-agravante-de-agrupacion-delictual-yXBEBawoWrTjoldUo9Mu4Zbfk4xEXq.jpg"
-  },
-  {
-   "titulo": "Suplementos alimenticios, qué exige la ley chilena para venderlos",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/suplementos-alimenticios-que-exige-la-ley-chilena-para-venderlos",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsuplementos-alimenticios-que-exige-la-ley-chilena-para-venderlos-iFY0pjZtEfSJMkExMhMM8RSsHWCKVR.jpg"
-  },
-  {
-   "titulo": "Divorcio unilateral y cláusula de dureza: ¿puede divorciarse quien no paga la pensión?, por María Graciela Astorga",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/divorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdivorcio-unilateral-y-clausula-de-dureza-puede-divorciarse-quien-no-paga-la-pension-por-maria-bDvoqwxH3kKJR9TxcdFTKCXxPRc64t.jpg"
   }
  ]
 }
