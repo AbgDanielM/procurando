@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte confirma multa de 350 UTM a clínica por exigir pagos anticipados en hospitalizaciones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-350-utm-a-clinica-por-exigir-pagos-anticipados-en-hospitalizaciones-CYfn2snyHWzilOUJrdRzp1BDpp8r0M.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago confirma clausura de clínica odontológica por funcionar sin patente municipal",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-clausura-de-clinica-odontologica-por-funcionar-sin-patente-municipal",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-clausura-de-clinica-odontologica-por-funcionar-sin-patente-municipal-QyWjkkY3fserDkq9YUI7H9IKDgA1mp.jpg"
+  },
+  {
+   "titulo": "Corte Suprema anula sanción a colegio por incumplimientos durante huelga legal de sus trabajadores",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-sancion-a-colegio-por-incumplimientos-durante-huelga-legal-de-sus-trabajadores",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-anula-sancion-a-colegio-por-incumplimientos-durante-huelga-legal-de-sus-trabajadores-sFQeyCIDXgZ6iFtftxxygZtJVAECPu.jpg"
+  },
+  {
+   "titulo": "Corte Suprema condena al Fisco por pagar facturas a una empresa que ya había cedido los créditos",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-condena-al-fisco-por-pagar-facturas-a-una-empresa-que-ya-habia-cedido-los-creditos",
+   "fecha": "2026-12-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-condena-al-fisco-por-pagar-facturas-a-una-empresa-que-ya-habia-cedido-los-creditos-JDSmfvHd0FBNn1fzpYf9mTVy0l1GYN.jpg"
+  },
+  {
    "titulo": "Gobierno propone eliminar requisito de escolaridad para obtener licencia de conducir y ampliar plazos de renovación",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/gobierno-propone-eliminar-requisito-de-escolaridad-para-obtener-licencia-de-conducir-y-ampliar",
    "fecha": "2026-12-01",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/en-defensa-del-empleo-y-la-funcion-publica",
    "fecha": "2026-11-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fen-defensa-del-empleo-y-la-funcion-publica-4JXiEAj2SRU5WVOeAjMdCDpz1yMkfr.jpg"
-  },
-  {
-   "titulo": "El agua, ¿un derecho garantizado en Chile?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-agua-un-derecho-garantizado-en-chile",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-agua-un-derecho-garantizado-en-chile-d0f4PDBlYlePjg6GNv3M34UcoBbEi5.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley propone incorporar la enseñanza obligatoria de inteligencia artificial en los colegios",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-incorporar-la-ensenanza-obligatoria-de-inteligencia-artificial-en-los",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-propone-incorporar-la-ensenanza-obligatoria-de-inteligencia-artificial-en-los-CRTmLN5VJJrJpGIuSXWzEz1Cowbiwo.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso que buscaba financiar medicamento de alto costo para niña con enfermedad de Morquio",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-que-buscaba-financiar-medicamento-de-alto-costo-para-nina-con",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-que-buscaba-financiar-medicamento-de-alto-costo-para-nina-con-BwPqvPvGihCCxc4wbauawyerzCB7WK.jpg"
-  },
-  {
-   "titulo": "¿Puede una universidad expulsar a estudiante por incumplir reiteradamente el reglamento?",
-   "enlace": "https://www.diarioconstitucional.cl/videos/puede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento",
-   "fecha": "2026-11-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fpuede-una-universidad-expulsar-a-estudiante-por-incumplir-reiteradamente-el-reglamento-sclJLvhGoaipw1unhUgbdJ6Ki3mB2f.jpg"
   }
  ]
 }
