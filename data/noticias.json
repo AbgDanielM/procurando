@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Juzgado aprueba suspensión condicional a 14 deportistas franceses que dañaron el geoglifo Gigante de Tarapacá",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-aprueba-suspension-condicional-a-14-deportistas-franceses-que-danaron-el-geoglifo-gigante-de",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fe1a4502-1796245621746-tzTzaquvJrFhyL4TC30QsYETlN1gnX.jpg"
+  },
+  {
+   "titulo": "SMA ordena medidas urgentes a Anglo American por descargas de Los Bronces al río San Francisco",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-medidas-urgentes-a-anglo-american-por-descargas-de-los-bronces-al-rio-san-francisco",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsma-ordena-medidas-urgentes-a-anglo-american-por-descargas-de-los-bronces-al-rio-san-francisco-4y2wpQlX0e9agOKrt03Xxyj0HgTlry.jpeg"
+  },
+  {
    "titulo": "Corte Suprema establece que las sentencias dictadas en juicios simplificados deben escriturarse íntegramente",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-establece-que-las-sentencias-dictadas-en-juicios-simplificados-deben-escriturarse",
    "fecha": "2026-12-02",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio",
    "fecha": "2026-12-02",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio-IticVJFoOmx7MaQl2P1AVrWTUVsv59.jpg"
-  },
-  {
-   "titulo": "Evidencia digital en delitos sexuales: advierten riesgos de excluir registros audiovisuales que permitan esclarecer el consentimiento",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/evidencia-digital-en-delitos-sexuales-advierten-riesgos-de-excluir-registros-audiovisuales-que",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fevidencia-digital-en-delitos-sexuales-advierten-riesgos-de-excluir-registros-audiovisuales-que-aT8V7b9244RmBpFipodL6GxGtpVNT0.jpg"
-  },
-  {
-   "titulo": "Corte Suprema valida baja de carabinero pese al cambio de autoridad a cargo del sumario",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-valida-baja-de-carabinero-pese-al-cambio-de-autoridad-a-cargo-del-sumario",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-valida-baja-de-carabinero-pese-al-cambio-de-autoridad-a-cargo-del-sumario-CLy3rwM2FYQBGyPzpyUpnrljjnWZiX.jpg"
   }
  ]
 }
