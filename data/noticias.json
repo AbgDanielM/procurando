@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "No pagar la pensión de alimentos puede impedirte el divorcio",
+   "enlace": "https://www.diarioconstitucional.cl/videos/no-pagar-la-pension-de-alimentos-puede-impedirte-el-divorcio",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fno-pagar-la-pension-de-alimentos-puede-impedirte-el-divorcio-y0UE1EymwE9CW9MJvtXMoOJR81HMu6.jpg"
+  },
+  {
    "titulo": "Corte Suprema admite abono de prisión preventiva sufrida en causa anterior que concluyó con sentencia absolutoria",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-admite-abono-de-prision-preventiva-sufrida-en-causa-anterior-que-concluyo-con",
    "fecha": "2026-12-01",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante-paUWMe68NuG1TevcOBPpgeFRWde6SY.jpg"
-  },
-  {
-   "titulo": "Corte de Copiapó confirma que jefes de turno de empresa minera están sujetos a limitación de jornada laboral",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-copiapo-confirma-que-jefes-de-turno-de-empresa-minera-estan-sujetos-a-limitacion-de-jornada-dhI2PSaxeSxHmaui9fmUItT0kFsjXq.jpg"
   }
  ]
 }
