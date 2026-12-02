@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Deepfakes en tribunales: no basta con que parezca real",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/deepfakes-en-tribunales-no-basta-con-que-parezca-real",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdeepfakes-en-tribunales-no-basta-con-que-parezca-real-ojGQyFbGsjAO4hQREihaD4NBQa4OcD.jpg"
+  },
+  {
+   "titulo": "Rebajas de condena: ¿y el Congreso?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/rebajas-de-condena-y-el-congreso",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-378156dc-1796181878351-N0jnKCwGzyT3ifzf31co50avQTeiL7.jpg"
+  },
+  {
+   "titulo": "¿Desde cuándo los derechos humanos tienen un color político?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/desde-cuando-los-derechos-humanos-tienen-un-color-politico",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-39adb5d2-1796181128544-fJuYmtY7ieRRcEtNkSi3ZfDhhv39iM.jpg"
+  },
+  {
    "titulo": "No pagar la pensión de alimentos puede impedirte el divorcio",
    "enlace": "https://www.diarioconstitucional.cl/videos/no-pagar-la-pension-de-alimentos-puede-impedirte-el-divorcio",
    "fecha": "2026-12-02",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-de-presidio-a-hombre-hallado-con-mas-de-17-kilos-de-marihuana-en-independencia",
    "fecha": "2026-12-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a6fb2ef0-1796147265322-nlQAeuHG081SJYrDaDCHiOid7digi9.jpg"
-  },
-  {
-   "titulo": "Condenan a 541 días de presidio efectivo a hombre que golpeó en el rostro a carabinero que intentaba detener a su pareja",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-541-dias-de-presidio-efectivo-a-hombre-que-golpeo-en-el-rostro-a-carabinero-que-intentaba",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ea6224fc-1796146958280-X2lGiJd6cIP0VdKGImpjkdk5Oqhny0.jpg"
-  },
-  {
-   "titulo": "Corte Suprema revisará si asilados pierden derecho a green card",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-revisara-si-asilados-pierden-derecho-a-green-card",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpexels-16151394-W96MqxM9FtRbPNajesSYLGwaubgWXj.jpg"
-  },
-  {
-   "titulo": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
-   "fecha": "2026-12-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante-paUWMe68NuG1TevcOBPpgeFRWde6SY.jpg"
   }
  ]
 }
