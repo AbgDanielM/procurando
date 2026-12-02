@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Santiago confirma condena a empresa de matrimonios por incumplimientos en la celebración de un evento",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-condena-a-empresa-de-matrimonios-por-incumplimientos-en-la-celebracion-de",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-condena-a-empresa-de-matrimonios-por-incumplimientos-en-la-celebracion-de-y3YA2i7PA2812Z7M388YbtlfYealXl.jpeg"
+  },
+  {
+   "titulo": "Corte de Santiago acoge reclamo de JUNJI y deja sin efecto orden de entregar más de 187 mil oficios",
+   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-acoge-reclamo-de-junji-y-deja-sin-efecto-orden-de-entregar-mas-de-187-mil-oficios",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-acoge-reclamo-de-junji-y-deja-sin-efecto-orden-de-entregar-mas-de-187-mil-oficios-BwpBWpNvXVgpEjXhTlyjpWkjYSEMkt.jpg"
+  },
+  {
+   "titulo": "Corte Suprema avala sanción de la SEC a empresa por incumplir exigencias de seguridad tras incendio de camión",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio-IticVJFoOmx7MaQl2P1AVrWTUVsv59.jpg"
+  },
+  {
    "titulo": "Evidencia digital en delitos sexuales: advierten riesgos de excluir registros audiovisuales que permitan esclarecer el consentimiento",
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/evidencia-digital-en-delitos-sexuales-advierten-riesgos-de-excluir-registros-audiovisuales-que",
    "fecha": "2026-12-02",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/suizos-aprueban-flexibilizar-exportacion-de-armas-en-medio-de-debate-sobre-neutralidad-del-pais",
    "fecha": "2026-12-02",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsuizos-aprueban-flexibilizar-exportacion-de-armas-en-medio-de-debate-sobre-neutralidad-del-pais-2kobtRMLxJ4BvWwoyqePak1vCXQ2wK.jpg"
-  },
-  {
-   "titulo": "Deepfakes en tribunales: no basta con que parezca real",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/deepfakes-en-tribunales-no-basta-con-que-parezca-real",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdeepfakes-en-tribunales-no-basta-con-que-parezca-real-ojGQyFbGsjAO4hQREihaD4NBQa4OcD.jpg"
-  },
-  {
-   "titulo": "Rebajas de condena: ¿y el Congreso?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/rebajas-de-condena-y-el-congreso",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-378156dc-1796181878351-N0jnKCwGzyT3ifzf31co50avQTeiL7.jpg"
-  },
-  {
-   "titulo": "¿Desde cuándo los derechos humanos tienen un color político?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/desde-cuando-los-derechos-humanos-tienen-un-color-politico",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-39adb5d2-1796181128544-fJuYmtY7ieRRcEtNkSi3ZfDhhv39iM.jpg"
   }
  ]
 }
