@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema avala expulsión de club de fútbol amateur por ajustarse al reglamento interno de la asociación deportiva",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-expulsion-de-club-de-futbol-amateur-por-ajustarse-al-reglamento-interno-de-la",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-expulsion-de-club-de-futbol-amateur-por-ajustarse-al-reglamento-interno-de-la-allQkZdwUqZFBlHP3ghFE1CqA2fzif.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago ordena al Ministerio de Justicia resolver en 24 horas solicitud de reducción de condena",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-santiago-ordena-al-ministerio-de-justicia-resolver-en-24-horas-solicitud-de-reduccion-de",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-ordena-al-ministerio-de-justicia-resolver-en-24-horas-solicitud-de-reduccion-de-MXUklqVuuR3ScXkJ63uzckBUAukT1B.jpg"
+  },
+  {
+   "titulo": "Reforma francesa presume legalidad del uso de armas policiales",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/reforma-francesa-presume-legalidad-del-uso-de-armas-policiales",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0ad5468c-1796229348296-ogIhlpETDUoQDPtbioogwXQfdFr4Mn.jpg"
+  },
+  {
+   "titulo": "El abogado de Warren Buffett",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/el-abogado-de-warren-buffett",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bb6b5b88-1796226694399-uB37RIF8QuBMHV0koizkTszCzOgfU3.jpg"
+  },
+  {
+   "titulo": "Exoficial de Gendarmería impugna ante el TC norma que permitió su retiro sin sumario administrativo",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/exoficial-de-gendarmeria-impugna-ante-el-tc-norma-que-permitio-su-retiro-sin-sumario-administrativo",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fexoficial-de-gendarmeria-impugna-ante-el-tc-norma-que-permitio-su-retiro-sin-sumario-administrativo-yaKx8dsvEWJceFvkhq9bm55rGVaKk8.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca permitir a pescadores artesanales aprovechar cuotas de captura no utilizadas durante el año anterior.",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-permitir-a-pescadores-artesanales-aprovechar-cuotas-de-captura-no-utilizadas",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-permitir-a-pescadores-artesanales-aprovechar-cuotas-de-captura-no-utilizadas-BFpZ9ablJsknAvWFxqcmrhVnXgwbLy.jpg"
+  },
+  {
    "titulo": "Corte de Santiago confirma condena a empresa de matrimonios por incumplimientos en la celebración de un evento",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-condena-a-empresa-de-matrimonios-por-incumplimientos-en-la-celebracion-de",
    "fecha": "2026-12-02",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-ordena-al-ejercito-determinar-pagos-por-trabajos-no-previstos-en-contrato-de",
    "fecha": "2026-12-02",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F631648-0KWSW7Xwvns0SN79i3xu7er6BFAPLN.webp"
-  },
-  {
-   "titulo": "Tribunal del Mar rechaza frenar proyecto petrolero británico en las Islas Falkland/Malvinas",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-del-mar-rechaza-frenar-proyecto-petrolero-britanico-en-las-islas-falklandmalvinas",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-del-mar-rechaza-frenar-proyecto-petrolero-britanico-en-las-islas-falklandmalvinas-aM54Qj6VZkiSpwb3PPWUWkbv5U1Vtz.jpg"
-  },
-  {
-   "titulo": "Juzgado Civil de Santiago acoge demanda del Fisco y ordena a municipio de Lonquimay reintegrar fondos de apoyo a la educación pública",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-civil-de-santiago-acoge-demanda-del-fisco-y-ordena-a-municipio-de-lonquimay-reintegrar",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-6913058c-1796179144467-iWBsCJRd7RJqFViKLgFlMbXt7DjB9K.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza casación del Fisco y mantiene indemnización a exprisionero político torturado y a sus hijas",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-del-fisco-y-mantiene-indemnizacion-a-exprisionero-politico-torturado",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-00d32412-1796180226761-WAVxx6Lyf1GJP72he8btuT6WfF5H2w.jpg"
-  },
-  {
-   "titulo": "Tribunal de Contratación Pública declara ilegal decisión de CENABAST de no autorizar trato directo por pasta dental infantil",
-   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-declara-ilegal-decision-de-cenabast-de-no-autorizar-trato-directo",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-11%2Fpropia-7a13da70-1795135428944-thSfcIT6qVAQBJoucyOckZgcodaWQl.jpg"
-  },
-  {
-   "titulo": "Corte de Coyhaique confirma prisión preventiva de imputado por homicidio ocurrido en Puerto Aysén",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-coyhaique-confirma-prision-preventiva-de-imputado-por-homicidio-ocurrido-en-puerto-aysen",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e6ea6ee1-1796180433203-OcIcvBX0K5A1VsvGBL59jOow6BNzee.jpg"
-  },
-  {
-   "titulo": "Suizos aprueban flexibilizar exportación de armas en medio de debate sobre neutralidad del país",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/suizos-aprueban-flexibilizar-exportacion-de-armas-en-medio-de-debate-sobre-neutralidad-del-pais",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsuizos-aprueban-flexibilizar-exportacion-de-armas-en-medio-de-debate-sobre-neutralidad-del-pais-2kobtRMLxJ4BvWwoyqePak1vCXQ2wK.jpg"
   }
  ]
 }
