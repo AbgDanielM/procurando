@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema establece que las sentencias dictadas en juicios simplificados deben escriturarse íntegramente",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-establece-que-las-sentencias-dictadas-en-juicios-simplificados-deben-escriturarse",
+   "fecha": "2026-12-02",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-establece-que-las-sentencias-dictadas-en-juicios-simplificados-deben-escriturarse-hMFVCZksBi87AlqhaUlXjnhxDr3gsx.jpg"
+  },
+  {
    "titulo": "Corte Suprema avala expulsión de club de fútbol amateur por ajustarse al reglamento interno de la asociación deportiva",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-expulsion-de-club-de-futbol-amateur-por-ajustarse-al-reglamento-interno-de-la",
    "fecha": "2026-12-02",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-valida-baja-de-carabinero-pese-al-cambio-de-autoridad-a-cargo-del-sumario",
    "fecha": "2026-12-02",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-valida-baja-de-carabinero-pese-al-cambio-de-autoridad-a-cargo-del-sumario-CLy3rwM2FYQBGyPzpyUpnrljjnWZiX.jpg"
-  },
-  {
-   "titulo": "Contraloría ordena al Ejército determinar pagos por trabajos no previstos en contrato de recuperación de helicóptero",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-ordena-al-ejercito-determinar-pagos-por-trabajos-no-previstos-en-contrato-de",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F631648-0KWSW7Xwvns0SN79i3xu7er6BFAPLN.webp"
   }
  ]
 }
