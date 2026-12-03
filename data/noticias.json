@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema reconoce relación laboral de trabajador a honorarios de la JUNJI y declara injustificado su despido",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-reconoce-relacion-laboral-de-trabajador-a-honorarios-de-la-junji-y-declara",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c5e30dfd-1796326334523-0fBbkkhyWx3o2xCJcLgqPrpp7WKYId.jpg"
+  },
+  {
+   "titulo": "YouTube elimina videoclip de Heino por su vínculo con el nazismo y abre debate sobre los límites de la moderación de contenidos",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/youtube-elimina-videoclip-de-heino-por-su-vinculo-con-el-nazismo-y-abre-debate-sobre-los-limites-de",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2a09997d-1796333573805-ZVE55GjDIEzOIEttatqgyIlOBDlYUe.jpg"
+  },
+  {
+   "titulo": "Condenado a muerte por ataque en Fort Hood pide a la Corte Suprema de EE.UU. suspender su ejecución",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/condenado-a-muerte-por-ataque-en-fort-hood-pide-a-la-corte-suprema-de-eeuu-suspender-su-ejecucion",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3f117320-1796332709319-bx4LnVSHiStgKCyqLS4t7ldtPy839G.jpg"
+  },
+  {
    "titulo": "Corte de Rancagua intensifica arresto domiciliario de imputado por conducir bajo efectos de sustancias psicotrópicas causando la muerte de una persona y dejando a otra gravemente herida",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-rancagua-intensifica-arresto-domiciliario-de-imputado-por-conducir-bajo-efectos-de",
    "fecha": "2026-12-03",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-avala-multa-del-200-por-ciento-del-avaluo-fiscal-por-loteos-irregulares-de-predios-rurales",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-avala-multa-del-200-por-ciento-del-avaluo-fiscal-por-loteos-irregulares-de-predios-rurales-MDXxTa89ZPcgWOh2SuDB4qG8hzwx2b.jpg"
-  },
-  {
-   "titulo": "Condenan a Servicio de Salud Metropolitano Occidente a indemnizar a menor tras intervención quirúrgica con resultado anómalo",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-servicio-de-salud-metropolitano-occidente-a-indemnizar-a-menor-tras-intervencion",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-33916269-6iHKJUBnAyjgGVudmTJpJ3r0tcc8lD.jpg"
-  },
-  {
-   "titulo": "Carabineros deberá reincorporar a aspirante a oficial expulsado sin investigación disciplinaria previa",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/carabineros-debera-reincorporar-a-aspirante-a-oficial-expulsado-sin-investigacion-disciplinaria",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcarabineros-debera-reincorporar-a-aspirante-a-oficial-expulsado-sin-investigacion-disciplinaria-XBlw7UopDKPrbfgzZxkJ3mdGqRBzlP.jpg"
-  },
-  {
-   "titulo": "Tribunal italiano multa a Netflix por denigrar estatua del David de Miguel Ángel en película",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-italiano-multa-a-netflix-por-denigrar-estatua-del-david-de-miguel-angel-en-pelicula",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-italiano-multa-a-netflix-por-denigrar-estatua-del-david-de-miguel-angel-en-pelicula-I9HOCTo2tL9YehBbsxOUeC4Dnp9PUF.jpg"
   }
  ]
 }
