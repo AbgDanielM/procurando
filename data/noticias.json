@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema desestima demanda por $300 millones contra padre biológico por falta de reconocimiento de paternidad",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento-0wgOXSGjxbwkwpMOQWgtIhVwMHABt8.jpg"
+  },
+  {
    "titulo": "Condenan a cinco años y un día de presidio efectivo a hombre que intentó robar en un domicilio de La Florida",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-y-un-dia-de-presidio-efectivo-a-hombre-que-intento-robar-en-un-domicilio-de-la",
    "fecha": "2026-12-03",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-ordena-recuperar-pagos-indebidos-a-exdirector-de-escuela-que-recibio-incentivo-al-retiro",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-51be3759-1796266033736-XZIlf874t48HatNE4ENLB1EEHuyt06.jpg"
-  },
-  {
-   "titulo": "Argentina prohíbe la publicidad de apuestas en línea y exige controles biométricos para impedir el acceso de menores",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/argentina-prohibe-la-publicidad-de-apuestas-en-linea-y-exige-controles-biometricos-para-impedir-el",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fargentina-prohibe-la-publicidad-de-apuestas-en-linea-y-exige-controles-biometricos-para-impedir-el-YcDD8Mj76pJWHodlxdJG64H1vQvdzt.jpg"
   }
  ]
 }
