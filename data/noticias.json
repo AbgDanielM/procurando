@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Rancagua intensifica arresto domiciliario de imputado por conducir bajo efectos de sustancias psicotrópicas causando la muerte de una persona y dejando a otra gravemente herida",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-rancagua-intensifica-arresto-domiciliario-de-imputado-por-conducir-bajo-efectos-de",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-rancagua-intensifica-arresto-domiciliario-de-imputado-por-conducir-bajo-efectos-de-d3JkQe0IzmhVUsCtVDDp7UhIAMZ2pB.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma suspensión de licencia de conducir por cinco años por segundo delito de conducción en estado de ebriedad",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-suspension-de-licencia-de-conducir-por-cinco-anos-por-segundo-delito-de",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-suspension-de-licencia-de-conducir-por-cinco-anos-por-segundo-delito-de-iX7tqzacQJErPOJqklRT7JnKlkPTMT.jpg"
+  },
+  {
+   "titulo": "Corte de Temuco impide desalojo y demolición de vivienda en ribera del río Imperial ante falta de certeza sobre dominio del terreno",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-temuco-impide-desalojo-y-demolicion-de-vivienda-en-ribera-del-rio-imperial-ante-falta-de",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-temuco-impide-desalojo-y-demolicion-de-vivienda-en-ribera-del-rio-imperial-ante-falta-de-dO3ZfEBo3E1vEkwOQqnJkKFAAqCl0f.jpg"
+  },
+  {
    "titulo": "Honorable, ¿por qué?",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/honorable-por-que",
    "fecha": "2026-12-03",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-italiano-multa-a-netflix-por-denigrar-estatua-del-david-de-miguel-angel-en-pelicula",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-italiano-multa-a-netflix-por-denigrar-estatua-del-david-de-miguel-angel-en-pelicula-I9HOCTo2tL9YehBbsxOUeC4Dnp9PUF.jpg"
-  },
-  {
-   "titulo": "Corte reconoce reserva de información sobre plataformas de inversión en trámite ante la CMF",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-reconoce-reserva-de-informacion-sobre-plataformas-de-inversion-en-tramite-ante-la-cmf",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-reconoce-reserva-de-informacion-sobre-plataformas-de-inversion-en-tramite-ante-la-cmf-yTLiGdU9d2lBPRjGQnTz3jYip3QUlK.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma rechazo del registro de la marca «DEFENSA DEUDORES» por su carácter descriptivo",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-rechazo-del-registro-de-la-marca-defensa-deudores-por-su-caracter-descriptivo",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-rechazo-del-registro-de-la-marca-defensa-deudores-por-su-caracter-descriptivo-A83Skv03iAWI3LuJ6GCbW6B9bRPsLK.jpg"
-  },
-  {
-   "titulo": "Unión Europea prohíbe los deepfakes sexuales sin consentimiento y el material de abuso sexual infantil generado con IA",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/union-europea-prohibe-los-deepfakes-sexuales-sin-consentimiento-y-el-material-de-abuso-sexual",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Funion-europea-prohibe-los-deepfakes-sexuales-sin-consentimiento-y-el-material-de-abuso-sexual-Y0esQe5mxoVnWhvX5vhtqd7wVuPRKH.jpg"
   }
  ]
 }
