@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Condenan a cinco años y un día de presidio efectivo a hombre que intentó robar en un domicilio de La Florida",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-y-un-dia-de-presidio-efectivo-a-hombre-que-intento-robar-en-un-domicilio-de-la",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-73e40a47-1796303577859-tEkmCA3YU3z157BbCeQ7YqjrNfQDX6.jpg"
+  },
+  {
+   "titulo": "Fentanilo contaminado: confirman procesamiento de trece responsables de laboratorio en Argentina",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/fentanilo-contaminado-confirman-procesamiento-de-trece-responsables-de-laboratorio-en-argentina",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f74df076-1796303740901-ZhYkZdjgfPQgQ8mpsGzPhh4fEMvM8R.jpg"
+  },
+  {
+   "titulo": "Tribunal de Contratación Pública declara ilegal adjudicación de licitación del SLEP Maule Costa por alterar criterios de evaluación",
+   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-declara-ilegal-adjudicacion-de-licitacion-del-slep-maule-costa-por",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2Ftcp-valida-exclusion-de-oferta-que-declaro-cinco-buses-cuando-bases-exigian-una-flota-minima-de-seis-2ryZRnAAHLdKrnsmWSOe73wXOoh0Z0.jpg"
+  },
+  {
    "titulo": "TC avala multa del 200% del avalúo fiscal por loteos irregulares de predios rurales",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-avala-multa-del-200-por-ciento-del-avaluo-fiscal-por-loteos-irregulares-de-predios-rurales",
    "fecha": "2026-12-03",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/argentina-prohibe-la-publicidad-de-apuestas-en-linea-y-exige-controles-biometricos-para-impedir-el",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fargentina-prohibe-la-publicidad-de-apuestas-en-linea-y-exige-controles-biometricos-para-impedir-el-YcDD8Mj76pJWHodlxdJG64H1vQvdzt.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley busca agilizar los juicios civiles y reducir los costos de litigación",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-agilizar-los-juicios-civiles-y-reducir-los-costos-de-litigacion",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-agilizar-los-juicios-civiles-y-reducir-los-costos-de-litigacion-TqJ43OIak8e7RROTFbSyZpTkj9auHf.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago rechaza nulidad y confirma condena de cinco años por dos fraudes al seguro de vehículos denunciados como robados",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-rechaza-nulidad-y-confirma-condena-de-cinco-anos-por-dos-fraudes-al-seguro-de",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c6e8a568-1796267321691-rv5PXoczAm9cUWCfaFOhYrGlZcrjdd.jpg"
-  },
-  {
-   "titulo": "Condenan a siete años y medio de presidio a hombre que robó un taladro desde una vivienda en Conchalí",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-siete-anos-y-medio-de-presidio-a-hombre-que-robo-un-taladro-desde-una-vivienda-en",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-462889f3-1796268024276-qvigfe10u56vDwMV8KjT5xbhljbyWJ.jpg"
   }
  ]
 }
