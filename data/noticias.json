@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Santiago rechaza nulidad y confirma condena de cinco años por dos fraudes al seguro de vehículos denunciados como robados",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-rechaza-nulidad-y-confirma-condena-de-cinco-anos-por-dos-fraudes-al-seguro-de",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c6e8a568-1796267321691-rv5PXoczAm9cUWCfaFOhYrGlZcrjdd.jpg"
+  },
+  {
+   "titulo": "Condenan a siete años y medio de presidio a hombre que robó un taladro desde una vivienda en Conchalí",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-siete-anos-y-medio-de-presidio-a-hombre-que-robo-un-taladro-desde-una-vivienda-en",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-462889f3-1796268024276-qvigfe10u56vDwMV8KjT5xbhljbyWJ.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago rechaza nulidad y mantiene condena por tráfico de 480 gramos de cocaína sin rebajar la pena por colaboración",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-rechaza-nulidad-y-mantiene-condena-por-trafico-de-480-gramos-de-cocaina-sin",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-91fb9d6f-1796268207973-QcLt8Kw9mzW9Nem833ISgf9p2vq3rg.jpg"
+  },
+  {
    "titulo": "Juzgado aprueba suspensión condicional a 14 deportistas franceses que dañaron el geoglifo Gigante de Tarapacá",
    "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-aprueba-suspension-condicional-a-14-deportistas-franceses-que-danaron-el-geoglifo-gigante-de",
    "fecha": "2026-12-02",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-permitir-a-pescadores-artesanales-aprovechar-cuotas-de-captura-no-utilizadas",
    "fecha": "2026-12-02",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-permitir-a-pescadores-artesanales-aprovechar-cuotas-de-captura-no-utilizadas-BFpZ9ablJsknAvWFxqcmrhVnXgwbLy.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago confirma condena a empresa de matrimonios por incumplimientos en la celebración de un evento",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-condena-a-empresa-de-matrimonios-por-incumplimientos-en-la-celebracion-de",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-condena-a-empresa-de-matrimonios-por-incumplimientos-en-la-celebracion-de-y3YA2i7PA2812Z7M388YbtlfYealXl.jpeg"
-  },
-  {
-   "titulo": "Corte de Santiago acoge reclamo de JUNJI y deja sin efecto orden de entregar más de 187 mil oficios",
-   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-acoge-reclamo-de-junji-y-deja-sin-efecto-orden-de-entregar-mas-de-187-mil-oficios",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-acoge-reclamo-de-junji-y-deja-sin-efecto-orden-de-entregar-mas-de-187-mil-oficios-BwpBWpNvXVgpEjXhTlyjpWkjYSEMkt.jpg"
-  },
-  {
-   "titulo": "Corte Suprema avala sanción de la SEC a empresa por incumplir exigencias de seguridad tras incendio de camión",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio",
-   "fecha": "2026-12-02",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-sancion-de-la-sec-a-empresa-por-incumplir-exigencias-de-seguridad-tras-incendio-IticVJFoOmx7MaQl2P1AVrWTUVsv59.jpg"
   }
  ]
 }
