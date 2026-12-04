@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "TC declara inadmisible requerimiento de exfuncionario de Gendarmería contra norma que permitió su retiro sin sumario previo",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su-UUFiseGPpAOBm0aQ6ksIzIlZxh5gU9.jpg"
+  },
+  {
    "titulo": "Corte Suprema declara inadmisible recurso de unificación de jurisprudencia sobre semana corrida",
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-inadmisible-recurso-de-unificacion-de-jurisprudencia-sobre-semana-corrida",
    "fecha": "2026-12-04",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros-TwrAsMfEZUVaScjSBPCdiDxhQMSRT6.jpg"
-  },
-  {
-   "titulo": "Corte valida despido de administradora que ocultó accidente sufrido por una trabajadora",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-valida-despido-de-administradora-que-oculto-accidente-sufrido-por-una-trabajadora",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-valida-despido-de-administradora-que-oculto-accidente-sufrido-por-una-trabajadora-7Uy2ZXxu0JU1O3WTCB1i0bCASITmsv.jpg"
   }
  ]
 }
