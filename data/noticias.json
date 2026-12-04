@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Compras navideñas en 24 días: cómo repartir tu presupuesto sin llegar apurado",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/compras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcompras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado-bXizaUAriJovJqvT4HpinSoZ4f8WlF.jpeg"
+  },
+  {
+   "titulo": "Incumplimientos en fase de cierre  SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/incumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fincumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-SjLNV8oqH9VEnxcdJOcZyGP7Kt1dZz.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de nulidad por falta de prueba de la vulneración del debido proceso",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-nulidad-por-falta-de-prueba-de-la-vulneracion-del-debido-proceso",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de58c38c-1796398826666-rDfL0wNZLLeWcRktbC8IwFPgTIOiKA.jpg"
+  },
+  {
+   "titulo": "Corte de San Miguel avala despido de técnico en enfermería que se negó reiteradamente a atender a nueve pacientes por turno",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-san-miguel-avala-despido-de-tecnico-en-enfermeria-que-se-nego-reiteradamente-a-atender-a",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-697a970b-1796397777149-ZZEEkW2D3Zgny41MsSrLKt7vLJjXBG.jpg"
+  },
+  {
    "titulo": "Contraloría avala aporte de recursos de la Universidad de La Frontera para financiar gastos operativos de FUDEA",
    "enlace": "https://www.diarioconstitucional.cl/nacional/contraloria-avala-aporte-de-recursos-de-la-universidad-de-la-frontera-para-financiar-gastos",
    "fecha": "2026-12-04",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-colombiana-ordena-medidas-para-garantizar-sepultura-digna-de-fallecidos-sin-familiares",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-colombiana-ordena-medidas-para-garantizar-sepultura-digna-de-fallecidos-sin-familiares-p3Ygwojf1eAYUbzXyQOckyO7phC15V.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula fallo que ordenó restituir inmueble sin precisar la superficie ocupada",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-que-ordeno-restituir-inmueble-sin-precisar-la-superficie-ocupada",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-anula-fallo-que-ordeno-restituir-inmueble-sin-precisar-la-superficie-ocupada-KzUVGgC5gvIHky4oaL3Cmg2zJmQ2fe.jpg"
-  },
-  {
-   "titulo": "Diputados proponen que quienes provoquen rescates por dolo o negligencia grave restituyan parte de los costos al Estado",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/diputados-proponen-que-quienes-provoquen-rescates-por-dolo-o-negligencia-grave-restituyan-parte-de",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdiputados-propone-que-quienes-provoquen-rescates-por-dolo-o-negligencia-grave-restituyan-parte-de-hsa0hpiD4GGiKbDLdoPtZhhpu6xVBV.jpg"
-  },
-  {
-   "titulo": "Contraloría imparte instrucciones a Tesorería para el cierre contable de 2026",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-imparte-instrucciones-a-tesoreria-para-el-cierre-contable-de-2026",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F551859-PdmW6CvbpO7yfUEJsV3T6TNxBKJaGJ.jpg"
-  },
-  {
-   "titulo": "Tribunal de Contratación Pública declara parcialmente ilegal licitación privada de Carabineros para adquirir botas tácticas",
-   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-declara-parcialmente-ilegal-licitacion-privada-de-carabineros-para",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-nulidad-de-clausulas-abusivas-en-contrato-de-promesa-de-compraventa-XfWy2B7tEJ235Yf6Kqxm8zwwiBIyq6.jpg"
   }
  ]
 }
