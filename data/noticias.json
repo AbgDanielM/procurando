@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema de Estados Unidos examinará legalidad de las deportaciones de migrantes a terceros países",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-de-estados-unidos-examinara-legalidad-de-las-deportaciones-de-migrantes-a-terceros",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4301c8d6-1796427117044-ObIR8EzE9zrfjtGJoFJWOzmyKSqZuI.jpg"
+  },
+  {
+   "titulo": "Senador propone limitar a dos períodos consecutivos la reelección de dirigentes de juntas de vecinos",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/senador-propone-limitar-a-dos-periodos-consecutivos-la-reeleccion-de-dirigentes-de-juntas-de-vecinos",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsenador-propone-limitar-a-dos-periodos-consecutivos-la-reeleccion-de-dirigentes-de-juntas-de-vecinos-j9oIfzXKQlZD3T8LN2rkLZ9Qq8ALH5.jpg"
+  },
+  {
    "titulo": "TC declara inadmisible requerimiento de exfuncionario de Gendarmería contra norma que permitió su retiro sin sumario previo",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su",
    "fecha": "2026-12-04",
@@ -44,8 +56,8 @@
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcompras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado-bXizaUAriJovJqvT4HpinSoZ4f8WlF.jpeg"
   },
   {
-   "titulo": "Incumplimientos en fase de cierre  SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/incumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por",
+   "titulo": "SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-incumplimientos-ambientales-en-tarapaca",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fincumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-SjLNV8oqH9VEnxcdJOcZyGP7Kt1dZz.jpg"
   },
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-san-miguel-avala-despido-de-tecnico-en-enfermeria-que-se-nego-reiteradamente-a-atender-a",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-697a970b-1796397777149-ZZEEkW2D3Zgny41MsSrLKt7vLJjXBG.jpg"
-  },
-  {
-   "titulo": "Contraloría avala aporte de recursos de la Universidad de La Frontera para financiar gastos operativos de FUDEA",
-   "enlace": "https://www.diarioconstitucional.cl/nacional/contraloria-avala-aporte-de-recursos-de-la-universidad-de-la-frontera-para-financiar-gastos",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e4a55a60-1796388691651-5cx8p4LHOKIzODRnt4mVIIiLQDEPjr.jpg"
-  },
-  {
-   "titulo": "Tribunal Constitucional revisará proyecto de ley que agiliza la expulsión de extranjeros",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros-TwrAsMfEZUVaScjSBPCdiDxhQMSRT6.jpg"
   }
  ]
 }
