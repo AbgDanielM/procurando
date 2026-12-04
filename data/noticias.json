@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema declara inadmisible recurso de unificación de jurisprudencia sobre semana corrida",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-inadmisible-recurso-de-unificacion-de-jurisprudencia-sobre-semana-corrida",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-inadmisible-recurso-de-unificacion-de-jurisprudencia-sobre-semana-corrida-iUkVsCwIGSnorNl55RP9pBYzCcUYQs.jpg"
+  },
+  {
+   "titulo": "Accidentes de tránsito: Los obstáculos procesales para obtener una reparación oportuna de las víctimas",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/accidentes-de-transito-los-obstaculos-procesales-para-obtener-una-reparacion-oportuna-de-las",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcontribuciones%2Ffrancisco-franco-bahamondes-apablaza-fotoTema-1796255368498-nIiDMlOK4NQVypPz9ktiNCvcOIKQmU.jpg"
+  },
+  {
+   "titulo": "Hacia la verdadera especialización de los jueces de la sala especializada en responsabilidad penal adolescente",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/hacia-la-verdadera-especializacion-de-los-jueces-de-la-sala-especializada-en-responsabilidad-penal",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0fbfd3f4-1796407951330-GHzcziec2inMxHZUcuDiKyBoNKAkDE.jpg"
+  },
+  {
    "titulo": "Menos estudiantes, ¿mejor educación?",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/menos-estudiantes-mejor-educacion",
    "fecha": "2026-12-04",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-valida-despido-de-administradora-que-oculto-accidente-sufrido-por-una-trabajadora",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-valida-despido-de-administradora-que-oculto-accidente-sufrido-por-una-trabajadora-7Uy2ZXxu0JU1O3WTCB1i0bCASITmsv.jpg"
-  },
-  {
-   "titulo": "Corte declara justificado despido de trabajador que facilitó sustracción de mercadería en supermercado",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-declara-justificado-despido-de-trabajador-que-facilito-sustraccion-de-mercaderia-en",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-26e6a009-1796352459376-TTIf94VcCzzd0MVTEbzSdQyiOFGzWp.jpg"
-  },
-  {
-   "titulo": "Justicia alemana dictamina que el gobierno debe responder por daños de vacunas contra el COVID-19 en clínicas privadas",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-alemana-dictamina-que-el-gobierno-debe-responder-por-danos-de-vacunas-contra-el-covid-19-en",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-alemana-dictamina-que-el-gobierno-debe-responder-por-danos-de-vacunas-contra-el-covid-19-en-WtSGc0p36WDDjLAecEY2R4cOVBtR2g.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula multa del CNTV por publicidad sobre reforma previsional",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-multa-del-cntv-por-publicidad-sobre-reforma-previsional",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b74fe6e6-1796330391861-Nj2SIjQZZmH1U4NMFkc639oYNUP5HT.jpg"
   }
  ]
 }
