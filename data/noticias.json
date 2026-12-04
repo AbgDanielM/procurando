@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Concepción declara prescrita acción penal por formalización fuera de plazo",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-concepcion-declara-prescrita-accion-penal-por-formalizacion-fuera-de-plazo",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-concepcion-declara-prescrita-accion-penal-por-formalizacion-fuera-de-plazo-9bEvewU3YgouYGEllbnedN7sdysoos.jpg"
+  },
+  {
+   "titulo": "¿Puedes perder tus vacaciones por estar con licencia médica?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/puedes-perder-tus-vacaciones-por-estar-con-licencia-medica",
+   "fecha": "2026-12-03",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fpuedes-perder-tus-vacaciones-por-estar-con-licencia-medica-BsOBhI5rfIN2WXVcGW2fnmIW0vaidq.jpg"
+  },
+  {
    "titulo": "Corte Suprema reconoce relación laboral de trabajador a honorarios de la JUNJI y declara injustificado su despido",
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-reconoce-relacion-laboral-de-trabajador-a-honorarios-de-la-junji-y-declara",
    "fecha": "2026-12-03",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/fentanilo-contaminado-confirman-procesamiento-de-trece-responsables-de-laboratorio-en-argentina",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f74df076-1796303740901-ZhYkZdjgfPQgQ8mpsGzPhh4fEMvM8R.jpg"
-  },
-  {
-   "titulo": "Tribunal de Contratación Pública declara ilegal adjudicación de licitación del SLEP Maule Costa por alterar criterios de evaluación",
-   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-declara-ilegal-adjudicacion-de-licitacion-del-slep-maule-costa-por",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2Ftcp-valida-exclusion-de-oferta-que-declaro-cinco-buses-cuando-bases-exigian-una-flota-minima-de-seis-2ryZRnAAHLdKrnsmWSOe73wXOoh0Z0.jpg"
-  },
-  {
-   "titulo": "TC avala multa del 200% del avalúo fiscal por loteos irregulares de predios rurales",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-avala-multa-del-200-por-ciento-del-avaluo-fiscal-por-loteos-irregulares-de-predios-rurales",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-avala-multa-del-200-por-ciento-del-avaluo-fiscal-por-loteos-irregulares-de-predios-rurales-MDXxTa89ZPcgWOh2SuDB4qG8hzwx2b.jpg"
   }
  ]
 }
