@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "España 2026: Gran triunfo de la derecha",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/espana-2026-gran-triunfo-de-la-derecha",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fespana-2026-gran-triunfo-de-la-derecha-eygeymmC3e8uwGPmGRdvSxBQj385dT.jpg"
+  },
+  {
    "titulo": "Antonio Baena, nuevo Executive Partner de Cuatrecasas",
    "enlace": "https://www.diarioconstitucional.cl/firma-legal/antonio-baena-nuevo-executive-partner-de-cuatrecasas",
    "fecha": "2026-12-04",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/honorable-por-que",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-28b10700-1796317510990-KjdYFBwTEoNawTTnkoFDg6YzH4HLfM.jpg"
-  },
-  {
-   "titulo": "Corte Suprema desestima demanda por $300 millones contra padre biológico por falta de reconocimiento de paternidad",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento-0wgOXSGjxbwkwpMOQWgtIhVwMHABt8.jpg"
   }
  ]
 }
