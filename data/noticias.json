@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Antonio Baena, nuevo Executive Partner de Cuatrecasas",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/antonio-baena-nuevo-executive-partner-de-cuatrecasas",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fantonio-baena-nuevo-executive-partner-de-cuatrecasas-gztUvPPrlpFWHJ1QeFrEby1XRJrwWA.webp"
+  },
+  {
+   "titulo": "El hambre no es parte de la condena: desnutrición en prisión y deber del Estado",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/el-hambre-no-es-parte-de-la-condena-desnutricion-en-prision-y-deber-del-estado",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-hambre-no-es-parte-de-la-condena-desnutricion-en-prision-y-deber-del-estado-OE7Ke0CHdMwdA3UpJlZq9Y41zNdD8U.jpg"
+  },
+  {
    "titulo": "Corte de Concepción declara prescrita acción penal por formalización fuera de plazo",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-concepcion-declara-prescrita-accion-penal-por-formalizacion-fuera-de-plazo",
    "fecha": "2026-12-04",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento",
    "fecha": "2026-12-03",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-desestima-demanda-por-300-millones-contra-padre-biologico-por-falta-de-reconocimiento-0wgOXSGjxbwkwpMOQWgtIhVwMHABt8.jpg"
-  },
-  {
-   "titulo": "Condenan a cinco años y un día de presidio efectivo a hombre que intentó robar en un domicilio de La Florida",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-cinco-anos-y-un-dia-de-presidio-efectivo-a-hombre-que-intento-robar-en-un-domicilio-de-la",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-73e40a47-1796303577859-tEkmCA3YU3z157BbCeQ7YqjrNfQDX6.jpg"
-  },
-  {
-   "titulo": "Fentanilo contaminado: confirman procesamiento de trece responsables de laboratorio en Argentina",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/fentanilo-contaminado-confirman-procesamiento-de-trece-responsables-de-laboratorio-en-argentina",
-   "fecha": "2026-12-03",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f74df076-1796303740901-ZhYkZdjgfPQgQ8mpsGzPhh4fEMvM8R.jpg"
   }
  ]
 }
