@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contraloría avala aporte de recursos de la Universidad de La Frontera para financiar gastos operativos de FUDEA",
+   "enlace": "https://www.diarioconstitucional.cl/nacional/contraloria-avala-aporte-de-recursos-de-la-universidad-de-la-frontera-para-financiar-gastos",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e4a55a60-1796388691651-5cx8p4LHOKIzODRnt4mVIIiLQDEPjr.jpg"
+  },
+  {
    "titulo": "Tribunal Constitucional revisará proyecto de ley que agiliza la expulsión de extranjeros",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
    "fecha": "2026-12-04",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/tribunal-de-contratacion-publica-declara-parcialmente-ilegal-licitacion-privada-de-carabineros-para",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-nulidad-de-clausulas-abusivas-en-contrato-de-promesa-de-compraventa-XfWy2B7tEJ235Yf6Kqxm8zwwiBIyq6.jpg"
-  },
-  {
-   "titulo": "Justicia europea restringe competencias de la Comisión Europea relativas a planes de neutralidad climática",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-restringe-competencias-de-la-comision-europea-relativas-a-planes-de-neutralidad",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-restringe-competencias-de-la-comision-europea-relativas-a-planes-de-neutralidad-B4Co4JbsKIg0nOQ45tv7aETtzHqykC.jpg"
   }
  ]
 }
