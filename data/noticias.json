@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Menos estudiantes, ¿mejor educación?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/menos-estudiantes-mejor-educacion",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-07%2Fpexels-37811241-lnI6QjaARFV0TmirAGue2PbiQ0s4Re.jpg"
+  },
+  {
+   "titulo": "India aprueba ampliación del Parlamento y nueva delimitación de distritos electorales",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/india-aprueba-ampliacion-del-parlamento-y-nueva-delimitacion-de-distritos-electorales",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8cc0cc2c-1796404927363-cfPVTfbYJxIlzDwOwBMmdCaa7NhRk7.jpg"
+  },
+  {
    "titulo": "Compras navideñas en 24 días: cómo repartir tu presupuesto sin llegar apurado",
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/compras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado",
    "fecha": "2026-12-04",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-multa-del-cntv-por-publicidad-sobre-reforma-previsional",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b74fe6e6-1796330391861-Nj2SIjQZZmH1U4NMFkc639oYNUP5HT.jpg"
-  },
-  {
-   "titulo": "Corte Suprema establece que la acción hipotecaria no prescribe mientras subsista la deuda principal",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-establece-que-la-accion-hipotecaria-no-prescribe-mientras-subsista-la-deuda-principal",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-establece-que-la-accion-hipotecaria-no-prescribe-mientras-subsista-la-deuda-principal-3Rs00bEsvNOxxOfjiDxZbx3sNsFvwQ.jpg"
-  },
-  {
-   "titulo": "Justicia colombiana ordena medidas para garantizar sepultura digna de fallecidos sin familiares conocidos",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-colombiana-ordena-medidas-para-garantizar-sepultura-digna-de-fallecidos-sin-familiares",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-colombiana-ordena-medidas-para-garantizar-sepultura-digna-de-fallecidos-sin-familiares-p3Ygwojf1eAYUbzXyQOckyO7phC15V.jpg"
   }
  ]
 }
