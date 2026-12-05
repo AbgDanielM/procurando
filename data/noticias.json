@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Proyecto de ley busca permitir que pescadores artesanales capturen cuotas no utilizadas del año anterior",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-permitir-que-pescadores-artesanales-capturen-cuotas-no-utilizadas-del-ano",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-permitir-que-pescadores-artesanales-capturen-cuotas-no-utilizadas-del-ano-wwvxlyTSpjaDQHMqD27k3QigUsfoNS.jpg"
+  },
+  {
+   "titulo": "Corte Suprema mantiene condena por drogas al descartar que interrogatorio irregular contaminara registro domiciliario en Copiapó",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-por-drogas-al-descartar-que-interrogatorio-irregular-contaminara",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-condena-por-drogas-al-descartar-que-interrogatorio-irregular-contaminara-UpnswOwSPaKU6K64u2wMBH1hcUn7XL.jpg"
+  },
+  {
+   "titulo": "TC declara inadmisible requerimiento contra norma que permitió sobreseer causa por presunto contrato de arrendamiento falso",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-contra-norma-que-permitio-sobreseer-causa-por-presunto-contrato",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-contra-norma-que-permitio-sobreseer-causa-por-presunto-contrato-TnNZhVF3c3DFzcbfX2uwRfUHnJ5peW.jpg"
+  },
+  {
    "titulo": "Corte Suprema rechaza por extemporáneo recurso de distribuidora eléctrica contra Municipalidad de Pitrufquén por construcciones bajo tendido de alta tensión",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de",
    "fecha": "2026-12-05",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/milicogate-y-plazo-razonable-el-estado-no-tiene-patente-de-corso-para-investigar-indefinidamente",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ff41e514-1796477864577-FkiF77EzvHpvrxZQl2yjy3nQzc4KVq.jpg"
-  },
-  {
-   "titulo": "Corte de La Serena rechaza recurso de protección de postulante a fiscal regional de Valparaíso por estar casada con un fiscal",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-de-proteccion-de-postulante-a-fiscal-regional-de-valparaiso-por",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4e82e3aa-1796439866800-CCD9MFPy0UpljJzoUgwLbbx9QlDzP9.jpg"
-  },
-  {
-   "titulo": "Corte de Rancagua ordena a aseguradora dar cobertura a afiliada diagnosticada con cáncer de mama por rechazo arbitrario",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-rancagua-ordena-a-aseguradora-dar-cobertura-a-afiliada-diagnosticada-con-cancer-de-mama-por",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-488f5550-1796432484945-a7zwwKB3o3PVGY7OUltJL4Vfs0XWMt.jpg"
-  },
-  {
-   "titulo": "Corte rechaza reclamo de colegio multado por protocolos de violencia escolar",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-reclamo-de-colegio-multado-por-protocolos-de-violencia-escolar",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-88c26a10-1796432885385-0PgZMtlG1fYMldccXZPnlEqfveCXVz.jpg"
   }
  ]
 }
