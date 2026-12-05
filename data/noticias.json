@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Juzgado descarta negligencia en muerte de supervisor minero en Iquique",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-descarta-negligencia-en-muerte-de-supervisor-minero-en-iquique",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-44c88113-1796439193619-Zdp7Znhp3E3m7b6xl4NqTVzzRhtQoW.jpg"
+  },
+  {
    "titulo": "Corte Suprema descarta abandono del procedimiento cuando corresponde al juez citar a oír sentencia",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-abandono-del-procedimiento-cuando-corresponde-al-juez-citar-a-oir-sentencia",
    "fecha": "2026-12-04",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-incumplimientos-ambientales-en-tarapaca",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fincumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-SjLNV8oqH9VEnxcdJOcZyGP7Kt1dZz.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de nulidad por falta de prueba de la vulneración del debido proceso",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-nulidad-por-falta-de-prueba-de-la-vulneracion-del-debido-proceso",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de58c38c-1796398826666-rDfL0wNZLLeWcRktbC8IwFPgTIOiKA.jpg"
   }
  ]
 }
