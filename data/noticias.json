@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema descarta abandono del procedimiento cuando corresponde al juez citar a oír sentencia",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-abandono-del-procedimiento-cuando-corresponde-al-juez-citar-a-oir-sentencia",
+   "fecha": "2026-12-04",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-abandono-del-procedimiento-cuando-corresponde-al-juez-citar-a-oir-sentencia-jrsRRTQxu2zrJbs9ikSqjObKwp10TG.jpg"
+  },
+  {
    "titulo": "Corte Suprema de Estados Unidos examinará legalidad de las deportaciones de migrantes a terceros países",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-de-estados-unidos-examinara-legalidad-de-las-deportaciones-de-migrantes-a-terceros",
    "fecha": "2026-12-04",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-nulidad-por-falta-de-prueba-de-la-vulneracion-del-debido-proceso",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de58c38c-1796398826666-rDfL0wNZLLeWcRktbC8IwFPgTIOiKA.jpg"
-  },
-  {
-   "titulo": "Corte de San Miguel avala despido de técnico en enfermería que se negó reiteradamente a atender a nueve pacientes por turno",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-san-miguel-avala-despido-de-tecnico-en-enfermeria-que-se-nego-reiteradamente-a-atender-a",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-697a970b-1796397777149-ZZEEkW2D3Zgny41MsSrLKt7vLJjXBG.jpg"
   }
  ]
 }
