@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte rechaza reclamo de colegio multado por protocolos de violencia escolar",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-reclamo-de-colegio-multado-por-protocolos-de-violencia-escolar",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-88c26a10-1796432885385-0PgZMtlG1fYMldccXZPnlEqfveCXVz.jpg"
+  },
+  {
+   "titulo": "Corte rechaza demanda del Gobierno de Brunéi contra Travel Security por reservas hoteleras de la Cumbre APEC 2019",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-demanda-del-gobierno-de-brunei-contra-travel-security-por-reservas-hoteleras-de-la",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rechaza-demanda-del-gobierno-de-brunei-contra-travel-security-por-reservas-hoteleras-de-la-bIi4u1Dgz7LPtQxmEx7DRYO6493RBO.jpg"
+  },
+  {
+   "titulo": "Corte Suprema argentina revoca condena a periodistas por difundir acusación de oyente anónima contra gobernador de Formosa",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-argentina-revoca-condena-a-periodistas-por-difundir-acusacion-de-oyente-anonima-contra",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-argentina-revoca-condena-a-periodistas-por-difundir-acusacion-de-oyente-anonima-contra-srYGjxi6nvWlxvmAYDQiItt8YdvgZ1.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza protección por demora administrativa y confirma fallo de San Miguel",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-por-demora-administrativa-y-confirma-fallo-de-san-miguel",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d8e43155-1796437235739-5qxpxTeoQF5CRQU374ZevoC72s4UwQ.jpg"
+  },
+  {
    "titulo": "Condenan a seis acusados por fraude de subvenciones con licencias médicas falsas y perjuicio fiscal superior a $5.350 millones",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-acusados-por-fraude-de-subvenciones-con-licencias-medicas-falsas-y-perjuicio-fiscal",
    "fecha": "2026-12-05",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-descarta-negligencia-en-muerte-de-supervisor-minero-en-iquique",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-44c88113-1796439193619-Zdp7Znhp3E3m7b6xl4NqTVzzRhtQoW.jpg"
-  },
-  {
-   "titulo": "Corte Suprema descarta abandono del procedimiento cuando corresponde al juez citar a oír sentencia",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-abandono-del-procedimiento-cuando-corresponde-al-juez-citar-a-oir-sentencia",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-abandono-del-procedimiento-cuando-corresponde-al-juez-citar-a-oir-sentencia-jrsRRTQxu2zrJbs9ikSqjObKwp10TG.jpg"
-  },
-  {
-   "titulo": "Corte Suprema de Estados Unidos examinará legalidad de las deportaciones de migrantes a terceros países",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-de-estados-unidos-examinara-legalidad-de-las-deportaciones-de-migrantes-a-terceros",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4301c8d6-1796427117044-ObIR8EzE9zrfjtGJoFJWOzmyKSqZuI.jpg"
-  },
-  {
-   "titulo": "Senador propone limitar a dos períodos consecutivos la reelección de dirigentes de juntas de vecinos",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/senador-propone-limitar-a-dos-periodos-consecutivos-la-reeleccion-de-dirigentes-de-juntas-de-vecinos",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsenador-propone-limitar-a-dos-periodos-consecutivos-la-reeleccion-de-dirigentes-de-juntas-de-vecinos-j9oIfzXKQlZD3T8LN2rkLZ9Qq8ALH5.jpg"
-  },
-  {
-   "titulo": "TC declara inadmisible requerimiento de exfuncionario de Gendarmería contra norma que permitió su retiro sin sumario previo",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su-UUFiseGPpAOBm0aQ6ksIzIlZxh5gU9.jpg"
   }
  ]
 }
