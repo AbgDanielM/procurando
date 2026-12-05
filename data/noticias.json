@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Condenan a seis acusados por fraude de subvenciones con licencias médicas falsas y perjuicio fiscal superior a $5.350 millones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-acusados-por-fraude-de-subvenciones-con-licencias-medicas-falsas-y-perjuicio-fiscal",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b777c47c-1796437873242-wR6BAl4veghzPeAY3wegKbfN6kGpHN.jpg"
+  },
+  {
+   "titulo": "Justicia europea condena a Francia por sancionar a exjuez y a cineasta tras documental sobre crimen sin resolver",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-condena-a-francia-por-sancionar-a-exjuez-y-a-cineasta-tras-documental-sobre-crimen",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-condena-a-francia-por-sancionar-a-exjuez-y-a-cineasta-tras-documental-sobre-crimen-OWUffXVnMW6QPuJFG5AITlLiwXgR2Z.jpg"
+  },
+  {
+   "titulo": "Juzgado declara indebido despido de prevencionista acusado de falsificar firmas y ordena indemnización",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-declara-indebido-despido-de-prevencionista-acusado-de-falsificar-firmas-y-ordena",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-aa8ef464-1796438422855-RSStHri2JlVeLsMmKnYhQgxZo2fvzM.jpg"
+  },
+  {
+   "titulo": "Imponen arresto domiciliario nocturno a conductor de camión que causó la muerte de un hombre y lesiones a nueve personas en Los Ángeles",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/imponen-arresto-domiciliario-nocturno-a-conductor-de-camion-que-causo-la-muerte-de-un-hombre-y",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0aad2c30-1796438713845-eUOBcBQANDxIX1fpThuA5UVCYsCT5b.jpg"
+  },
+  {
    "titulo": "Contraloría determina que arriendo de inmuebles municipales para eventos culturales no está sujeto a la Ley de Compras Públicas",
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-determina-que-arriendo-de-inmuebles-municipales-para-eventos-culturales-no-esta-sujeto-a",
    "fecha": "2026-12-05",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-de-exfuncionario-de-gendarmeria-contra-norma-que-permitio-su-UUFiseGPpAOBm0aQ6ksIzIlZxh5gU9.jpg"
-  },
-  {
-   "titulo": "Corte Suprema declara inadmisible recurso de unificación de jurisprudencia sobre semana corrida",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-inadmisible-recurso-de-unificacion-de-jurisprudencia-sobre-semana-corrida",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-declara-inadmisible-recurso-de-unificacion-de-jurisprudencia-sobre-semana-corrida-iUkVsCwIGSnorNl55RP9pBYzCcUYQs.jpg"
-  },
-  {
-   "titulo": "Accidentes de tránsito: Los obstáculos procesales para obtener una reparación oportuna de las víctimas",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/accidentes-de-transito-los-obstaculos-procesales-para-obtener-una-reparacion-oportuna-de-las",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcontribuciones%2Ffrancisco-franco-bahamondes-apablaza-fotoTema-1796255368498-nIiDMlOK4NQVypPz9ktiNCvcOIKQmU.jpg"
-  },
-  {
-   "titulo": "Hacia la verdadera especialización de los jueces de la sala especializada en responsabilidad penal adolescente",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/hacia-la-verdadera-especializacion-de-los-jueces-de-la-sala-especializada-en-responsabilidad-penal",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0fbfd3f4-1796407951330-GHzcziec2inMxHZUcuDiKyBoNKAkDE.jpg"
-  },
-  {
-   "titulo": "Menos estudiantes, ¿mejor educación?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/menos-estudiantes-mejor-educacion",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-07%2Fpexels-37811241-lnI6QjaARFV0TmirAGue2PbiQ0s4Re.jpg"
   }
  ]
 }
