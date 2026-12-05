@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema rechaza por extemporáneo recurso de distribuidora eléctrica contra Municipalidad de Pitrufquén por construcciones bajo tendido de alta tensión",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de-OkISOF99bEDA2CGzli7nbsmeAM6Knn.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma rechazo de protección por fraude bancario de casi $15 millones mediante vishing",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-confirma-rechazo-de-proteccion-por-fraude-bancario-de-casi-15-millones-mediante",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-rechazo-de-proteccion-por-fraude-bancario-de-casi-15-millones-mediante-Dc6lRDww2l4OB5dOukxOoCuj40Q7Ld.jpeg"
+  },
+  {
+   "titulo": "Pensiones de gracia",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/pensiones-de-gracia",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fpensiones-de-gracia-oAEnVGQbZWCUBQ2PunucdFfmmv9gCG.jpg"
+  },
+  {
    "titulo": "El delito de existir; mujeres afganas",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-delito-de-existir-mujeres-afganas",
    "fecha": "2026-12-05",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-reclamo-de-colegio-multado-por-protocolos-de-violencia-escolar",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-88c26a10-1796432885385-0PgZMtlG1fYMldccXZPnlEqfveCXVz.jpg"
-  },
-  {
-   "titulo": "Corte rechaza demanda del Gobierno de Brunéi contra Travel Security por reservas hoteleras de la Cumbre APEC 2019",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-demanda-del-gobierno-de-brunei-contra-travel-security-por-reservas-hoteleras-de-la",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rechaza-demanda-del-gobierno-de-brunei-contra-travel-security-por-reservas-hoteleras-de-la-bIi4u1Dgz7LPtQxmEx7DRYO6493RBO.jpg"
-  },
-  {
-   "titulo": "Corte Suprema argentina revoca condena a periodistas por difundir acusación de oyente anónima contra gobernador de Formosa",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-argentina-revoca-condena-a-periodistas-por-difundir-acusacion-de-oyente-anonima-contra",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-argentina-revoca-condena-a-periodistas-por-difundir-acusacion-de-oyente-anonima-contra-srYGjxi6nvWlxvmAYDQiItt8YdvgZ1.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza protección por demora administrativa y confirma fallo de San Miguel",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-por-demora-administrativa-y-confirma-fallo-de-san-miguel",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d8e43155-1796437235739-5qxpxTeoQF5CRQU374ZevoC72s4UwQ.jpg"
   }
  ]
 }
