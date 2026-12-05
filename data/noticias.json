@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contraloría determina que arriendo de inmuebles municipales para eventos culturales no está sujeto a la Ley de Compras Públicas",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-determina-que-arriendo-de-inmuebles-municipales-para-eventos-culturales-no-esta-sujeto-a",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fb1d0798-1796440398695-oNV5rytrdcMFbeQO13vd5zOu20HJF4.jpg"
+  },
+  {
+   "titulo": "Corte rechaza recurso por muro costanero en El Tabo",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-por-muro-costanero-en-el-tabo",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-be827b48-1796440805253-i2w4i24jpkYrthfGwrIIoBOt2d8RHs.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma inadmisibilidad por plazo vencido en acción cautelar",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-confirma-inadmisibilidad-por-plazo-vencido-en-accion-cautelar",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e76ae915-1796441186282-icRmHMn1JvDAxkL3gfwRosBWd6ckm5.jpg"
+  },
+  {
    "titulo": "Juzgado descarta negligencia en muerte de supervisor minero en Iquique",
    "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-descarta-negligencia-en-muerte-de-supervisor-minero-en-iquique",
    "fecha": "2026-12-05",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/menos-estudiantes-mejor-educacion",
    "fecha": "2026-12-04",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-07%2Fpexels-37811241-lnI6QjaARFV0TmirAGue2PbiQ0s4Re.jpg"
-  },
-  {
-   "titulo": "India aprueba ampliación del Parlamento y nueva delimitación de distritos electorales",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/india-aprueba-ampliacion-del-parlamento-y-nueva-delimitacion-de-distritos-electorales",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8cc0cc2c-1796404927363-cfPVTfbYJxIlzDwOwBMmdCaa7NhRk7.jpg"
-  },
-  {
-   "titulo": "Compras navideñas en 24 días: cómo repartir tu presupuesto sin llegar apurado",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/compras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcompras-navidenas-en-24-dias-como-repartir-tu-presupuesto-sin-llegar-apurado-bXizaUAriJovJqvT4HpinSoZ4f8WlF.jpeg"
-  },
-  {
-   "titulo": "SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-incumplimientos-ambientales-en-tarapaca",
-   "fecha": "2026-12-04",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fincumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por-SjLNV8oqH9VEnxcdJOcZyGP7Kt1dZz.jpg"
   }
  ]
 }
