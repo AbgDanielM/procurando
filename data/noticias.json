@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de La Serena rechaza recurso de protección de postulante a fiscal regional de Valparaíso por estar casada con un fiscal",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-de-proteccion-de-postulante-a-fiscal-regional-de-valparaiso-por",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4e82e3aa-1796439866800-CCD9MFPy0UpljJzoUgwLbbx9QlDzP9.jpg"
+  },
+  {
+   "titulo": "Corte de Rancagua ordena a aseguradora dar cobertura a afiliada diagnosticada con cáncer de mama por rechazo arbitrario",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-rancagua-ordena-a-aseguradora-dar-cobertura-a-afiliada-diagnosticada-con-cancer-de-mama-por",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-488f5550-1796432484945-a7zwwKB3o3PVGY7OUltJL4Vfs0XWMt.jpg"
+  },
+  {
    "titulo": "Corte rechaza reclamo de colegio multado por protocolos de violencia escolar",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rechaza-reclamo-de-colegio-multado-por-protocolos-de-violencia-escolar",
    "fecha": "2026-12-05",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-por-muro-costanero-en-el-tabo",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-be827b48-1796440805253-i2w4i24jpkYrthfGwrIIoBOt2d8RHs.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma inadmisibilidad por plazo vencido en acción cautelar",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-confirma-inadmisibilidad-por-plazo-vencido-en-accion-cautelar",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e76ae915-1796441186282-icRmHMn1JvDAxkL3gfwRosBWd6ckm5.jpg"
-  },
-  {
-   "titulo": "Juzgado descarta negligencia en muerte de supervisor minero en Iquique",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-descarta-negligencia-en-muerte-de-supervisor-minero-en-iquique",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-44c88113-1796439193619-Zdp7Znhp3E3m7b6xl4NqTVzzRhtQoW.jpg"
   }
  ]
 }
