@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El delito de existir; mujeres afganas",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-delito-de-existir-mujeres-afganas",
+   "fecha": "2026-12-05",
+   "imagen": ""
+  },
+  {
    "titulo": "¿Qué debe justificar el Estado al ajustar su dotación?",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/que-debe-justificar-el-estado-al-ajustar-su-dotacion",
    "fecha": "2026-12-05",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-por-demora-administrativa-y-confirma-fallo-de-san-miguel",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d8e43155-1796437235739-5qxpxTeoQF5CRQU374ZevoC72s4UwQ.jpg"
-  },
-  {
-   "titulo": "Condenan a seis acusados por fraude de subvenciones con licencias médicas falsas y perjuicio fiscal superior a $5.350 millones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-acusados-por-fraude-de-subvenciones-con-licencias-medicas-falsas-y-perjuicio-fiscal",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b777c47c-1796437873242-wR6BAl4veghzPeAY3wegKbfN6kGpHN.jpg"
   }
  ]
 }
