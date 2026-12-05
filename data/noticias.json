@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "¿Qué debe justificar el Estado al ajustar su dotación?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/que-debe-justificar-el-estado-al-ajustar-su-dotacion",
+   "fecha": "2026-12-05",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-954f58ee-1796480368819-Cpr3aXgiLAOGS3KhAVZcBtqGrMpnSf.jpg"
+  },
+  {
    "titulo": "Compliance y protección de datos personales: el desafío de pasar del cumplimiento formal a la prevención efectiva",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/compliance-y-proteccion-de-datos-personales-el-desafio-de-pasar-del-cumplimiento-formal-a-la",
    "fecha": "2026-12-05",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-acusados-por-fraude-de-subvenciones-con-licencias-medicas-falsas-y-perjuicio-fiscal",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b777c47c-1796437873242-wR6BAl4veghzPeAY3wegKbfN6kGpHN.jpg"
-  },
-  {
-   "titulo": "Justicia europea condena a Francia por sancionar a exjuez y a cineasta tras documental sobre crimen sin resolver",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-condena-a-francia-por-sancionar-a-exjuez-y-a-cineasta-tras-documental-sobre-crimen",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-condena-a-francia-por-sancionar-a-exjuez-y-a-cineasta-tras-documental-sobre-crimen-OWUffXVnMW6QPuJFG5AITlLiwXgR2Z.jpg"
   }
  ]
 }
