@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contratas en el sector público: un régimen en jaque constitucional y convencional",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/contratas-en-el-sector-publico-un-regimen-en-jaque-constitucional-y-convencional",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcontratas-en-el-sector-publico-un-regimen-en-jaque-constitucional-y-convencional-kIBNkXdjgCSz4KsWqRBnaXsAzUmPG9.jpg"
+  },
+  {
+   "titulo": "Berríos Palavecino Abogados inicia el cuarto ciclo de su programa de pasantías",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/berrios-palavecino-abogados-inicia-el-cuarto-ciclo-de-su-programa-de-pasantias",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fberrios-palavecino-abogados-inicia-el-cuarto-ciclo-de-su-programa-de-pasantias-cvyZAJ25083BxaJISzXdN4ZD0L5pW7.jpeg"
+  },
+  {
    "titulo": "42 horas hasta que el empleo nacional repunte",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/42-horas-hasta-que-el-empleo-nacional-repunte",
    "fecha": "2026-12-06",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-reconoce-derecho-de-funcionarios-a-contrata-a-percibir-asignacion-por-cambio-de",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ada17cf3-1796527948347-ji0pUzsyF2BoNQhORghOTMVpppq5qU.jpg"
-  },
-  {
-   "titulo": "Corte de Valparaíso deja sin efecto aprobación de anteproyecto de edificación en predio con obras ya iniciadas en Viña del Mar",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-valparaiso-deja-sin-efecto-aprobacion-de-anteproyecto-de-edificacion-en-predio-con-obras-ya",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-9c51157f-1796528229538-uYFeFjo5VkVPtuCXwGoFoYPLmMekoE.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago deja sin efecto decisión que ordenó entregar estadísticas detalladas del Registro Nacional de Prófugos",
-   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-deja-sin-efecto-decision-que-ordeno-entregar-estadisticas-detalladas-del-registro",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4c8cec1b-1796528491946-jahAayWW5JG73jGrAFSZyYIgsT3Sm2.jpg"
   }
  ]
 }
