@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema anula rebaja del daño moral y restablece indemnización de $25 millones a trabajador agredido en obra de ampliación",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-anula-rebaja-del-dano-moral-y-restablece-indemnizacion-de-25-millones-a-trabajador",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-460ea6a7-1796527067702-21fJ5Ids00rn9ZrE3LHqn4l7Rnq9jX.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago acoge reclamo de la CMF y deja sin efecto orden de entregar información sobre plataformas fintech",
+   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-acoge-reclamo-de-la-cmf-y-deja-sin-efecto-orden-de-entregar-informacion-sobre",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8ab25be5-1796527295503-iRAGKL15b6rPq7BYyV3CHzM5r1BE3r.jpg"
+  },
+  {
+   "titulo": "India promulga reforma constitucional que reserva un tercio de los escaños parlamentarios para mujeres",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/india-promulga-reforma-constitucional-que-reserva-un-tercio-de-los-escanos-parlamentarios-para",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Findia-promulga-reforma-constitucional-que-reserva-un-tercio-de-los-escanos-parlamentarios-para-Hilfpd21ZMyTVhojpjg2YFIpiExGST.jpg"
+  },
+  {
+   "titulo": "Corte exige a isapre ajustar plan de afiliado para equiparar coberturas psiquiátricas con las físicas",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-exige-a-isapre-ajustar-plan-de-afiliado-para-equiparar-coberturas-psiquiatricas-con-las",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5315f116-1796527690470-UMF7YCTYdFLGF4ZBjxdnKdspxP0vQk.jpg"
+  },
+  {
    "titulo": "Contraloría reconoce derecho de funcionarios a contrata a percibir asignación por cambio de residencia",
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-reconoce-derecho-de-funcionarios-a-contrata-a-percibir-asignacion-por-cambio-de",
    "fecha": "2026-12-06",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/prision-preventiva-para-ocho-imputados-por-asociacion-criminal-trafico-de-drogas-y-lavado-de-activos",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8cbca7ae-1796529779268-7bPiSOmSRxIdTDQsLt84ycK00zPy7K.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley busca permitir que pescadores artesanales capturen cuotas no utilizadas del año anterior",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-permitir-que-pescadores-artesanales-capturen-cuotas-no-utilizadas-del-ano",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-permitir-que-pescadores-artesanales-capturen-cuotas-no-utilizadas-del-ano-wwvxlyTSpjaDQHMqD27k3QigUsfoNS.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene condena por drogas al descartar que interrogatorio irregular contaminara registro domiciliario en Copiapó",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-por-drogas-al-descartar-que-interrogatorio-irregular-contaminara",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-condena-por-drogas-al-descartar-que-interrogatorio-irregular-contaminara-UpnswOwSPaKU6K64u2wMBH1hcUn7XL.jpg"
-  },
-  {
-   "titulo": "TC declara inadmisible requerimiento contra norma que permitió sobreseer causa por presunto contrato de arrendamiento falso",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-contra-norma-que-permitio-sobreseer-causa-por-presunto-contrato",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-contra-norma-que-permitio-sobreseer-causa-por-presunto-contrato-TnNZhVF3c3DFzcbfX2uwRfUHnJ5peW.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza por extemporáneo recurso de distribuidora eléctrica contra Municipalidad de Pitrufquén por construcciones bajo tendido de alta tensión",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de-OkISOF99bEDA2CGzli7nbsmeAM6Knn.jpg"
   }
  ]
 }
