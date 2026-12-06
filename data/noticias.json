@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Concepción valida alza del precio del plan de salud aplicada por Isapre Banmédica",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-valida-alza-del-precio-del-plan-de-salud-aplicada-por-isapre-banmedica",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-81561976-1796526688582-56sO23z1lIdecKNKDlh7xEXiv2hyEA.jpg"
+  },
+  {
    "titulo": "Corte Suprema anula rebaja del daño moral y restablece indemnización de $25 millones a trabajador agredido en obra de ampliación",
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-anula-rebaja-del-dano-moral-y-restablece-indemnizacion-de-25-millones-a-trabajador",
    "fecha": "2026-12-06",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/tribunal-rechaza-tutela-laboral-y-acoge-despido-injustificado-en-puerto-montt",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-802ca9a3-1796529599741-Pwlce6UjmZb2ujvqNAie86HMfWfn3N.jpg"
-  },
-  {
-   "titulo": "Prisión preventiva para ocho imputados por asociación criminal, tráfico de drogas y lavado de activos en Rancagua",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/prision-preventiva-para-ocho-imputados-por-asociacion-criminal-trafico-de-drogas-y-lavado-de-activos",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8cbca7ae-1796529779268-7bPiSOmSRxIdTDQsLt84ycK00zPy7K.jpg"
   }
  ]
 }
