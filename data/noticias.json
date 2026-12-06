@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "42 horas hasta que el empleo nacional repunte",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/42-horas-hasta-que-el-empleo-nacional-repunte",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2F42-horas-hasta-que-el-empleo-nacional-repunte-dnDerhb7PEfZv1zQg2FYxTxdlia2P5.jpg"
+  },
+  {
+   "titulo": "Nueva normativa sobre las hipótesis de flagrancia: 12, 24 o 48 horas según quién detiene",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/nueva-normativa-sobre-las-hipotesis-de-flagrancia-12-24-o-48-horas-segun-quien-detiene",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fnueva-normativa-sobre-las-hipotesis-de-flagrancia-12-24-o-48-horas-segun-quien-detiene-bZMYGPUWlyutLUKzql3BbTN4IR2w4T.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza protección contra denegación fundada de carta de nacionalización",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-contra-denegacion-fundada-de-carta-de-nacionalizacion",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-proteccion-contra-denegacion-fundada-de-carta-de-nacionalizacion-rkUuOewqD8kLJKci9QzljZktuNHQiB.jpg"
+  },
+  {
    "titulo": "Proyecto busca exigir cierres de seguridad a prueba de niños en los envases de líquidos de vapeo ante alza de intoxicaciones en menores de 5 años",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-busca-exigir-cierres-de-seguridad-a-prueba-de-ninos-en-los-envases-de-liquidos-de-vapeo",
    "fecha": "2026-12-06",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-deja-sin-efecto-decision-que-ordeno-entregar-estadisticas-detalladas-del-registro",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4c8cec1b-1796528491946-jahAayWW5JG73jGrAFSZyYIgsT3Sm2.jpg"
-  },
-  {
-   "titulo": "Condenan a ocho años de presidio efectivo a hombre que disparó contra conductor de un vehículo en Renca",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-ocho-anos-de-presidio-efectivo-a-hombre-que-disparo-contra-conductor-de-un-vehiculo-en",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-42911ead-1796528728345-S30KRd6WluipURWwkPL57dCW7waXo4.jpg"
-  },
-  {
-   "titulo": "Condenan al Fisco a pagar $80 millones por daño moral a exprisionero torturado por la DINA",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-al-fisco-a-pagar-80-millones-por-dano-moral-a-exprisionero-torturado-por-la-dina",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2df63efb-1796528933325-CnYlj1OPgRuSWwiEwV6LgRfn8iCcj3.jpg"
-  },
-  {
-   "titulo": "Reincidencia específica sostiene prisión preventiva por hurto simple",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/reincidencia-especifica-sostiene-prision-preventiva-por-hurto-simple",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2688c408-1796529261954-GQrOGzbB9F2WNtNSU8TUr1aE0HHAYH.jpg"
   }
  ]
 }
