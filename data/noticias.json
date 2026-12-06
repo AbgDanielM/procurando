@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contraloría reconoce derecho de funcionarios a contrata a percibir asignación por cambio de residencia",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-reconoce-derecho-de-funcionarios-a-contrata-a-percibir-asignacion-por-cambio-de",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ada17cf3-1796527948347-ji0pUzsyF2BoNQhORghOTMVpppq5qU.jpg"
+  },
+  {
+   "titulo": "Corte de Valparaíso deja sin efecto aprobación de anteproyecto de edificación en predio con obras ya iniciadas en Viña del Mar",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-valparaiso-deja-sin-efecto-aprobacion-de-anteproyecto-de-edificacion-en-predio-con-obras-ya",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-9c51157f-1796528229538-uYFeFjo5VkVPtuCXwGoFoYPLmMekoE.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago deja sin efecto decisión que ordenó entregar estadísticas detalladas del Registro Nacional de Prófugos",
+   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-deja-sin-efecto-decision-que-ordeno-entregar-estadisticas-detalladas-del-registro",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4c8cec1b-1796528491946-jahAayWW5JG73jGrAFSZyYIgsT3Sm2.jpg"
+  },
+  {
+   "titulo": "Condenan a ocho años de presidio efectivo a hombre que disparó contra conductor de un vehículo en Renca",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-ocho-anos-de-presidio-efectivo-a-hombre-que-disparo-contra-conductor-de-un-vehiculo-en",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-42911ead-1796528728345-S30KRd6WluipURWwkPL57dCW7waXo4.jpg"
+  },
+  {
    "titulo": "Condenan al Fisco a pagar $80 millones por daño moral a exprisionero torturado por la DINA",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-al-fisco-a-pagar-80-millones-por-dano-moral-a-exprisionero-torturado-por-la-dina",
    "fecha": "2026-12-06",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-por-extemporaneo-recurso-de-distribuidora-electrica-contra-municipalidad-de-OkISOF99bEDA2CGzli7nbsmeAM6Knn.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma rechazo de protección por fraude bancario de casi $15 millones mediante vishing",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-confirma-rechazo-de-proteccion-por-fraude-bancario-de-casi-15-millones-mediante",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-rechazo-de-proteccion-por-fraude-bancario-de-casi-15-millones-mediante-Dc6lRDww2l4OB5dOukxOoCuj40Q7Ld.jpeg"
-  },
-  {
-   "titulo": "Pensiones de gracia",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/pensiones-de-gracia",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fpensiones-de-gracia-oAEnVGQbZWCUBQ2PunucdFfmmv9gCG.jpg"
-  },
-  {
-   "titulo": "El delito de existir; mujeres afganas",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-delito-de-existir-mujeres-afganas",
-   "fecha": "2026-12-05",
-   "imagen": ""
-  },
-  {
-   "titulo": "¿Qué debe justificar el Estado al ajustar su dotación?",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/que-debe-justificar-el-estado-al-ajustar-su-dotacion",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-954f58ee-1796480368819-Cpr3aXgiLAOGS3KhAVZcBtqGrMpnSf.jpg"
   }
  ]
 }
