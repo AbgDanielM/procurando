@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Proyecto busca exigir cierres de seguridad a prueba de niños en los envases de líquidos de vapeo ante alza de intoxicaciones en menores de 5 años",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-busca-exigir-cierres-de-seguridad-a-prueba-de-ninos-en-los-envases-de-liquidos-de-vapeo",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-busca-exigir-cierres-de-seguridad-a-prueba-de-ninos-en-los-envases-de-liquidos-de-vapeo-fX1zYvBcjRLIgoRALoXf0wZfN0QKsM.jpg"
+  },
+  {
    "titulo": "Corte de Concepción valida alza del precio del plan de salud aplicada por Isapre Banmédica",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-valida-alza-del-precio-del-plan-de-salud-aplicada-por-isapre-banmedica",
    "fecha": "2026-12-06",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/reincidencia-especifica-sostiene-prision-preventiva-por-hurto-simple",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2688c408-1796529261954-GQrOGzbB9F2WNtNSU8TUr1aE0HHAYH.jpg"
-  },
-  {
-   "titulo": "Tribunal rechaza tutela laboral y acoge despido injustificado en Puerto Montt",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/tribunal-rechaza-tutela-laboral-y-acoge-despido-injustificado-en-puerto-montt",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-802ca9a3-1796529599741-Pwlce6UjmZb2ujvqNAie86HMfWfn3N.jpg"
   }
  ]
 }
