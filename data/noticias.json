@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Condenan al Fisco a pagar $80 millones por daño moral a exprisionero torturado por la DINA",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-al-fisco-a-pagar-80-millones-por-dano-moral-a-exprisionero-torturado-por-la-dina",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2df63efb-1796528933325-CnYlj1OPgRuSWwiEwV6LgRfn8iCcj3.jpg"
+  },
+  {
+   "titulo": "Reincidencia específica sostiene prisión preventiva por hurto simple",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/reincidencia-especifica-sostiene-prision-preventiva-por-hurto-simple",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2688c408-1796529261954-GQrOGzbB9F2WNtNSU8TUr1aE0HHAYH.jpg"
+  },
+  {
+   "titulo": "Tribunal rechaza tutela laboral y acoge despido injustificado en Puerto Montt",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/tribunal-rechaza-tutela-laboral-y-acoge-despido-injustificado-en-puerto-montt",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-802ca9a3-1796529599741-Pwlce6UjmZb2ujvqNAie86HMfWfn3N.jpg"
+  },
+  {
+   "titulo": "Prisión preventiva para ocho imputados por asociación criminal, tráfico de drogas y lavado de activos en Rancagua",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/prision-preventiva-para-ocho-imputados-por-asociacion-criminal-trafico-de-drogas-y-lavado-de-activos",
+   "fecha": "2026-12-06",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8cbca7ae-1796529779268-7bPiSOmSRxIdTDQsLt84ycK00zPy7K.jpg"
+  },
+  {
    "titulo": "Proyecto de ley busca permitir que pescadores artesanales capturen cuotas no utilizadas del año anterior",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-permitir-que-pescadores-artesanales-capturen-cuotas-no-utilizadas-del-ano",
    "fecha": "2026-12-05",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/que-debe-justificar-el-estado-al-ajustar-su-dotacion",
    "fecha": "2026-12-05",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-954f58ee-1796480368819-Cpr3aXgiLAOGS3KhAVZcBtqGrMpnSf.jpg"
-  },
-  {
-   "titulo": "Compliance y protección de datos personales: el desafío de pasar del cumplimiento formal a la prevención efectiva",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/compliance-y-proteccion-de-datos-personales-el-desafio-de-pasar-del-cumplimiento-formal-a-la",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcompliance-y-proteccion-de-datos-personales-el-desafio-de-pasar-del-cumplimiento-formal-a-la-VMrhb2vbu0UhwV5N0ccGstUgAy6geP.jpg"
-  },
-  {
-   "titulo": "Muriel Herrera llega a GNP_Canales",
-   "enlace": "https://www.diarioconstitucional.cl/firma-legal/muriel-herrera-llega-a-gnpcanales",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmuriel-herrera-llega-a-gnpcanales-YE4NHUtwfzpJrU1JAnCiHgsmtezdon.jpg"
-  },
-  {
-   "titulo": "Ciberseguridad: la prueba de la coordinación",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/ciberseguridad-la-prueba-de-la-coordinacion",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fciberseguridad-la-prueba-de-la-coordinacion-l8G51MiAUBVJRZS6p2C9aKjWI4uSKN.jpg"
-  },
-  {
-   "titulo": "Milicogate y plazo razonable: el estado no tiene patente de corso para investigar indefinidamente",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/milicogate-y-plazo-razonable-el-estado-no-tiene-patente-de-corso-para-investigar-indefinidamente",
-   "fecha": "2026-12-05",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ff41e514-1796477864577-FkiF77EzvHpvrxZQl2yjy3nQzc4KVq.jpg"
   }
  ]
 }
