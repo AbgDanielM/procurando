@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "La credencial que dicta sentencia: síndrome de Down, Ley 18.600 y las sillas vacías del 3 de diciembre",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fla-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre-U1zqYyCCgKr8owHYhRQg8nd8JhSpV6.jpg"
+  },
+  {
    "titulo": "Caso Maersk Saltoro: 3 claves sobre limitación de responsabilidad marítima en Chile",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/caso-maersk-saltoro-3-claves-sobre-limitacion-de-responsabilidad-maritima-en-chile",
    "fecha": "2026-12-07",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-valida-alza-del-precio-del-plan-de-salud-aplicada-por-isapre-banmedica",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-81561976-1796526688582-56sO23z1lIdecKNKDlh7xEXiv2hyEA.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula rebaja del daño moral y restablece indemnización de $25 millones a trabajador agredido en obra de ampliación",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-anula-rebaja-del-dano-moral-y-restablece-indemnizacion-de-25-millones-a-trabajador",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-460ea6a7-1796527067702-21fJ5Ids00rn9ZrE3LHqn4l7Rnq9jX.jpg"
   }
  ]
 }
