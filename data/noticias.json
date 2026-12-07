@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Justicia italiana dictamina que es ilegal rebajar salario de reclusos que realizan trabajos en cárceles",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-italiana-dictamina-que-es-ilegal-rebajar-salario-de-reclusos-que-realizan-trabajos-en",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-italiana-dictamina-que-es-ilegal-rebajar-salario-de-reclusos-que-realizan-trabajos-n9L4ZE8UQn0fbiJTltPYCPFgX52lCb.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma multa a municipio por incumplir protocolos de maltrato escolar y agresiones sexuales",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-multa-a-municipio-por-incumplir-protocolos-de-maltrato-escolar-y-agresiones",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-multa-a-municipio-por-incumplir-protocolos-de-maltrato-escolar-y-agresiones-k68Y4PYCUwx8DEj9P6x7luIGTPhPuM.jpg"
+  },
+  {
+   "titulo": "Juzgado condena al Fisco a pagar $35 millones a carabinero herido por disparo accidental en una comisaría",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-condena-al-fisco-a-pagar-35-millones-a-carabinero-herido-por-disparo-accidental-en-una",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-09ac653f-1796610283480-6u4hdpozQAP6iPhyoPSc0DUAmtQXOU.jpg"
+  },
+  {
+   "titulo": "Corte Suprema avala rescisión por lesión enorme de cesión de derechos hereditarios sobre un inmueble",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-rescision-por-lesion-enorme-de-cesion-de-derechos-hereditarios-sobre-un-inmueble",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-rescision-por-lesion-enorme-de-cesion-de-derechos-hereditarios-sobre-un-inmueble-lavWYXY0HJMSs5nlg2D3ENlN0hR5iN.jpg"
+  },
+  {
+   "titulo": "Corte Suprema establece que las demandas contra Gendarmería deben dirigirse contra el Fisco",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-establece-que-las-demandas-contra-gendarmeria-deben-dirigirse-contra-el-fisco",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-establece-que-las-demandas-contra-gendarmeria-deben-dirigirse-contra-el-fisco-2L7DNlpgmtEjM2AChldfTMvUm8vIQQ.jpg"
+  },
+  {
+   "titulo": "Corte rechaza recurso por descuentos de crédito social que se se alegó se encontraría prescrito",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-por-descuentos-de-credito-social-que-se-se-alego-se-encontraria-prescrito",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-18c3ce73-1796609485501-yqr7iKvPseO11tiiVDNLMfP5qKR2gj.jpg"
+  },
+  {
    "titulo": "Corte Suprema confirma condena por microtráfico en El Monte y establece que ser consumidor no excluye el tráfico de drogas",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-condena-por-microtrafico-en-el-monte-y-establece-que-ser-consumidor-no",
    "fecha": "2026-12-07",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-dictamina-que-carabineros-no-puede-suprimir-asignaciones-economicas-antes-de-notificar",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24d742ee-1796608716409-MOflShWEEWQW84ZZKPhsoINFRBzpE2.jpg"
-  },
-  {
-   "titulo": "TC declara inadmisible requerimiento contra norma que impide dictar órdenes de no innovar en juicios de arrendamiento",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-contra-norma-que-impide-dictar-ordenes-de-no-innovar-en-juicios",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-contra-norma-que-impide-dictar-ordenes-de-no-innovar-en-juicios-jKPdtlPdFkmGDyNDHDyoHiEOrrmwiR.jpg"
-  },
-  {
-   "titulo": "Contratas en el sector público: un régimen en jaque constitucional y convencional",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/contratas-en-el-sector-publico-un-regimen-en-jaque-constitucional-y-convencional",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcontratas-en-el-sector-publico-un-regimen-en-jaque-constitucional-y-convencional-kIBNkXdjgCSz4KsWqRBnaXsAzUmPG9.jpg"
-  },
-  {
-   "titulo": "Berríos Palavecino Abogados inicia el cuarto ciclo de su programa de pasantías",
-   "enlace": "https://www.diarioconstitucional.cl/firma-legal/berrios-palavecino-abogados-inicia-el-cuarto-ciclo-de-su-programa-de-pasantias",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fberrios-palavecino-abogados-inicia-el-cuarto-ciclo-de-su-programa-de-pasantias-cvyZAJ25083BxaJISzXdN4ZD0L5pW7.jpeg"
-  },
-  {
-   "titulo": "42 horas hasta que el empleo nacional repunte",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/42-horas-hasta-que-el-empleo-nacional-repunte",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2F42-horas-hasta-que-el-empleo-nacional-repunte-dnDerhb7PEfZv1zQg2FYxTxdlia2P5.jpg"
-  },
-  {
-   "titulo": "Nueva normativa sobre las hipótesis de flagrancia: 12, 24 o 48 horas según quién detiene",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/nueva-normativa-sobre-las-hipotesis-de-flagrancia-12-24-o-48-horas-segun-quien-detiene",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fnueva-normativa-sobre-las-hipotesis-de-flagrancia-12-24-o-48-horas-segun-quien-detiene-bZMYGPUWlyutLUKzql3BbTN4IR2w4T.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza protección contra denegación fundada de carta de nacionalización",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-proteccion-contra-denegacion-fundada-de-carta-de-nacionalizacion",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-proteccion-contra-denegacion-fundada-de-carta-de-nacionalizacion-rkUuOewqD8kLJKci9QzljZktuNHQiB.jpg"
   }
  ]
 }
