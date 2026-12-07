@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "TC revisará norma que limita la apelación en juicios de arrendamiento de predios urbanos",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-revisara-norma-que-limita-la-apelacion-en-juicios-de-arrendamiento-de-predios-urbanos",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-revisara-norma-que-limita-la-apelacion-en-juicios-de-arrendamiento-de-predios-urbanos-m4o80hTkoxkfJ2yHo9heaU8UOgKv7d.jpg"
+  },
+  {
+   "titulo": "Corte Suprema avala suspensión de estudiante con autismo por conductas que pusieron en riesgo a la comunidad escolar",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-suspension-de-estudiante-con-autismo-por-conductas-que-pusieron-en-riesgo-a-la",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-suspension-de-estudiante-con-autismo-por-conductas-que-pusieron-en-riesgo-a-la-ri52pbsp6LQHQfymqFrxnzQ46blS2r.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago confirma despido injustificado de trabajador que marcó la asistencia de un compañero ausente",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-santiago-confirma-despido-injustificado-de-trabajador-que-marco-la-asistencia-de-un",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-despido-injustificado-de-trabajador-que-marco-la-asistencia-de-un-WH5mUBEbaY0RSiqczeXQOjpPBVSB0q.jpg"
+  },
+  {
    "titulo": "Justicia italiana dictamina que es ilegal rebajar salario de reclusos que realizan trabajos en cárceles",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-italiana-dictamina-que-es-ilegal-rebajar-salario-de-reclusos-que-realizan-trabajos-en",
    "fecha": "2026-12-07",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fla-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre-U1zqYyCCgKr8owHYhRQg8nd8JhSpV6.jpg"
-  },
-  {
-   "titulo": "Caso Maersk Saltoro: 3 claves sobre limitación de responsabilidad marítima en Chile",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/caso-maersk-saltoro-3-claves-sobre-limitacion-de-responsabilidad-maritima-en-chile",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcaso-maersk-saltoro-3-claves-sobre-limitacion-de-responsabilidad-maritima-en-chile-naI6nml30EclmaRGCqQTJf7CgwFKIP.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma expulsión de extranjera por ingreso irregular al país",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-expulsion-de-extranjera-por-ingreso-irregular-al-pais",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0d972e94-1796609260603-YFAVNfT5qZSjlebrQyIofjUORiyF49.jpg"
-  },
-  {
-   "titulo": "Contraloría dictamina que Carabineros no puede suprimir asignaciones económicas antes de notificar el traslado del funcionario",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-dictamina-que-carabineros-no-puede-suprimir-asignaciones-economicas-antes-de-notificar",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24d742ee-1796608716409-MOflShWEEWQW84ZZKPhsoINFRBzpE2.jpg"
   }
  ]
 }
