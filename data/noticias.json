@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Norma que limita el recurso de apelación en el procedimiento laboral será revisada por el Tribunal Constitucional",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/norma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fnorma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal-umDBh89LiDAlwOlpNCv5IYwtEE3mzr.jpg"
+  },
+  {
    "titulo": "VPN y protección de datos: qué deben considerar las empresas chilenas",
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/vpn-y-proteccion-de-datos-que-deben-considerar-las-empresas-chilenas",
    "fecha": "2026-12-07",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-condena-por-microtrafico-en-el-monte-y-establece-que-ser-consumidor-no",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-condena-por-microtrafico-en-el-monte-y-establece-que-ser-consumidor-no-RjjCIlqkELCzS4BvEOtazNGp9z6dE4.jpg"
-  },
-  {
-   "titulo": "Justicia europea avala sistema de negociación colectiva de Suecia en conflicto con sindicatos portuarios",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-avala-sistema-de-negociacion-colectiva-de-suecia-en-conflicto-con-sindicatos",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-avala-sistema-de-negociacion-colectiva-de-suecia-en-conflicto-con-sindicatos-aOk04G9sNkq3LJxRtDdSWl0Va83tDj.jpg"
   }
  ]
 }
