@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Caso Maersk Saltoro: 3 claves sobre limitación de responsabilidad marítima en Chile",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/caso-maersk-saltoro-3-claves-sobre-limitacion-de-responsabilidad-maritima-en-chile",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcaso-maersk-saltoro-3-claves-sobre-limitacion-de-responsabilidad-maritima-en-chile-naI6nml30EclmaRGCqQTJf7CgwFKIP.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma expulsión de extranjera por ingreso irregular al país",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-expulsion-de-extranjera-por-ingreso-irregular-al-pais",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0d972e94-1796609260603-YFAVNfT5qZSjlebrQyIofjUORiyF49.jpg"
+  },
+  {
+   "titulo": "Contraloría dictamina que Carabineros no puede suprimir asignaciones económicas antes de notificar el traslado del funcionario",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-dictamina-que-carabineros-no-puede-suprimir-asignaciones-economicas-antes-de-notificar",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24d742ee-1796608716409-MOflShWEEWQW84ZZKPhsoINFRBzpE2.jpg"
+  },
+  {
    "titulo": "TC declara inadmisible requerimiento contra norma que impide dictar órdenes de no innovar en juicios de arrendamiento",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-contra-norma-que-impide-dictar-ordenes-de-no-innovar-en-juicios",
    "fecha": "2026-12-07",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-anula-rebaja-del-dano-moral-y-restablece-indemnizacion-de-25-millones-a-trabajador",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-460ea6a7-1796527067702-21fJ5Ids00rn9ZrE3LHqn4l7Rnq9jX.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago acoge reclamo de la CMF y deja sin efecto orden de entregar información sobre plataformas fintech",
-   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/corte-de-santiago-acoge-reclamo-de-la-cmf-y-deja-sin-efecto-orden-de-entregar-informacion-sobre",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8ab25be5-1796527295503-iRAGKL15b6rPq7BYyV3CHzM5r1BE3r.jpg"
-  },
-  {
-   "titulo": "India promulga reforma constitucional que reserva un tercio de los escaños parlamentarios para mujeres",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/india-promulga-reforma-constitucional-que-reserva-un-tercio-de-los-escanos-parlamentarios-para",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Findia-promulga-reforma-constitucional-que-reserva-un-tercio-de-los-escanos-parlamentarios-para-Hilfpd21ZMyTVhojpjg2YFIpiExGST.jpg"
-  },
-  {
-   "titulo": "Corte exige a isapre ajustar plan de afiliado para equiparar coberturas psiquiátricas con las físicas",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-exige-a-isapre-ajustar-plan-de-afiliado-para-equiparar-coberturas-psiquiatricas-con-las",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5315f116-1796527690470-UMF7YCTYdFLGF4ZBjxdnKdspxP0vQk.jpg"
   }
  ]
 }
