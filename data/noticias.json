@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "VPN y protección de datos: qué deben considerar las empresas chilenas",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/vpn-y-proteccion-de-datos-que-deben-considerar-las-empresas-chilenas",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fvpn-y-proteccion-de-datos-que-deben-considerar-las-empresas-chilenas-btroJ0owjsQEgwIB68ycpY6GRXBmnH.jpg"
+  },
+  {
    "titulo": "TC revisará norma que limita la apelación en juicios de arrendamiento de predios urbanos",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-revisara-norma-que-limita-la-apelacion-en-juicios-de-arrendamiento-de-predios-urbanos",
    "fecha": "2026-12-07",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-avala-sistema-de-negociacion-colectiva-de-suecia-en-conflicto-con-sindicatos",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-avala-sistema-de-negociacion-colectiva-de-suecia-en-conflicto-con-sindicatos-aOk04G9sNkq3LJxRtDdSWl0Va83tDj.jpg"
-  },
-  {
-   "titulo": "La credencial que dicta sentencia: síndrome de Down, Ley 18.600 y las sillas vacías del 3 de diciembre",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fla-credencial-que-dicta-sentencia-sindrome-de-down-ley-18600-y-las-sillas-vacias-del-3-de-diciembre-U1zqYyCCgKr8owHYhRQg8nd8JhSpV6.jpg"
   }
  ]
 }
