@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "TC declara inadmisible requerimiento contra norma que impide dictar órdenes de no innovar en juicios de arrendamiento",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-inadmisible-requerimiento-contra-norma-que-impide-dictar-ordenes-de-no-innovar-en-juicios",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-declara-inadmisible-requerimiento-contra-norma-que-impide-dictar-ordenes-de-no-innovar-en-juicios-jKPdtlPdFkmGDyNDHDyoHiEOrrmwiR.jpg"
+  },
+  {
    "titulo": "Contratas en el sector público: un régimen en jaque constitucional y convencional",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/contratas-en-el-sector-publico-un-regimen-en-jaque-constitucional-y-convencional",
    "fecha": "2026-12-06",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-exige-a-isapre-ajustar-plan-de-afiliado-para-equiparar-coberturas-psiquiatricas-con-las",
    "fecha": "2026-12-06",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5315f116-1796527690470-UMF7YCTYdFLGF4ZBjxdnKdspxP0vQk.jpg"
-  },
-  {
-   "titulo": "Contraloría reconoce derecho de funcionarios a contrata a percibir asignación por cambio de residencia",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-reconoce-derecho-de-funcionarios-a-contrata-a-percibir-asignacion-por-cambio-de",
-   "fecha": "2026-12-06",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ada17cf3-1796527948347-ji0pUzsyF2BoNQhORghOTMVpppq5qU.jpg"
   }
  ]
 }
