@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "La transcripción de audio con IA es rápida, pero no conviene fiarse a ciegas",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/la-transcripcion-de-audio-con-ia-es-rapida-pero-no-conviene-fiarse-a-ciegas",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-transcripcion-de-audio-con-ia-es-rapida-pero-no-conviene-fiarse-a-ciegas-NKn8PpAXmgMvJCJweBByYLachIwyGo.jpg"
+  },
+  {
    "titulo": "Corte rechaza recurso de egresados de Derecho de la UNICIT que buscaban un mecanismo especial de titulación",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-egresados-de-derecho-de-la-unicit-que-buscaban-un-mecanismo-especial-de",
    "fecha": "2026-12-08",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-acoge-amparo-y-anula-prision-preventiva-sucesiva-decretada-en-chile-chico",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5c4d1e27-1796702244629-pYq6hMVcwcRvKsnMJaZQArWZBjHDxp.jpg"
-  },
-  {
-   "titulo": "Corte Suprema analizará demanda por oraciones judías en casa en Ohio",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-analizara-demanda-por-oraciones-judias-en-casa-en-ohio",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4a6ec5ac-1796703223573-kQ3XNbC1qdpOYjoBbh9eVIscc9vT3K.jpg"
   }
  ]
 }
