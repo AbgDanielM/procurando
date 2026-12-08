@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Juzgado condena al Fisco a pagar $8 millones por daño moral a cónyuge e hijos de trabajador minero torturado tras el golpe de 1973",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-condena-al-fisco-a-pagar-8-millones-por-dano-moral-a-conyuge-e-hijos-de-trabajador-minero",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a22a07aa-1796701076789-gjPoGjsRE3EYjj8tN97b3CNvraceZW.jpg"
+  },
+  {
+   "titulo": "Corte de Talca niega libertad condicional por riesgo de reincidencia",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-niega-libertad-condicional-por-riesgo-de-reincidencia",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-07a33688-1796701433260-9wYyIPuQWSLDdC0KzKaJjmBfpDa7Il.jpg"
+  },
+  {
+   "titulo": "Corte Suprema anula fallo que concedió intereses no pedidos y ordena pagar $15,9 millones por daños a vehículo",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-que-concedio-intereses-no-pedidos-y-ordena-pagar-159-millones-por-danos-a",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-cc773ebd-1796701982159-QdsDBX9cYSXvwnYpYsq5KqwAluCvRM.jpg"
+  },
+  {
+   "titulo": "Corte acoge amparo y anula prisión preventiva sucesiva decretada en Chile Chico",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-acoge-amparo-y-anula-prision-preventiva-sucesiva-decretada-en-chile-chico",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5c4d1e27-1796702244629-pYq6hMVcwcRvKsnMJaZQArWZBjHDxp.jpg"
+  },
+  {
+   "titulo": "Corte Suprema analizará demanda por oraciones judías en casa en Ohio",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-analizara-demanda-por-oraciones-judias-en-casa-en-ohio",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4a6ec5ac-1796703223573-kQ3XNbC1qdpOYjoBbh9eVIscc9vT3K.jpg"
+  },
+  {
    "titulo": "CS mantiene reconocimiento de vínculo laboral con ex trabajadores a honorarios y condena a municipio al pago de cotizaciones previsionales",
    "enlace": "https://www.diarioconstitucional.cl/laboral/cs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio",
    "fecha": "2026-12-07",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-derecho-politico-y-la-teoria-del-estado",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-derecho-politico-y-la-teoria-del-estado-o5l8VjfcRccPjXhteblTJlF38190p6.jpg"
-  },
-  {
-   "titulo": "¿Puede un colegio suspender a un niño TEA?",
-   "enlace": "https://www.diarioconstitucional.cl/videos/puede-un-colegio-suspender-a-un-nino-tea",
-   "fecha": "2026-12-07",
-   "imagen": ""
-  },
-  {
-   "titulo": "Proyecto de ley busca habilitar a municipios para presentar querellas por delitos graves cometidos en sus comunas",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-habilitar-a-municipios-para-presentar-querellas-por-delitos-graves-cometidos",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-habilitar-a-municipios-para-presentar-querellas-por-delitos-graves-cometidos-d0rBxO8Jv97YiAW3W5GRD4mwvaFso8.jpg"
-  },
-  {
-   "titulo": "Corte Suprema invalida de oficio fallo que justificó despidos tras una nueva valoración de la prueba",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-invalida-de-oficio-fallo-que-justifico-despidos-tras-una-nueva-valoracion-de-la-prueba",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-01bff1af-1796678721169-cUciN74XnfNSd1Lk324CPdl6V6474d.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma que el robo frustrado en lugar habitado debe sancionarse como delito consumado",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-que-el-robo-frustrado-en-lugar-habitado-debe-sancionarse-como-delito",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-que-el-robo-frustrado-en-lugar-habitado-debe-sancionarse-como-delito-WvUSivXw4zjJlmWXxiMxhk7Xvk5h0u.jpg"
-  },
-  {
-   "titulo": "Norma que limita el recurso de apelación en el procedimiento laboral será revisada por el Tribunal Constitucional",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/norma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fnorma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal-umDBh89LiDAlwOlpNCv5IYwtEE3mzr.jpg"
   }
  ]
 }
