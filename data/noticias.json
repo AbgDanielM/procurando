@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "CS mantiene reconocimiento de vínculo laboral con ex trabajadores a honorarios y condena a municipio al pago de cotizaciones previsionales",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/cs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio-R0zoLacR8h9zy52fZ3noLYu3ThJS17.jpg"
+  },
+  {
+   "titulo": "Corte Suprema exige tres cartas de pago consecutivas para presumir canceladas rentas de arrendamiento previas",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-exige-tres-cartas-de-pago-consecutivas-para-presumir-canceladas-rentas-de",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-exige-tres-cartas-de-pago-consecutivas-para-presumir-canceladas-rentas-de-4OMBhrTvvBxWaGEUBFMEbgSOYdhrG0.jpg"
+  },
+  {
+   "titulo": "Corte de Punta Arenas confirma condena por violación reiterada y descarta prescripción de la acción penal",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-punta-arenas-confirma-condena-por-violacion-reiterada-y-descarta-prescripcion-de-la-accion",
+   "fecha": "2026-12-07",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-punta-arenas-confirma-condena-por-violacion-reiterada-y-descarta-prescripcion-de-la-accion-4cthmcP3f12v5GVUp4aldxkRQSvAgM.jpg"
+  },
+  {
    "titulo": "Corte de Antofagasta ordena al Registro Civil reconocer filiación materna acreditada en partida de nacimiento de 1934",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-antofagasta-ordena-al-registro-civil-reconocer-filiacion-materna-acreditada-en-partida-de",
    "fecha": "2026-12-07",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/norma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fnorma-que-limita-el-recurso-de-apelacion-en-el-procedimiento-laboral-sera-revisada-por-el-tribunal-umDBh89LiDAlwOlpNCv5IYwtEE3mzr.jpg"
-  },
-  {
-   "titulo": "VPN y protección de datos: qué deben considerar las empresas chilenas",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/vpn-y-proteccion-de-datos-que-deben-considerar-las-empresas-chilenas",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fvpn-y-proteccion-de-datos-que-deben-considerar-las-empresas-chilenas-btroJ0owjsQEgwIB68ycpY6GRXBmnH.jpg"
-  },
-  {
-   "titulo": "TC revisará norma que limita la apelación en juicios de arrendamiento de predios urbanos",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-revisara-norma-que-limita-la-apelacion-en-juicios-de-arrendamiento-de-predios-urbanos",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftc-revisara-norma-que-limita-la-apelacion-en-juicios-de-arrendamiento-de-predios-urbanos-m4o80hTkoxkfJ2yHo9heaU8UOgKv7d.jpg"
-  },
-  {
-   "titulo": "Corte Suprema avala suspensión de estudiante con autismo por conductas que pusieron en riesgo a la comunidad escolar",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-suspension-de-estudiante-con-autismo-por-conductas-que-pusieron-en-riesgo-a-la",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-suspension-de-estudiante-con-autismo-por-conductas-que-pusieron-en-riesgo-a-la-ri52pbsp6LQHQfymqFrxnzQ46blS2r.jpg"
   }
  ]
 }
