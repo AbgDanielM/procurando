@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte rechaza recurso de egresados de Derecho de la UNICIT que buscaban un mecanismo especial de titulación",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-egresados-de-derecho-de-la-unicit-que-buscaban-un-mecanismo-especial-de",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rechaza-recurso-de-egresados-de-derecho-de-la-unicit-que-buscaban-un-mecanismo-especial-de-kQnhmzXoP1MPDsnIwETUzqvlt5x1tZ.jpg"
+  },
+  {
    "titulo": "Corte de La Serena rechaza recurso y mantiene destitución de dirigente gremial por video que menoscababa a trabajadores",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-y-mantiene-destitucion-de-dirigente-gremial-por-video-que",
    "fecha": "2026-12-08",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-analizara-demanda-por-oraciones-judias-en-casa-en-ohio",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4a6ec5ac-1796703223573-kQ3XNbC1qdpOYjoBbh9eVIscc9vT3K.jpg"
-  },
-  {
-   "titulo": "CS mantiene reconocimiento de vínculo laboral con ex trabajadores a honorarios y condena a municipio al pago de cotizaciones previsionales",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/cs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio-R0zoLacR8h9zy52fZ3noLYu3ThJS17.jpg"
   }
  ]
 }
