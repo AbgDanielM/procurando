@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Concepción ordena reabrir calle Macaya en Talcahuano",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-concepcion-ordena-reabrir-calle-macaya-en-talcahuano",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-concepcion-ordena-reabrir-calle-macaya-en-talcahuano-WyL4Jh9n6QYngxEx0HG40Ypl7yBXHP.jpg"
+  },
+  {
    "titulo": "Requerimiento de alcalde de Coronel que busca evitar su suspensión del cargo tras acusación por cohecho será conocido por el TC",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/requerimiento-de-alcalde-de-coronel-que-busca-evitar-su-suspension-del-cargo-tras-acusacion-por",
    "fecha": "2026-12-08",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-orden-de-detencion-contra-condenado-con-discapacidad-visual",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43fb87a7-1796697341460-FoqAL3zvqT0ax54fBiFzVMUwnn13kW.jpg"
-  },
-  {
-   "titulo": "Corte de La Serena condena a tres exintegrantes de Consejo de Guerra por homicidio de detenido fusilado en Pisagua en 1973",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-la-serena-condena-a-tres-exintegrantes-de-consejo-de-guerra-por-homicidio-de-detenido",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7ba90f97-1796698131491-KJMkcOMg67Eb0G8vGUFjPct5ej3mD5.jpg"
   }
  ]
 }
