@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema revoca fallo que ordenó financiar DARATUMUMAB a paciente con mieloma múltiple por no acreditarse riesgo vital",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-revoca-fallo-que-ordeno-financiar-daratumumab-a-paciente-con-mieloma-multiple-por-no",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-revoca-fallo-que-ordeno-financiar-daratumumab-a-paciente-con-mieloma-multiple-por-no-2CuPnethb6qeaL4HFxjFyTwMfGGA9R.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso para acceder a trasplante de médula ósea de paciente con leucemia por no acreditarse riesgo vital actual",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por-ERSZCCUkosjYHPXGFI6NIpGDCs3E7s.jpg"
+  },
+  {
    "titulo": "La transcripción de audio con IA es rápida, pero no conviene fiarse a ciegas",
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/la-transcripcion-de-audio-con-ia-es-rapida-pero-no-conviene-fiarse-a-ciegas",
    "fecha": "2026-12-08",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-talca-niega-libertad-condicional-por-riesgo-de-reincidencia",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-07a33688-1796701433260-9wYyIPuQWSLDdC0KzKaJjmBfpDa7Il.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula fallo que concedió intereses no pedidos y ordena pagar $15,9 millones por daños a vehículo",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-que-concedio-intereses-no-pedidos-y-ordena-pagar-159-millones-por-danos-a",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-cc773ebd-1796701982159-QdsDBX9cYSXvwnYpYsq5KqwAluCvRM.jpg"
-  },
-  {
-   "titulo": "Corte acoge amparo y anula prisión preventiva sucesiva decretada en Chile Chico",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-acoge-amparo-y-anula-prision-preventiva-sucesiva-decretada-en-chile-chico",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5c4d1e27-1796702244629-pYq6hMVcwcRvKsnMJaZQArWZBjHDxp.jpg"
   }
  ]
 }
