@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de La Serena rechaza recurso y mantiene destitución de dirigente gremial por video que menoscababa a trabajadores",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-y-mantiene-destitucion-de-dirigente-gremial-por-video-que",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-240bf046-1796692682032-dDMTy6yk6SCuaYtGUzYyhtUvSg6yrp.jpg"
+  },
+  {
+   "titulo": "Corte acoge amparo y deja sin efecto expulsión de madre con tres hijos",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-acoge-amparo-y-deja-sin-efecto-expulsion-de-madre-con-tres-hijos",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-414e5592-1796696335766-vB4AEhPsH1MKlPbG0BVcOarkd5XTxA.jpg"
+  },
+  {
+   "titulo": "Corte deja sin efecto orden de detención contra condenado con discapacidad visual",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-orden-de-detencion-contra-condenado-con-discapacidad-visual",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43fb87a7-1796697341460-FoqAL3zvqT0ax54fBiFzVMUwnn13kW.jpg"
+  },
+  {
+   "titulo": "Corte de La Serena condena a tres exintegrantes de Consejo de Guerra por homicidio de detenido fusilado en Pisagua en 1973",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-la-serena-condena-a-tres-exintegrantes-de-consejo-de-guerra-por-homicidio-de-detenido",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7ba90f97-1796698131491-KJMkcOMg67Eb0G8vGUFjPct5ej3mD5.jpg"
+  },
+  {
+   "titulo": "Condenan a presidio perpetuo a hombre que participó en el robo con homicidio de un abogado estadounidense en el centro de Santiago",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-presidio-perpetuo-a-hombre-que-participo-en-el-robo-con-homicidio-de-un-abogado",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-db7f1501-1796699769160-uC5AtqZq9jiQO7nPjLUVMPgX6EfaS5.jpg"
+  },
+  {
+   "titulo": "Condenan a seis años de presidio efectivo a hombre que intentó arrebatar la cartera a una mujer con discapacidad en San Miguel",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-anos-de-presidio-efectivo-a-hombre-que-intento-arrebatar-la-cartera-a-una-mujer-con",
+   "fecha": "2026-12-08",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-dc6903ba-1796700561884-cQtCgqtYUS4lAimijrIjGzhu9LDpyt.jpg"
+  },
+  {
    "titulo": "Juzgado condena al Fisco a pagar $8 millones por daño moral a cónyuge e hijos de trabajador minero torturado tras el golpe de 1973",
    "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-condena-al-fisco-a-pagar-8-millones-por-dano-moral-a-conyuge-e-hijos-de-trabajador-minero",
    "fecha": "2026-12-08",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/cs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio",
    "fecha": "2026-12-07",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcs-mantiene-reconocimiento-de-vinculo-laboral-con-ex-trabajadores-a-honorarios-y-condena-a-municipio-R0zoLacR8h9zy52fZ3noLYu3ThJS17.jpg"
-  },
-  {
-   "titulo": "Corte Suprema exige tres cartas de pago consecutivas para presumir canceladas rentas de arrendamiento previas",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-exige-tres-cartas-de-pago-consecutivas-para-presumir-canceladas-rentas-de",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-exige-tres-cartas-de-pago-consecutivas-para-presumir-canceladas-rentas-de-4OMBhrTvvBxWaGEUBFMEbgSOYdhrG0.jpg"
-  },
-  {
-   "titulo": "Corte de Punta Arenas confirma condena por violación reiterada y descarta prescripción de la acción penal",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-punta-arenas-confirma-condena-por-violacion-reiterada-y-descarta-prescripcion-de-la-accion",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-punta-arenas-confirma-condena-por-violacion-reiterada-y-descarta-prescripcion-de-la-accion-4cthmcP3f12v5GVUp4aldxkRQSvAgM.jpg"
-  },
-  {
-   "titulo": "Corte de Antofagasta ordena al Registro Civil reconocer filiación materna acreditada en partida de nacimiento de 1934",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-antofagasta-ordena-al-registro-civil-reconocer-filiacion-materna-acreditada-en-partida-de",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-antofagasta-ordena-al-registro-civil-reconocer-filiacion-materna-acreditada-en-partida-de-2P5A3muMGf0283QSset874b7hjbLhI.jpg"
-  },
-  {
-   "titulo": "SMA ordena nuevas medidas urgentes a Anglo American por descargas al río San Francisco y avanza en investigación",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-nuevas-medidas-urgentes-a-anglo-american-por-descargas-al-rio-san-francisco-y-avanza-en",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsma-ordena-nuevas-medidas-urgentes-a-anglo-american-por-descargas-al-rio-san-francisco-y-avanza-en-ZDpA3RUfPGS2BzSTsRVrsqza3JGjjT.jpeg"
-  },
-  {
-   "titulo": "Corte Suprema establece que la prescripción del cobro de vacaciones no utilizadas se computa desde el término del contrato",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-establece-que-la-prescripcion-del-cobro-de-vacaciones-no-utilizadas-se-computa-desde",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-establece-que-la-prescripcion-del-cobro-de-vacaciones-no-utilizadas-se-computa-desde-EfGXKyCfxqt6QdW38en5bIWRUS8bZE.jpg"
-  },
-  {
-   "titulo": "El derecho político y la teoría del Estado",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-derecho-politico-y-la-teoria-del-estado",
-   "fecha": "2026-12-07",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-derecho-politico-y-la-teoria-del-estado-o5l8VjfcRccPjXhteblTJlF38190p6.jpg"
   }
  ]
 }
