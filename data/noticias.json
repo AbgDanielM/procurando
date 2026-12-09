@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Cómo eliminar páginas de un PDF con datos personales antes de enviarlo",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/como-eliminar-paginas-de-un-pdf-con-datos-personales-antes-de-enviarlo",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcomo-eliminar-paginas-de-un-pdf-con-datos-personales-antes-de-enviarlo-Fh6GcwEtuZnx4gKq796CELy4AEQaHs.jpg"
+  },
+  {
+   "titulo": "CIDH insta a Brasil a no reducir la edad de imputabilidad penal y preservar la justicia juvenil especializada",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil-xUjJg3V7XR7yOoGFNV6rVi892TuxbX.jpg"
+  },
+  {
    "titulo": "¿Qué se entiende por pretensión?",
    "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-se-entiende-por-pretension",
    "fecha": "2026-12-09",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-temuco-establece-que-invocar-genericamente-una-reorganizacion-empresarial-no-justifica-el",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-temuco-establece-que-invocar-genericamente-una-reorganizacion-empresarial-no-justifica-el-7PMIjKi3pneeQUigismUgi9N3ju3j3.jpg"
-  },
-  {
-   "titulo": "Corte Suprema ratifica competencia laboral para conocer demanda indemnizatoria contra Corporación Municipal de Renca",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-ratifica-competencia-laboral-para-conocer-demanda-indemnizatoria-contra-corporacion",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-ratifica-competencia-laboral-para-conocer-demanda-indemnizatoria-contra-corporacion-hvjRjdCzlksJ5ozY888xGLxqpFQicz.jpg"
-  },
-  {
-   "titulo": "Justicia suiza fija criterios para proteger derechos de empresas excluidas de licitaciones públicas",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-suiza-fija-criterios-para-proteger-derechos-de-empresas-excluidas-de-licitaciones-publicas",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-suiza-fija-criterios-para-proteger-derechos-de-empresas-excluidas-de-licitaciones-publicas-ZGbEBOrOKN8e9KpR18pDGM14wmQwTd.jpg"
   }
  ]
 }
