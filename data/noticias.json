@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de San Miguel ordena reevaluar solicitud de libertad condicional de interna que permanece en prisión con su hija menor",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-ordena-reevaluar-solicitud-de-libertad-condicional-de-interna-que-permanece-en",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-san-miguel-ordena-reevaluar-solicitud-de-libertad-condicional-de-interna-que-permanece-en-MgdqfkzA8HTZF7RJdr1AXlkk7GkN4r.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley propone crear un sistema de cuidadores infantiles autorizados en domicilios particulares como alternativa a la sala cuna",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-crear-un-sistema-de-cuidadores-infantiles-autorizados-en-domicilios",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-propone-crear-un-sistema-de-cuidadores-infantiles-autorizados-en-domicilios-VzkPFHna74nGA8AbqntBKYyShetyrY.jpg"
+  },
+  {
+   "titulo": "Recurso de unificación de jurisprudencia sobre carga probatoria del pago de remuneraciones en caso de autodespido se declara inadmisible por Corte Suprema",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/recurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Frecurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso-2BPAi31hzLxmsoIYqjLDrDQsQb7wmZ.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca impedir el embargo de la vivienda familiar de deudores vulnerables",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-impedir-el-embargo-de-la-vivienda-familiar-de-deudores-vulnerables",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-impedir-el-embargo-de-la-vivienda-familiar-de-deudores-vulnerables-CtXKaJz4diBKh5u0XA4dRThGnpthMx.jpg"
+  },
+  {
    "titulo": "Cómo eliminar páginas de un PDF con datos personales antes de enviarlo",
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/como-eliminar-paginas-de-un-pdf-con-datos-personales-antes-de-enviarlo",
    "fecha": "2026-12-09",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-probidad-administrativa",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fque-es-la-probidad-administrativa-FKP0jzIvdnm3Xf6FQkifpbwqmMTQPK.jpg"
-  },
-  {
-   "titulo": "¿Qué es el Femicidio?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-el-femicidio",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-17344169-p79jQL639FMh7kdicyruhXn5eB4LZK.jpg"
-  },
-  {
-   "titulo": "Robo por sorpresa en Chile",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/robo-por-sorpresa-en-chile",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-31899291-MfyGhYFDw3clA0Zu8IpzkjkY0j0Kdi.jpg"
-  },
-  {
-   "titulo": "¿Qué es una acción?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-una-accion",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-09%2Fpexels-30483129-g1kCto5Eu0Oixqs1Xm2CGdmzELhElJ.jpg"
-  },
-  {
-   "titulo": "Corte de Temuco establece que invocar genéricamente una reorganización empresarial no justifica el despido por necesidades de la empresa",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-temuco-establece-que-invocar-genericamente-una-reorganizacion-empresarial-no-justifica-el",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-temuco-establece-que-invocar-genericamente-una-reorganizacion-empresarial-no-justifica-el-7PMIjKi3pneeQUigismUgi9N3ju3j3.jpg"
   }
  ]
 }
