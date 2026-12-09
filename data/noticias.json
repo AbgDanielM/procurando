@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Revocación de licitación municipal para concesionar restaurante en Viña del Mar se valida por Tribunal de Contratación Pública",
+   "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/revocacion-de-licitacion-municipal-para-concesionar-restaurante-en-vina-del-mar-se-valida-por",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F384708-Eb0Cf88KdwggOQDNmxiozXP8qvOwF3.jpg"
+  },
+  {
+   "titulo": "Corte de La Serena rechaza amparo contra expulsión de extranjero condenado",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-amparo-contra-expulsion-de-extranjero-condenado",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-822be50b-1796788273229-jsxZD8R71jvDL3RdrF91YdSZjZ3gO9.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma que permisos municipales de uso de bienes públicos son precarios",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-que-permisos-municipales-de-uso-de-bienes-publicos-son-precarios",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-23793291-1796788557754-9OqfreivCpOoDYUaJWN00JrNuQPy6t.jpg"
+  },
+  {
+   "titulo": "Corte confirma denegación de libertad condicional por riesgo medio de reincidencia",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-denegacion-de-libertad-condicional-por-riesgo-medio-de-reincidencia",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-84648264-1796788750140-SWHvfGy2U4tFJk4MVxXO5nI7XIrb4t.jpg"
+  },
+  {
+   "titulo": "Corte Suprema descarta indemnización a hombre que estuvo casi dos años en prisión preventiva y fue absuelto",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-indemnizacion-a-hombre-que-estuvo-casi-dos-anos-en-prision-preventiva-y-fue",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-indemnizacion-a-hombre-que-estuvo-casi-dos-anos-en-prision-preventiva-y-fue-kchFx2nUrQQFVz4vIyoesKPvxYLdl7.jpg"
+  },
+  {
+   "titulo": "CIDH lleva a Ecuador ante la Corte IDH por detención arbitraria, tortura y violencia sexual contra dos personas",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-lleva-a-ecuador-ante-la-corte-idh-por-detencion-arbitraria-tortura-y-violencia-sexual-contra",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-lleva-a-ecuador-ante-la-corte-idh-por-detencion-arbitraria-tortura-y-violencia-sexual-contra-U6BlAzZ43ynsB7SCu71FZkcneX9XVZ.jpg"
+  },
+  {
    "titulo": "Antes o después de demandar: el daño moral heredado en dos fallos de un mismo día",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/antes-o-despues-de-demandar-el-dano-moral-heredado-en-dos-fallos-de-un-mismo-dia",
    "fecha": "2026-12-09",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/happy-hour-ceia-40-arbitraje-y-economia",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c1a0fb09-1796784443455-rZhJMHDXwrg1NHsne0W7Yink3aWW7H.jpg"
-  },
-  {
-   "titulo": "SICAM 2026: Registro y reporte al Banco Central de Chile",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/sicam-2026-registro-y-reporte-al-banco-central-de-chile",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsicam-2026-registro-y-reporte-al-banco-central-de-chile-XQWqkw84u0cK4rkobn65Hm96PUWSMn.jpg"
-  },
-  {
-   "titulo": "Falsificaciones bajo la lupa: Alessandri reúne a marcas globales en workshop de propiedad intelectual",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/falsificaciones-bajo-la-lupa-alessandri-reune-a-marcas-globales-en-workshop-de-propiedad-intelectual",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ffalsificaciones-bajo-la-lupa-alessandri-reune-a-marcas-globales-en-workshop-de-propiedad-intelectual-OlhC5NB45ctWsIbeucwUQSCGJfARdx.jpg"
-  },
-  {
-   "titulo": "Best Lawyers 2027 destaca a 16 abogados de Alessandri",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/best-lawyers-2027-destaca-a-16-abogados-de-alessandri",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fbest-lawyers-2027-destaca-a-16-abogados-de-alessandri-BBmk87NfUqtwX302DUi9K21gcWZxdM.jpg"
-  },
-  {
-   "titulo": "Sala Cuna Universal: qué contempla el proyecto aprobado y cómo deben prepararse los empleadores",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/sala-cuna-universal-que-contempla-el-proyecto-aprobado-y-como-deben-prepararse-los-empleadores",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c9eaddd5-1796777960773-XWbcltF2pKEFgIYmzbFW9OxIR6HDxR.jpg"
-  },
-  {
-   "titulo": "Corte de Concepción ordena reabrir calle Macaya en Talcahuano",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-concepcion-ordena-reabrir-calle-macaya-en-talcahuano",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-concepcion-ordena-reabrir-calle-macaya-en-talcahuano-WyL4Jh9n6QYngxEx0HG40Ypl7yBXHP.jpg"
-  },
-  {
-   "titulo": "Requerimiento de alcalde de Coronel que busca evitar su suspensión del cargo tras acusación por cohecho será conocido por el TC",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/requerimiento-de-alcalde-de-coronel-que-busca-evitar-su-suspension-del-cargo-tras-acusacion-por",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0a06a6ac-1796766526460-AnHikxBdw3PHwn3RIp6aE4lk7IdI8P.jpg"
   }
  ]
 }
