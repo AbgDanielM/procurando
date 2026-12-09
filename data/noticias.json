@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Happy Hour CEIA-40: arbitraje y economía",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/happy-hour-ceia-40-arbitraje-y-economia",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c1a0fb09-1796784443455-rZhJMHDXwrg1NHsne0W7Yink3aWW7H.jpg"
+  },
+  {
+   "titulo": "SICAM 2026: Registro y reporte al Banco Central de Chile",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/sicam-2026-registro-y-reporte-al-banco-central-de-chile",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsicam-2026-registro-y-reporte-al-banco-central-de-chile-XQWqkw84u0cK4rkobn65Hm96PUWSMn.jpg"
+  },
+  {
+   "titulo": "Falsificaciones bajo la lupa: Alessandri reúne a marcas globales en workshop de propiedad intelectual",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/falsificaciones-bajo-la-lupa-alessandri-reune-a-marcas-globales-en-workshop-de-propiedad-intelectual",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ffalsificaciones-bajo-la-lupa-alessandri-reune-a-marcas-globales-en-workshop-de-propiedad-intelectual-OlhC5NB45ctWsIbeucwUQSCGJfARdx.jpg"
+  },
+  {
    "titulo": "Best Lawyers 2027 destaca a 16 abogados de Alessandri",
    "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/best-lawyers-2027-destaca-a-16-abogados-de-alessandri",
    "fecha": "2026-12-09",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por-ERSZCCUkosjYHPXGFI6NIpGDCs3E7s.jpg"
-  },
-  {
-   "titulo": "La transcripción de audio con IA es rápida, pero no conviene fiarse a ciegas",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/la-transcripcion-de-audio-con-ia-es-rapida-pero-no-conviene-fiarse-a-ciegas",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-transcripcion-de-audio-con-ia-es-rapida-pero-no-conviene-fiarse-a-ciegas-NKn8PpAXmgMvJCJweBByYLachIwyGo.jpg"
-  },
-  {
-   "titulo": "Corte rechaza recurso de egresados de Derecho de la UNICIT que buscaban un mecanismo especial de titulación",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-egresados-de-derecho-de-la-unicit-que-buscaban-un-mecanismo-especial-de",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rechaza-recurso-de-egresados-de-derecho-de-la-unicit-que-buscaban-un-mecanismo-especial-de-kQnhmzXoP1MPDsnIwETUzqvlt5x1tZ.jpg"
-  },
-  {
-   "titulo": "Corte de La Serena rechaza recurso y mantiene destitución de dirigente gremial por video que menoscababa a trabajadores",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-y-mantiene-destitucion-de-dirigente-gremial-por-video-que",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-240bf046-1796692682032-dDMTy6yk6SCuaYtGUzYyhtUvSg6yrp.jpg"
   }
  ]
 }
