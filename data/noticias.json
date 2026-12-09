@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Antes o después de demandar: el daño moral heredado en dos fallos de un mismo día",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/antes-o-despues-de-demandar-el-dano-moral-heredado-en-dos-fallos-de-un-mismo-dia",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fantes-o-despues-de-demandar-el-dano-moral-heredado-en-dos-fallos-de-un-mismo-dia-MDrWec75GDjndrRKaWMSCXgnStkXVZ.jpg"
+  },
+  {
+   "titulo": "El tratamiento de la factura como un título cuya eficacia no puede desligarse de la realidad jurídica que documenta, a propósito de dos sentencias de la Excma. Corte Suprema sobre cobro ejecutivo de facturas",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-tratamiento-de-la-factura-como-un-titulo-cuya-eficacia-no-puede-desligarse-de-la-realidad",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-tratamiento-de-la-factura-como-un-titulo-cuya-eficacia-no-puede-desligarse-de-la-realidad-emEBfI7tZLKfx5DpqA5l0MorsB8hCn.jpg"
+  },
+  {
+   "titulo": "Quién controla el poder de custodia",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/quien-controla-el-poder-de-custodia",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fquien-controla-el-poder-de-custodia-Odz3AhwoBfOjlyIinQ4eiTyCWQSLTz.jpg"
+  },
+  {
+   "titulo": "Dato mata relato: La agenda laboral del gobierno en números",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/dato-mata-relato-la-agenda-laboral-del-gobierno-en-numeros",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdato-mata-relato-la-agenda-laboral-del-gobierno-en-numeros-3hu8tXwNqv8XRM7ibqfxUjTjCDioEg.jpg"
+  },
+  {
+   "titulo": "El certificado que el Estado ya tiene",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-certificado-que-el-estado-ya-tiene",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de9c19a6-1796789029787-qnsbW7VKgmrr0RMPU14z8QwGnY7FGg.jpg"
+  },
+  {
    "titulo": "Happy Hour CEIA-40: arbitraje y economía",
    "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/happy-hour-ceia-40-arbitraje-y-economia",
    "fecha": "2026-12-09",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/requerimiento-de-alcalde-de-coronel-que-busca-evitar-su-suspension-del-cargo-tras-acusacion-por",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0a06a6ac-1796766526460-AnHikxBdw3PHwn3RIp6aE4lk7IdI8P.jpg"
-  },
-  {
-   "titulo": "Corte de San Miguel mantiene despido de docente que viajó al extranjero durante licencia médica, pero anula inhabilitación de cinco años para ejercer cargos públicos",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-mantiene-despido-de-docente-que-viajo-al-extranjero-durante-licencia-medica-pero",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-san-miguel-mantiene-despido-de-docente-que-viajo-al-extranjero-durante-licencia-medica-pero-OmPWINeKkFSTdNPW9OIceQmYWG3Jdv.jpg"
-  },
-  {
-   "titulo": "Corte de San Miguel rechaza amparo tras ordenarse la eliminación de alimentante del Registro Nacional de Deudores de Pensiones de Alimentos",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-rechaza-amparo-tras-ordenarse-la-eliminacion-de-alimentante-del-registro",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-san-miguel-rechaza-amparo-tras-ordenarse-la-eliminacion-de-alimentante-del-registro-HoBuUXD2uLkXHYbvcuPkcgMYxabDeV.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso para acceder a medicamento de alto costo por no acreditarse riesgo vital del paciente",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-para-acceder-a-medicamento-de-alto-costo-por-no-acreditarse-riesgo",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-para-acceder-a-medicamento-de-alto-costo-por-no-acreditarse-riesgo-VnXwnnNtRaF4emy048eiEGjItaPdRA.jpg"
-  },
-  {
-   "titulo": "Corte Suprema revoca fallo que ordenó financiar DARATUMUMAB a paciente con mieloma múltiple por no acreditarse riesgo vital",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-revoca-fallo-que-ordeno-financiar-daratumumab-a-paciente-con-mieloma-multiple-por-no",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-revoca-fallo-que-ordeno-financiar-daratumumab-a-paciente-con-mieloma-multiple-por-no-2CuPnethb6qeaL4HFxjFyTwMfGGA9R.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso para acceder a trasplante de médula ósea de paciente con leucemia por no acreditarse riesgo vital actual",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-para-acceder-a-trasplante-de-medula-osea-de-paciente-con-leucemia-por-ERSZCCUkosjYHPXGFI6NIpGDCs3E7s.jpg"
   }
  ]
 }
