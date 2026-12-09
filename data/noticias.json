@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte rechaza amparo contra revocación de residencia de médico extranjero",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-amparo-contra-revocacion-de-residencia-de-medico-extranjero",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-64b3909c-1796787156511-Zu0gs9YxzRdiPajLLfIFz5Oe2m6H1x.jpg"
+  },
+  {
+   "titulo": "Corte de Suprema ordena remover barreras que bloqueaban acceso a parcela",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-suprema-ordena-remover-barreras-que-bloqueaban-acceso-a-parcela",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f843a8b3-1796787503826-BmTeVsA5tf0oqt0HdhQMqPXxMfvrYf.jpg"
+  },
+  {
+   "titulo": "Protección contra sanción disciplinaria pendiente de toma de razón se rechaza por Corte Suprema",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/proteccion-contra-sancion-disciplinaria-pendiente-de-toma-de-razon-se-rechaza-por-corte-suprema",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2Fcorte-suprema-ordena-tramitar-recurso-de-funcionarios-de-salud-municipal-por-descuentos-de-remuneraciones-durante-paro-tzHSK2AX0DMKjGO9fFEuTrwsqKwuAv.jpg"
+  },
+  {
+   "titulo": "Corte rebaja multa a agencia y descarta indemnización por daño moral tras frustrado viaje a Cuba",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-rebaja-multa-a-agencia-y-descarta-indemnizacion-por-dano-moral-tras-frustrado-viaje-a-cuba",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rebaja-multa-a-agencia-y-descarta-indemnizacion-por-dano-moral-tras-frustrado-viaje-a-cuba-5i4Re475EAWn7rjEQ8myBqNBEvaytG.jpg"
+  },
+  {
+   "titulo": "Corte Suprema cuestiona proyecto de ley que permite al Ministerio Público determinar el tribunal competente en delitos informáticos",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-cuestiona-proyecto-de-ley-que-permite-al-ministerio-publico-determinar-el-tribunal",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-cuestiona-proyecto-de-ley-que-permite-al-ministerio-publico-determinar-el-tribunal-Yu5UZEtnMHiUV86PKveO4DEE98ODL5.jpg"
+  },
+  {
+   "titulo": "Tribunal argentino confirma millonaria indemnización por grabar y difundir video burlándose de una mujer con discapacidad",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-argentino-confirma-millonaria-indemnizacion-por-grabar-y-difundir-video-burlandose-de-una",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-argentino-confirma-millonaria-indemnizacion-por-grabar-y-difundir-video-burlandose-de-una-x4mbDdgKR0vssiOiAs3pBQ9Qa4Ry96.jpg"
+  },
+  {
+   "titulo": "Corte Suprema descarta indemnización por detención practicada por Carabineros en cumplimiento de una orden judicial",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-indemnizacion-por-detencion-practicada-por-carabineros-en-cumplimiento-de-una",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-indemnizacion-por-detencion-practicada-por-carabineros-en-cumplimiento-de-una-pVR4yrko6xgYXUC5NBd8qe6x7pD6qh.jpg"
+  },
+  {
    "titulo": "Revocación de licitación municipal para concesionar restaurante en Viña del Mar se valida por Tribunal de Contratación Pública",
    "enlace": "https://www.diarioconstitucional.cl/contratacion-publica/revocacion-de-licitacion-municipal-para-concesionar-restaurante-en-vina-del-mar-se-valida-por",
    "fecha": "2026-12-09",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-indemnizacion-a-hombre-que-estuvo-casi-dos-anos-en-prision-preventiva-y-fue",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-indemnizacion-a-hombre-que-estuvo-casi-dos-anos-en-prision-preventiva-y-fue-kchFx2nUrQQFVz4vIyoesKPvxYLdl7.jpg"
-  },
-  {
-   "titulo": "CIDH lleva a Ecuador ante la Corte IDH por detención arbitraria, tortura y violencia sexual contra dos personas",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-lleva-a-ecuador-ante-la-corte-idh-por-detencion-arbitraria-tortura-y-violencia-sexual-contra",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-lleva-a-ecuador-ante-la-corte-idh-por-detencion-arbitraria-tortura-y-violencia-sexual-contra-U6BlAzZ43ynsB7SCu71FZkcneX9XVZ.jpg"
-  },
-  {
-   "titulo": "Antes o después de demandar: el daño moral heredado en dos fallos de un mismo día",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/antes-o-despues-de-demandar-el-dano-moral-heredado-en-dos-fallos-de-un-mismo-dia",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fantes-o-despues-de-demandar-el-dano-moral-heredado-en-dos-fallos-de-un-mismo-dia-MDrWec75GDjndrRKaWMSCXgnStkXVZ.jpg"
-  },
-  {
-   "titulo": "El tratamiento de la factura como un título cuya eficacia no puede desligarse de la realidad jurídica que documenta, a propósito de dos sentencias de la Excma. Corte Suprema sobre cobro ejecutivo de facturas",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-tratamiento-de-la-factura-como-un-titulo-cuya-eficacia-no-puede-desligarse-de-la-realidad",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-tratamiento-de-la-factura-como-un-titulo-cuya-eficacia-no-puede-desligarse-de-la-realidad-emEBfI7tZLKfx5DpqA5l0MorsB8hCn.jpg"
-  },
-  {
-   "titulo": "Quién controla el poder de custodia",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/quien-controla-el-poder-de-custodia",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fquien-controla-el-poder-de-custodia-Odz3AhwoBfOjlyIinQ4eiTyCWQSLTz.jpg"
-  },
-  {
-   "titulo": "Dato mata relato: La agenda laboral del gobierno en números",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/dato-mata-relato-la-agenda-laboral-del-gobierno-en-numeros",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fdato-mata-relato-la-agenda-laboral-del-gobierno-en-numeros-3hu8tXwNqv8XRM7ibqfxUjTjCDioEg.jpg"
-  },
-  {
-   "titulo": "El certificado que el Estado ya tiene",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-certificado-que-el-estado-ya-tiene",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de9c19a6-1796789029787-qnsbW7VKgmrr0RMPU14z8QwGnY7FGg.jpg"
-  },
-  {
-   "titulo": "Happy Hour CEIA-40: arbitraje y economía",
-   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/happy-hour-ceia-40-arbitraje-y-economia",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c1a0fb09-1796784443455-rZhJMHDXwrg1NHsne0W7Yink3aWW7H.jpg"
   }
  ]
 }
