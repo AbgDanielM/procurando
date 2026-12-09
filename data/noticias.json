@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Best Lawyers 2027 destaca a 16 abogados de Alessandri",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/best-lawyers-2027-destaca-a-16-abogados-de-alessandri",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fbest-lawyers-2027-destaca-a-16-abogados-de-alessandri-BBmk87NfUqtwX302DUi9K21gcWZxdM.jpg"
+  },
+  {
+   "titulo": "Sala Cuna Universal: qué contempla el proyecto aprobado y cómo deben prepararse los empleadores",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/sala-cuna-universal-que-contempla-el-proyecto-aprobado-y-como-deben-prepararse-los-empleadores",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c9eaddd5-1796777960773-XWbcltF2pKEFgIYmzbFW9OxIR6HDxR.jpg"
+  },
+  {
    "titulo": "Corte de Concepción ordena reabrir calle Macaya en Talcahuano",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-concepcion-ordena-reabrir-calle-macaya-en-talcahuano",
    "fecha": "2026-12-08",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-la-serena-rechaza-recurso-y-mantiene-destitucion-de-dirigente-gremial-por-video-que",
    "fecha": "2026-12-08",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-240bf046-1796692682032-dDMTy6yk6SCuaYtGUzYyhtUvSg6yrp.jpg"
-  },
-  {
-   "titulo": "Corte acoge amparo y deja sin efecto expulsión de madre con tres hijos",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-acoge-amparo-y-deja-sin-efecto-expulsion-de-madre-con-tres-hijos",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-414e5592-1796696335766-vB4AEhPsH1MKlPbG0BVcOarkd5XTxA.jpg"
-  },
-  {
-   "titulo": "Corte deja sin efecto orden de detención contra condenado con discapacidad visual",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-orden-de-detencion-contra-condenado-con-discapacidad-visual",
-   "fecha": "2026-12-08",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-43fb87a7-1796697341460-FoqAL3zvqT0ax54fBiFzVMUwnn13kW.jpg"
   }
  ]
 }
