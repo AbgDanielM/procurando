@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Condenan a ocho años de presidio efectivo a mujer que disparó contra personas en Lo Valledor tras agredir a personal de seguridad",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-ocho-anos-de-presidio-efectivo-a-mujer-que-disparo-contra-personas-en-lo-valledor-tras",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1c0ed7c2-1796872000691-ECTQ9oGyI4OWHloMF8FE09sjJtsh5n.jpg"
+  },
+  {
+   "titulo": "Contraloría: en SpA solo administradores acreditan inhabilidades de patente",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-en-spa-solo-administradores-acreditan-inhabilidades-de-patente",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-52f8759d-1796872290263-ClJVACxutfcbLlUWkq4S6YTRr80tcV.jpg"
+  },
+  {
+   "titulo": "Corte Suprema advierte imprecisiones en proyecto que faculta a municipios a retirar estructuras precarias",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-advierte-imprecisiones-en-proyecto-que-faculta-a-municipios-a-retirar-estructuras",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e0660320-1796871524184-IpMHWwO4chAcHMj1TP6OLUzyF74eQT.jpg"
+  },
+  {
    "titulo": "Corte Suprema avala término de atención especializada a adolescente con autismo por reiteradas inasistencias",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-termino-de-atencion-especializada-a-adolescente-con-autismo-por-reiteradas",
    "fecha": "2026-12-10",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/juez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjuez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y-VFsfGz0b3wFbAqcvKXbtfBBEgByrQL.jpg"
-  },
-  {
-   "titulo": "Juzgado declara indebido despido de gerente por accidente fuera de jornada y ordena pagar indemnizaciones",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-declara-indebido-despido-de-gerente-por-accidente-fuera-de-jornada-y-ordena-pagar",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8e4b9d93-1796869412003-gYjWcZYTrBytu0TNFk9Bxh5oj9PQSx.jpg"
-  },
-  {
-   "titulo": "Corte Suprema informa proyecto que prohíbe urbanizar en zonas de riesgo de inundación y propone multas de hasta 1.000 UTM",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/corte-suprema-informa-proyecto-que-prohibe-urbanizar-en-zonas-de-riesgo-de-inundacion-y-propone",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-28447774-oFpFQgJPaEAXOHm71AyWJdkLrrw6MW.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula fallo que elevó indemnización por tortura a prisionero político y fija monto de $80 millones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-que-elevo-indemnizacion-por-tortura-a-prisionero-politico-y-fija-monto-de",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24992e50-1796870262291-tQg4Oq8oSliu7YWdfF7oybWUcp9jNu.jpg"
   }
  ]
 }
