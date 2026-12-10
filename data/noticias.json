@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema descarta recurso contra Isapre Banmédica por cobertura de implante craneal personalizado",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-descarta-recurso-contra-isapre-banmedica-por-cobertura-de-implante-craneal",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-recurso-contra-isapre-banmedica-por-cobertura-de-implante-craneal-LEMQzDNVktwJSqahQYvR9vA1ym74aP.jpg"
+  },
+  {
+   "titulo": "Corte Suprema fija en $80 millones indemnización por violaciones a los derechos humanos y anula fallo que la elevó a $120 millones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-fija-en-80-millones-indemnizacion-por-violaciones-a-los-derechos-humanos-y-anula-fallo",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-fija-en-80-millones-indemnizacion-por-violaciones-a-los-derechos-humanos-y-anula-fallo-Cqpf1AaE2UBQ3Hl5UrD49X0mVoCeyp.jpg"
+  },
+  {
+   "titulo": "Moción propone incorporar a la Constitución el deber estatal de garantizar la alimentación escolar",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/mocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar-k208GjqFSMR2F881e7dc7T89KlsoTs.jpg"
+  },
+  {
+   "titulo": "CIDH cuestiona anulación de condena contra exministro peruano por asesinato de periodista durante conflicto armado interno",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante-C1ZErLNlK6CP8zqu3sjdUtoRU9Vhyz.jpg"
+  },
+  {
+   "titulo": "Corte Suprema descarta la vía civil para reclamar indemnización por despido de docente municipal",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-descarta-la-via-civil-para-reclamar-indemnizacion-por-despido-de-docente-municipal",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-la-via-civil-para-reclamar-indemnizacion-por-despido-de-docente-municipal-bmNzBgrCNyqslyRmRkVMQN1UGMrpWG.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma nulidad de remate judicial de inmueble afecto a prohibición de enajenar",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-nulidad-de-remate-judicial-de-inmueble-afecto-a-prohibicion-de-enajenar",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-nulidad-de-remate-judicial-de-inmueble-afecto-a-prohibicion-de-enajenar-QrJpDC4Pggo1HothqHy21whdFgY3PX.jpg"
+  },
+  {
    "titulo": "Corte Suprema rechaza recurso contra negativa de la DGA sobre derecho de aguas",
    "enlace": "https://www.diarioconstitucional.cl/nacional/corte-suprema-rechaza-recurso-contra-negativa-de-la-dga-sobre-derecho-de-aguas",
    "fecha": "2026-12-10",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su-z34m8PVChHC3mgIUlup6boPjOzN7Xj.jpg"
-  },
-  {
-   "titulo": "Corte Suprema informa favorablemente proyecto que fortalece la persecución penal del crimen organizado y el terrorismo, pero recomienda perfeccionar sus disposiciones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-informa-favorablemente-proyecto-que-fortalece-la-persecucion-penal-del-crimen",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-informa-favorablemente-proyecto-que-fortalece-la-persecucion-penal-del-crimen-uY8LmDoMZAJ81ybdsTL6mphsZHI6sT.jpg"
-  },
-  {
-   "titulo": "Impugnan ante el Tribunal Constitucional la aplicación del procedimiento tributario para cobrar deudas del CAE",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-la-aplicacion-del-procedimiento-tributario-para-cobrar",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-la-aplicacion-del-procedimiento-tributario-para-cobrar-WjlSLex09lRL6898XMTECsnVWdW9sa.jpg"
-  },
-  {
-   "titulo": "Condenan a ocho años de presidio efectivo a mujer que disparó contra personas en Lo Valledor tras agredir a personal de seguridad",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-ocho-anos-de-presidio-efectivo-a-mujer-que-disparo-contra-personas-en-lo-valledor-tras",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1c0ed7c2-1796872000691-ECTQ9oGyI4OWHloMF8FE09sjJtsh5n.jpg"
-  },
-  {
-   "titulo": "Contraloría: en SpA solo administradores acreditan inhabilidades de patente",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-en-spa-solo-administradores-acreditan-inhabilidades-de-patente",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-52f8759d-1796872290263-ClJVACxutfcbLlUWkq4S6YTRr80tcV.jpg"
-  },
-  {
-   "titulo": "Corte Suprema advierte imprecisiones en proyecto que faculta a municipios a retirar estructuras precarias",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-advierte-imprecisiones-en-proyecto-que-faculta-a-municipios-a-retirar-estructuras",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e0660320-1796871524184-IpMHWwO4chAcHMj1TP6OLUzyF74eQT.jpg"
-  },
-  {
-   "titulo": "Corte Suprema avala término de atención especializada a adolescente con autismo por reiteradas inasistencias",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-termino-de-atencion-especializada-a-adolescente-con-autismo-por-reiteradas",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-termino-de-atencion-especializada-a-adolescente-con-autismo-por-reiteradas-d6lMM6tiMbsjjy79DeltmJMYaEQn6h.jpg"
   }
  ]
 }
