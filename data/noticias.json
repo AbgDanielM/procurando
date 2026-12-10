@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Las necesidades de la empresa como causal de despido ante la Corte Suprema. De controlar el despido a juzgar la decisión",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/las-necesidades-de-la-empresa-como-causal-de-despido-ante-la-corte-suprema-de-controlar-el-despido-a",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-60e8bf88-1796872779100-d1aVaWPsLaxNGQCNZxo1CqWJzEbX2Y.jpg"
+  },
+  {
+   "titulo": "Corte de Iquique confirma condena de 10 años y un día de presidio por femicidio frustrado en agosto de 2025",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-iquique-confirma-condena-de-10-anos-y-un-dia-de-presidio-por-femicidio-frustrado-en-agosto",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-23b947a0-1796871293837-l8op19nLy3cOKqFi9woynUulkIrodk.jpg"
+  },
+  {
+   "titulo": "Temuco niega libertad condicional por riesgo de reincidencia y pronóstico desfavorable",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/temuco-niega-libertad-condicional-por-riesgo-de-reincidencia-y-pronostico-desfavorable",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-08b62b74-1796871095347-TcAJZHbbka6H8wFPhPpUkycvpDrmU9.jpg"
+  },
+  {
    "titulo": "Tribunal Supremo de España confirma absolución de Daniel Alves por falta de pruebas suficientes para condenarlo por agresión sexual",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-de-espana-confirma-absolucion-de-daniel-alves-por-falta-de-pruebas-suficientes-para",
    "fecha": "2026-12-10",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/recurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Frecurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso-2BPAi31hzLxmsoIYqjLDrDQsQb7wmZ.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley busca impedir el embargo de la vivienda familiar de deudores vulnerables",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-impedir-el-embargo-de-la-vivienda-familiar-de-deudores-vulnerables",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-impedir-el-embargo-de-la-vivienda-familiar-de-deudores-vulnerables-CtXKaJz4diBKh5u0XA4dRThGnpthMx.jpg"
-  },
-  {
-   "titulo": "Cómo eliminar páginas de un PDF con datos personales antes de enviarlo",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/como-eliminar-paginas-de-un-pdf-con-datos-personales-antes-de-enviarlo",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcomo-eliminar-paginas-de-un-pdf-con-datos-personales-antes-de-enviarlo-Fh6GcwEtuZnx4gKq796CELy4AEQaHs.jpg"
-  },
-  {
-   "titulo": "CIDH insta a Brasil a no reducir la edad de imputabilidad penal y preservar la justicia juvenil especializada",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil-xUjJg3V7XR7yOoGFNV6rVi892TuxbX.jpg"
   }
  ]
 }
