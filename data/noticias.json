@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Tribunal Supremo de España confirma absolución de Daniel Alves por falta de pruebas suficientes para condenarlo por agresión sexual",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-de-espana-confirma-absolucion-de-daniel-alves-por-falta-de-pruebas-suficientes-para",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-supremo-de-espana-confirma-absolucion-de-daniel-alves-por-falta-de-pruebas-suficientes-para-O3kNOAYVpDWrfah1CbUfU9etnLXIsZ.jpg"
+  },
+  {
+   "titulo": "Impugnación de norma que limita representación de pueblos originarios en el Consejo Nacional de la CONADI se rechaza por Tribunal Constitucional",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnacion-de-norma-que-limita-representacion-de-pueblos-originarios-en-el-consejo-nacional-de-la",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnacion-de-norma-que-limita-representacion-de-pueblos-originarios-en-el-consejo-nacional-de-la-uIYyIBgRSmhtRt29Bi5VGHGMYP5VcC.jpg"
+  },
+  {
    "titulo": "Proyecto de ley busca exigir acreditación de profesionales y centros que realizan procedimientos estéticos invasivos",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-exigir-acreditacion-de-profesionales-y-centros-que-realizan-procedimientos",
    "fecha": "2026-12-09",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-insta-a-brasil-a-no-reducir-la-edad-de-imputabilidad-penal-y-preservar-la-justicia-juvenil-xUjJg3V7XR7yOoGFNV6rVi892TuxbX.jpg"
-  },
-  {
-   "titulo": "¿Qué se entiende por pretensión?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-se-entiende-por-pretension",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F291852-nBgXxpsCPzgZcUb5RwcHOXS2Xgua44.png"
-  },
-  {
-   "titulo": "¿Qué es la Ciencia Política?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-ciencia-politica",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fciencia-politica-2-OHHyQ7doC3x9Obv7ed2wNYhUOeJlQF.jpg"
   }
  ]
 }
