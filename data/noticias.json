@@ -2,6 +2,66 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Absuelven a ex fiscal regional de Aysén acusado de revelar escucha telefónica a abogado ajeno a una causa",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/absuelven-a-ex-fiscal-regional-de-aysen-acusado-de-revelar-escucha-telefonica-a-abogado-ajeno-a-una",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de97fc4c-1796868061547-9Kri90ONK47FAZQt8BGKFZhdZMOcsx.jpg"
+  },
+  {
+   "titulo": "Rechazan denuncia de vulneración de derechos por despido de trabajador que agredió a un cliente en estación de servicio",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/rechazan-denuncia-de-vulneracion-de-derechos-por-despido-de-trabajador-que-agredio-a-un-cliente-en",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5781c137-1796868457525-3GijDiP0v5lgnoupmILt4EAiEOvsQL.jpg"
+  },
+  {
+   "titulo": "CIDH lleva a Chile ante la Corte Interamericana por falta de reparación a familiares de detenido desaparecido",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-lleva-a-chile-ante-la-corte-interamericana-por-falta-de-reparacion-a-familiares-de-detenido",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-lleva-a-chile-ante-la-corte-interamericana-por-falta-de-reparacion-a-familiares-de-detenido-6NCiajRatTBdH2pEfv2covVWCrZ7Wj.jpg"
+  },
+  {
+   "titulo": "Corte de Apelaciones de Temuco rechaza amparo contra denegación de libertad condicional",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-apelaciones-de-temuco-rechaza-amparo-contra-denegacion-de-libertad-condicional",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8b13a2e8-1796868917446-Je7T5udQK8oVyGd8BPVf2upAGu7RA7.jpg"
+  },
+  {
+   "titulo": "Juez argentino declara inconstitucional cómputo de prescripción en causa por abuso sexual infantil y ordena continuar investigación",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/juez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjuez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y-VFsfGz0b3wFbAqcvKXbtfBBEgByrQL.jpg"
+  },
+  {
+   "titulo": "Juzgado declara indebido despido de gerente por accidente fuera de jornada y ordena pagar indemnizaciones",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-declara-indebido-despido-de-gerente-por-accidente-fuera-de-jornada-y-ordena-pagar",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8e4b9d93-1796869412003-gYjWcZYTrBytu0TNFk9Bxh5oj9PQSx.jpg"
+  },
+  {
+   "titulo": "Corte Suprema informa proyecto que prohíbe urbanizar en zonas de riesgo de inundación y propone multas de hasta 1.000 UTM",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/corte-suprema-informa-proyecto-que-prohibe-urbanizar-en-zonas-de-riesgo-de-inundacion-y-propone",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-28447774-oFpFQgJPaEAXOHm71AyWJdkLrrw6MW.jpg"
+  },
+  {
+   "titulo": "Corte Suprema anula fallo que elevó indemnización por tortura a prisionero político y fija monto de $80 millones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-que-elevo-indemnizacion-por-tortura-a-prisionero-politico-y-fija-monto-de",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24992e50-1796870262291-tQg4Oq8oSliu7YWdfF7oybWUcp9jNu.jpg"
+  },
+  {
+   "titulo": "Certificado médico extranjero sin apostilla no justifica inasistencias de concejal",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/certificado-medico-extranjero-sin-apostilla-no-justifica-inasistencias-de-concejal",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-611930d1-1796870594790-VkpeRrKDFCLBQZsxj87jX9eK8Rm8Cs.jpg"
+  },
+  {
+   "titulo": "Condenan a diez años y un día de presidio a hombre que robó una bicicleta y luego intentó sustraer especies de una vivienda vecina",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-diez-anos-y-un-dia-de-presidio-a-hombre-que-robo-una-bicicleta-y-luego-intento-sustraer",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-07c13ffc-1796870848508-EEqZ1xcy19JaIh6YTJyXhVE2G7xb0W.jpg"
+  },
+  {
    "titulo": "Las necesidades de la empresa como causal de despido ante la Corte Suprema. De controlar el despido a juzgar la decisión",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/las-necesidades-de-la-empresa-como-causal-de-despido-ante-la-corte-suprema-de-controlar-el-despido-a",
    "fecha": "2026-12-10",
@@ -12,66 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-iquique-confirma-condena-de-10-anos-y-un-dia-de-presidio-por-femicidio-frustrado-en-agosto",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-23b947a0-1796871293837-l8op19nLy3cOKqFi9woynUulkIrodk.jpg"
-  },
-  {
-   "titulo": "Temuco niega libertad condicional por riesgo de reincidencia y pronóstico desfavorable",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/temuco-niega-libertad-condicional-por-riesgo-de-reincidencia-y-pronostico-desfavorable",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-08b62b74-1796871095347-TcAJZHbbka6H8wFPhPpUkycvpDrmU9.jpg"
-  },
-  {
-   "titulo": "Tribunal Supremo de España confirma absolución de Daniel Alves por falta de pruebas suficientes para condenarlo por agresión sexual",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-de-espana-confirma-absolucion-de-daniel-alves-por-falta-de-pruebas-suficientes-para",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-supremo-de-espana-confirma-absolucion-de-daniel-alves-por-falta-de-pruebas-suficientes-para-O3kNOAYVpDWrfah1CbUfU9etnLXIsZ.jpg"
-  },
-  {
-   "titulo": "Impugnación de norma que limita representación de pueblos originarios en el Consejo Nacional de la CONADI se rechaza por Tribunal Constitucional",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnacion-de-norma-que-limita-representacion-de-pueblos-originarios-en-el-consejo-nacional-de-la",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnacion-de-norma-que-limita-representacion-de-pueblos-originarios-en-el-consejo-nacional-de-la-uIYyIBgRSmhtRt29Bi5VGHGMYP5VcC.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley busca exigir acreditación de profesionales y centros que realizan procedimientos estéticos invasivos",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-exigir-acreditacion-de-profesionales-y-centros-que-realizan-procedimientos",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-exigir-acreditacion-de-profesionales-y-centros-que-realizan-procedimientos-QCdoj87elhtEy6rPiBTtqo8uEV7ky6.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza unificación de jurisprudencia sobre inclusión de viáticos y asignaciones de gastos en indemnizaciones laborales",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-rechaza-unificacion-de-jurisprudencia-sobre-inclusion-de-viaticos-y-asignaciones-de",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-unificacion-de-jurisprudencia-sobre-inclusion-de-viaticos-y-asignaciones-de-UE009lrTx5uAXqapOTIUO3LcCUhonF.jpg"
-  },
-  {
-   "titulo": "¿Viajar con licencia médica puede impedirte ejercer cargos públicos por 5 años?",
-   "enlace": "https://www.diarioconstitucional.cl/videos/viajar-con-licencia-medica-puede-impedirte-ejercer-cargos-publicos-por-5-anos",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fviajar-con-licencia-medica-puede-impedirte-ejercer-cargos-publicos-por-5-anos-7COv6qz2UNLSdojoLS27Rj3qju7lg5.jpg"
-  },
-  {
-   "titulo": "Reforma constitucional propone designar por sorteo público a ministros del Tribunal Constitucional y reducir su integración a nueve miembros",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/reforma-constitucional-propone-designar-por-sorteo-publico-a-ministros-del-tribunal-constitucional-y",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Freforma-constitucional-propone-designar-por-sorteo-publico-a-ministros-del-tribunal-constitucional-y-f9mh8f4iytv0tngQ4ICF7bbJDrv7Rl.jpg"
-  },
-  {
-   "titulo": "Corte de San Miguel ordena reevaluar solicitud de libertad condicional de interna que permanece en prisión con su hija menor",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-ordena-reevaluar-solicitud-de-libertad-condicional-de-interna-que-permanece-en",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-san-miguel-ordena-reevaluar-solicitud-de-libertad-condicional-de-interna-que-permanece-en-MgdqfkzA8HTZF7RJdr1AXlkk7GkN4r.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley propone crear un sistema de cuidadores infantiles autorizados en domicilios particulares como alternativa a la sala cuna",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-crear-un-sistema-de-cuidadores-infantiles-autorizados-en-domicilios",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-propone-crear-un-sistema-de-cuidadores-infantiles-autorizados-en-domicilios-VzkPFHna74nGA8AbqntBKYyShetyrY.jpg"
-  },
-  {
-   "titulo": "Recurso de unificación de jurisprudencia sobre carga probatoria del pago de remuneraciones en caso de autodespido se declara inadmisible por Corte Suprema",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/recurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Frecurso-de-unificacion-de-jurisprudencia-sobre-carga-probatoria-del-pago-de-remuneraciones-en-caso-2BPAi31hzLxmsoIYqjLDrDQsQb7wmZ.jpg"
   }
  ]
 }
