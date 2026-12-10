@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema rechaza recurso contra negativa de la DGA sobre derecho de aguas",
+   "enlace": "https://www.diarioconstitucional.cl/nacional/corte-suprema-rechaza-recurso-contra-negativa-de-la-dga-sobre-derecho-de-aguas",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-07%2Fpexels-33698279-dCtmZn8wPQulP0mHBFhfq9G7RVlP8q.jpg"
+  },
+  {
+   "titulo": "Lo que la IA le quita al abogado no es el trabajo, es la hora",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/lo-que-la-ia-le-quita-al-abogado-no-es-el-trabajo-es-la-hora",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bf14495c-1796926200315-EwvkCrxPH5pXm0BLbMYTALYLBeWyq0.jpg"
+  },
+  {
    "titulo": "Corte revoca fallo y absuelve a la U. de Chile por pago de facturas cedidas",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-revoca-fallo-y-absuelve-a-la-u-de-chile-por-pago-de-facturas-cedidas",
    "fecha": "2026-12-10",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-termino-de-atencion-especializada-a-adolescente-con-autismo-por-reiteradas",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-termino-de-atencion-especializada-a-adolescente-con-autismo-por-reiteradas-d6lMM6tiMbsjjy79DeltmJMYaEQn6h.jpg"
-  },
-  {
-   "titulo": "Condenan a 10 años y un día de presidio efectivo a hombre que abusó sexualmente de su tía adulta mayor con alzheimer en San Fernando",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-10-anos-y-un-dia-de-presidio-efectivo-a-hombre-que-abuso-sexualmente-de-su-tia-adulta",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-69ae8689-1796867263795-ioQ26AmMHWD0lgZtGDLcw5Ptn9CvAv.jpg"
-  },
-  {
-   "titulo": "Corte confirma multa de 200 UTM a Megamedia por reiterar imágenes violentas en Mucho Gusto",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-200-utm-a-megamedia-por-reiterar-imagenes-violentas-en-mucho-gusto",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-200-utm-a-megamedia-por-reiterar-imagenes-violentas-en-mucho-gusto-G0q6eTksxXgW0JbIL13vTu2Fj3dmiB.jpg"
   }
  ]
 }
