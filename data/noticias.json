@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte revoca fallo y absuelve a la U. de Chile por pago de facturas cedidas",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-revoca-fallo-y-absuelve-a-la-u-de-chile-por-pago-de-facturas-cedidas",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0e1d255e-1796921771964-DrC5vNGlkuwcPW5pGc79ajhvcimDVh.jpg"
+  },
+  {
+   "titulo": "CIJ declara que Myanmar cometió genocidio contra la población rohingya",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-declara-que-myanmar-cometio-genocidio-contra-la-poblacion-rohingya",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ee763e9-1796920702759-vLxnBXePr7pbUp6QUtQEi2HXOxoY2t.jpg"
+  },
+  {
+   "titulo": "Dirección del Trabajo modifica criterios para distinguir entre trabajadores dependientes e independientes de plataformas digitales",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/direccion-del-trabajo-modifica-criterios-para-distinguir-entre-trabajadores-dependientes-e",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdireccion-del-trabajo-modifica-criterios-para-distinguir-entre-trabajadores-dependientes-e-wvpHLuJyxLvPyZVDFZJ0gtvbTGlrAW.jpg"
+  },
+  {
+   "titulo": "Corte Suprema mantiene rechazo de autodespido de trabajadora que cuestionó cambio unilateral de su lugar de trabajo",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su-z34m8PVChHC3mgIUlup6boPjOzN7Xj.jpg"
+  },
+  {
+   "titulo": "Corte Suprema informa favorablemente proyecto que fortalece la persecución penal del crimen organizado y el terrorismo, pero recomienda perfeccionar sus disposiciones",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-informa-favorablemente-proyecto-que-fortalece-la-persecucion-penal-del-crimen",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-informa-favorablemente-proyecto-que-fortalece-la-persecucion-penal-del-crimen-uY8LmDoMZAJ81ybdsTL6mphsZHI6sT.jpg"
+  },
+  {
    "titulo": "Impugnan ante el Tribunal Constitucional la aplicación del procedimiento tributario para cobrar deudas del CAE",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-la-aplicacion-del-procedimiento-tributario-para-cobrar",
    "fecha": "2026-12-10",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-200-utm-a-megamedia-por-reiterar-imagenes-violentas-en-mucho-gusto",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-200-utm-a-megamedia-por-reiterar-imagenes-violentas-en-mucho-gusto-G0q6eTksxXgW0JbIL13vTu2Fj3dmiB.jpg"
-  },
-  {
-   "titulo": "Tribunal Supremo de España condena a prisión a hombre que incitó al odio al vincular al colectivo LGTBI con la viruela del mono",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-de-espana-condena-a-prision-a-hombre-que-incito-al-odio-al-vincular-al-colectivo",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-supremo-de-espana-condena-a-prision-a-hombre-que-incito-al-odio-al-vincular-al-colectivo-mGg7rM4XvrDhpAEHnRC3ZAa6Qi4jKL.jpg"
-  },
-  {
-   "titulo": "Absuelven a ex fiscal regional de Aysén acusado de revelar escucha telefónica a abogado ajeno a una causa",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/absuelven-a-ex-fiscal-regional-de-aysen-acusado-de-revelar-escucha-telefonica-a-abogado-ajeno-a-una",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de97fc4c-1796868061547-9Kri90ONK47FAZQt8BGKFZhdZMOcsx.jpg"
-  },
-  {
-   "titulo": "Rechazan denuncia de vulneración de derechos por despido de trabajador que agredió a un cliente en estación de servicio",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/rechazan-denuncia-de-vulneracion-de-derechos-por-despido-de-trabajador-que-agredio-a-un-cliente-en",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5781c137-1796868457525-3GijDiP0v5lgnoupmILt4EAiEOvsQL.jpg"
-  },
-  {
-   "titulo": "CIDH lleva a Chile ante la Corte Interamericana por falta de reparación a familiares de detenido desaparecido",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-lleva-a-chile-ante-la-corte-interamericana-por-falta-de-reparacion-a-familiares-de-detenido",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-lleva-a-chile-ante-la-corte-interamericana-por-falta-de-reparacion-a-familiares-de-detenido-6NCiajRatTBdH2pEfv2covVWCrZ7Wj.jpg"
-  },
-  {
-   "titulo": "Corte de Apelaciones de Temuco rechaza amparo contra denegación de libertad condicional",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-apelaciones-de-temuco-rechaza-amparo-contra-denegacion-de-libertad-condicional",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8b13a2e8-1796868917446-Je7T5udQK8oVyGd8BPVf2upAGu7RA7.jpg"
   }
  ]
 }
