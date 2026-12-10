@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Proyecto de ley busca exigir acreditación de profesionales y centros que realizan procedimientos estéticos invasivos",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-exigir-acreditacion-de-profesionales-y-centros-que-realizan-procedimientos",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-exigir-acreditacion-de-profesionales-y-centros-que-realizan-procedimientos-QCdoj87elhtEy6rPiBTtqo8uEV7ky6.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza unificación de jurisprudencia sobre inclusión de viáticos y asignaciones de gastos en indemnizaciones laborales",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-rechaza-unificacion-de-jurisprudencia-sobre-inclusion-de-viaticos-y-asignaciones-de",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-unificacion-de-jurisprudencia-sobre-inclusion-de-viaticos-y-asignaciones-de-UE009lrTx5uAXqapOTIUO3LcCUhonF.jpg"
+  },
+  {
+   "titulo": "¿Viajar con licencia médica puede impedirte ejercer cargos públicos por 5 años?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/viajar-con-licencia-medica-puede-impedirte-ejercer-cargos-publicos-por-5-anos",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fviajar-con-licencia-medica-puede-impedirte-ejercer-cargos-publicos-por-5-anos-7COv6qz2UNLSdojoLS27Rj3qju7lg5.jpg"
+  },
+  {
+   "titulo": "Reforma constitucional propone designar por sorteo público a ministros del Tribunal Constitucional y reducir su integración a nueve miembros",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/reforma-constitucional-propone-designar-por-sorteo-publico-a-ministros-del-tribunal-constitucional-y",
+   "fecha": "2026-12-09",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Freforma-constitucional-propone-designar-por-sorteo-publico-a-ministros-del-tribunal-constitucional-y-f9mh8f4iytv0tngQ4ICF7bbJDrv7Rl.jpg"
+  },
+  {
    "titulo": "Corte de San Miguel ordena reevaluar solicitud de libertad condicional de interna que permanece en prisión con su hija menor",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-ordena-reevaluar-solicitud-de-libertad-condicional-de-interna-que-permanece-en",
    "fecha": "2026-12-09",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-ciencia-politica",
    "fecha": "2026-12-09",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fciencia-politica-2-OHHyQ7doC3x9Obv7ed2wNYhUOeJlQF.jpg"
-  },
-  {
-   "titulo": "¿Qué es \"La Cámara Baja\" en el Congreso Nacional chileno?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-camara-baja-en-el-congreso-nacional-chileno",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-camara-baja-F4o0ritNc0pUs1PYjYGP8rYzm3fgQT.jpg"
-  },
-  {
-   "titulo": "¿Qué es \"La Cámara Alta\" en el Congreso Nacional chileno?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-camara-alta",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-camara-alta-bqEbxW7HLXaSeCbUse5e8fxgLcA79E.jpg"
-  },
-  {
-   "titulo": "Proyecto de Ley",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/proyecto-de-ley-2",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-2-sUy6XHevLmjl4f5DBa05oqWU8oFcup.jpg"
-  },
-  {
-   "titulo": "¿Qué es la probidad administrativa?",
-   "enlace": "https://www.diarioconstitucional.cl/educacion-civica/que-es-la-probidad-administrativa",
-   "fecha": "2026-12-09",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fque-es-la-probidad-administrativa-FKP0jzIvdnm3Xf6FQkifpbwqmMTQPK.jpg"
   }
  ]
 }
