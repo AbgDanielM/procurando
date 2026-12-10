@@ -2,6 +2,30 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema reconoce derecho a libertad condicional de condenado por maltrato animal",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-reconoce-derecho-a-libertad-condicional-de-condenado-por-maltrato-animal",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-reconoce-derecho-a-libertad-condicional-de-condenado-por-maltrato-animal-sjuvANdhQkIVqRuz9bf0WArHiAfqzM.jpg"
+  },
+  {
+   "titulo": "Corte de Talca condena a municipio por no renovar contrata de tres funcionarios con indicios de discriminación política",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-talca-condena-a-municipio-por-no-renovar-contrata-de-tres-funcionarios-con-indicios-de",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-talca-condena-a-municipio-por-no-renovar-contrata-de-tres-funcionarios-con-indicios-de-Z4OgsXBNqShE0CDrYJrHHMf72nE5C9.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso contra Isapre que negó cobertura GES a intervención cardíaca",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-contra-isapre-que-nego-cobertura-ges-a-intervencion-cardiaca",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-contra-isapre-que-nego-cobertura-ges-a-intervencion-cardiaca-6WnQ1w5TAjQthjGOXaOOcLm8O9v1gI.jpg"
+  },
+  {
+   "titulo": "Cómo quedar exentos del pago de contribuciones. Dónde solicitarlo y qué requisitos se deben acreditar",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/como-quedar-exentos-del-pago-de-contribuciones-donde-solicitarlo-y-que-requisitos-se-deben-acreditar",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fadultos-mayores-podran-quedar-exentos-del-100-por-ciento-de-las-contribuciones-de-su-vivienda-IQbywuoKiygbvqvM9joCFEKVOl8SB1.jpg"
+  },
+  {
    "titulo": "Corte Suprema descarta recurso contra Isapre Banmédica por cobertura de implante craneal personalizado",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-descarta-recurso-contra-isapre-banmedica-por-cobertura-de-implante-craneal",
    "fecha": "2026-12-10",
@@ -14,8 +38,8 @@
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-fija-en-80-millones-indemnizacion-por-violaciones-a-los-derechos-humanos-y-anula-fallo-Cqpf1AaE2UBQ3Hl5UrD49X0mVoCeyp.jpg"
   },
   {
-   "titulo": "Moción propone incorporar a la Constitución el deber estatal de garantizar la alimentación escolar",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/mocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar",
+   "titulo": "Proyecto busca incorporar en la Constitución el deber del Estado de garantizar alimentación escolar saludable y adecuada",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-busca-incorporar-en-la-constitucion-el-deber-del-estado-de-garantizar-alimentacion-escolar",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar-k208GjqFSMR2F881e7dc7T89KlsoTs.jpg"
   },
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/opinion/lo-que-la-ia-le-quita-al-abogado-no-es-el-trabajo-es-la-hora",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bf14495c-1796926200315-EwvkCrxPH5pXm0BLbMYTALYLBeWyq0.jpg"
-  },
-  {
-   "titulo": "Corte revoca fallo y absuelve a la U. de Chile por pago de facturas cedidas",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-revoca-fallo-y-absuelve-a-la-u-de-chile-por-pago-de-facturas-cedidas",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0e1d255e-1796921771964-DrC5vNGlkuwcPW5pGc79ajhvcimDVh.jpg"
-  },
-  {
-   "titulo": "CIJ declara que Myanmar cometió genocidio contra la población rohingya",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cij-declara-que-myanmar-cometio-genocidio-contra-la-poblacion-rohingya",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ee763e9-1796920702759-vLxnBXePr7pbUp6QUtQEi2HXOxoY2t.jpg"
-  },
-  {
-   "titulo": "Dirección del Trabajo modifica criterios para distinguir entre trabajadores dependientes e independientes de plataformas digitales",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/direccion-del-trabajo-modifica-criterios-para-distinguir-entre-trabajadores-dependientes-e",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdireccion-del-trabajo-modifica-criterios-para-distinguir-entre-trabajadores-dependientes-e-wvpHLuJyxLvPyZVDFZJ0gtvbTGlrAW.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene rechazo de autodespido de trabajadora que cuestionó cambio unilateral de su lugar de trabajo",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-rechazo-de-autodespido-de-trabajadora-que-cuestiono-cambio-unilateral-de-su-z34m8PVChHC3mgIUlup6boPjOzN7Xj.jpg"
   }
  ]
 }
