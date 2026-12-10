@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Impugnan ante el Tribunal Constitucional la aplicación del procedimiento tributario para cobrar deudas del CAE",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-la-aplicacion-del-procedimiento-tributario-para-cobrar",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-la-aplicacion-del-procedimiento-tributario-para-cobrar-WjlSLex09lRL6898XMTECsnVWdW9sa.jpg"
+  },
+  {
    "titulo": "Condenan a ocho años de presidio efectivo a mujer que disparó contra personas en Lo Valledor tras agredir a personal de seguridad",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-ocho-anos-de-presidio-efectivo-a-mujer-que-disparo-contra-personas-en-lo-valledor-tras",
    "fecha": "2026-12-10",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-apelaciones-de-temuco-rechaza-amparo-contra-denegacion-de-libertad-condicional",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8b13a2e8-1796868917446-Je7T5udQK8oVyGd8BPVf2upAGu7RA7.jpg"
-  },
-  {
-   "titulo": "Juez argentino declara inconstitucional cómputo de prescripción en causa por abuso sexual infantil y ordena continuar investigación",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/juez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjuez-argentino-declara-inconstitucional-computo-de-prescripcion-en-causa-por-abuso-sexual-infantil-y-VFsfGz0b3wFbAqcvKXbtfBBEgByrQL.jpg"
   }
  ]
 }
