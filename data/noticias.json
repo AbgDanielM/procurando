@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Juez del trabajo declara injustificado despido de guardia por supuesta falta de probidad",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juez-del-trabajo-declara-injustificado-despido-de-guardia-por-supuesta-falta-de-probidad",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bd2084ed-1796959569764-m3Gf1ZfTQR7BG6Aj7xMBZxDFiaEJHP.jpg"
+  },
+  {
+   "titulo": "Juzgado se declara incompetente para revisar negativa de sustitución de multas",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-se-declara-incompetente-para-revisar-negativa-de-sustitucion-de-multas",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f4a9afda-1796960193331-n8VCPOqbEHNMJixoLl6AOoC9abXhJQ.jpg"
+  },
+  {
+   "titulo": "Corte deja sin efecto rechazo de libertad condicional por falta de ponderación",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-rechazo-de-libertad-condicional-por-falta-de-ponderacion",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4db47642-1796959829352-5JoVPck4IimXTBfHHKNY6Q2QPXapjc.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza acción de protección por demora en trámite administrativo",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-accion-de-proteccion-por-demora-en-tramite-administrativo",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-cf5e042b-1796959312762-3XBOEI1K4LePofrFEChB7yh86j1Hxo.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma indemnización de $120 millones al Fisco por prisión política y torturas durante la dictadura en Concepción",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-indemnizacion-de-120-millones-al-fisco-por-prision-politica-y-torturas",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-6f36602e-1796959069312-BtIsT87yYtLHt0fHqUi2ZHWiuKAokH.jpg"
+  },
+  {
    "titulo": "Corte Suprema revoca fallo y rechaza acción por demora en trámite de nacionalización",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-revoca-fallo-y-rechaza-accion-por-demora-en-tramite-de-nacionalizacion",
    "fecha": "2026-12-11",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-empata-y-no-declara-inaplicable-el-cobro-de-intereses-en-cotizaciones-impagas",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-74b01377-1796955486710-9nXkXkOY7ZcwFUcltKxeN2W1qc3ZEi.jpg"
-  },
-  {
-   "titulo": "Supermercado debe indemnizar a aseguradora por robo de minibús en su estacionamiento de Maipú",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/supermercado-debe-indemnizar-a-aseguradora-por-robo-de-minibus-en-su-estacionamiento-de-maipu",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-81e0e507-1796956584976-wnHOyr3ikCFF6ktsuv4VtJVhLHUBWV.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago invalida sentencia arbitral que condenó a Eletrans a indemnizar por mayor ocupación de servidumbre eléctrica",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-invalida-sentencia-arbitral-que-condeno-a-eletrans-a-indemnizar-por-mayor",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3da8a7f9-1796956897623-yJg7ZH2ANymsIXxFRL3zoxnJc4XD7H.jpg"
-  },
-  {
-   "titulo": "Corte de Concepción eleva a $60 millones indemnización por tortura y detención de adolescente de 16 años en 1973",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-eleva-a-60-millones-indemnizacion-por-tortura-y-detencion-de-adolescente-de-16",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b159e5af-1796957091731-0CZdHkxk11qWTMt6XWcGoVWvppM6ra.jpg"
-  },
-  {
-   "titulo": "Contraloría habilita a Seguridad Pública a consultar el Registro de Prófugos",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-habilita-a-seguridad-publica-a-consultar-el-registro-de-profugos",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8ee8467d-1796957275537-oMpHgea02r8MajeCaIrEcEJpAgAIVQ.jpg"
-  },
-  {
-   "titulo": "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fthe-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar-XPxn46QrpohZnRl60ImTxxp14DjpEw.jpg"
   }
  ]
 }
