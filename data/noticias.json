@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema revoca fallo y rechaza acción por demora en trámite de nacionalización",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-revoca-fallo-y-rechaza-accion-por-demora-en-tramite-de-nacionalizacion",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-be5e06d9-1796958613635-kPPRk0A0e6dlkVOtzqOXb6BpDkZ23U.jpg"
+  },
+  {
+   "titulo": "Corte rechaza protección contra calificación de origen común de dolencias de hombros",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-proteccion-contra-calificacion-de-origen-comun-de-dolencias-de-hombros",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d9760a69-1796958907186-wCqbzHmPUVpAwwl61pr70yZAXqc12x.jpg"
+  },
+  {
+   "titulo": "Tribunal Constitucional rechaza impugnación a norma que incluye como armas de fuego aquellas susceptibles de ser adaptadas o transformadas",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-rechaza-impugnacion-a-norma-que-incluye-como-armas-de-fuego-aquellas",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-67d2705e-1796955051393-UX6Djm1haux7A8jvcNg72udaE5vA93.jpg"
+  },
+  {
+   "titulo": "Corte desestima amparo a un padre por supuestos afiches difamatorios",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-desestima-amparo-a-un-padre-por-supuestos-afiches-difamatorios",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-479ebec0-1796955826676-1I1ekMQPYsXnzdRHX0AAX80KufRLFy.jpg"
+  },
+  {
+   "titulo": "Juzgado laboral declara injustificado despido de futbolista y ordena pagar más de $37 millones",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-laboral-declara-injustificado-despido-de-futbolista-y-ordena-pagar-mas-de-37-millones",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c45f735e-1796956257350-Z7tqw0ZHsjRE6ZYXpEvmWwz3SgaHex.jpg"
+  },
+  {
+   "titulo": "Tribunal de EE.UU. condena a prisión a exasesor de seguridad nacional de Donald Trump",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump-Q3tJpIRRQEte2GXs0bRsDEGz6UvnpY.jpg"
+  },
+  {
+   "titulo": "TC empata y no declara inaplicable el cobro de intereses en cotizaciones impagas",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-empata-y-no-declara-inaplicable-el-cobro-de-intereses-en-cotizaciones-impagas",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-74b01377-1796955486710-9nXkXkOY7ZcwFUcltKxeN2W1qc3ZEi.jpg"
+  },
+  {
    "titulo": "Supermercado debe indemnizar a aseguradora por robo de minibús en su estacionamiento de Maipú",
    "enlace": "https://www.diarioconstitucional.cl/judicial/supermercado-debe-indemnizar-a-aseguradora-por-robo-de-minibus-en-su-estacionamiento-de-maipu",
    "fecha": "2026-12-11",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fthe-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar-XPxn46QrpohZnRl60ImTxxp14DjpEw.jpg"
-  },
-  {
-   "titulo": "Condenan a guardia municipal por homicidio consumado y tres frustrados tras disparar contra motociclistas en La Reina",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-guardia-municipal-por-homicidio-consumado-y-tres-frustrados-tras-disparar-contra",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1291d272-1796957785806-u3sOuZpQQW3CZPpITGpcWBPmr08mIW.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza casación y deja firme absolución al Fisco por falta de servicio",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-y-deja-firme-absolucion-al-fisco-por-falta-de-servicio",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7df32e87-1796958144778-0jjkVGG7r81kZ0mOE2YcliSj3FRG3l.jpg"
-  },
-  {
-   "titulo": "Condenan a 12 años de presidio a hombre que participó en ataque armado en cité de Santiago donde murió un venezolano",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-12-anos-de-presidio-a-hombre-que-participo-en-ataque-armado-en-cite-de-santiago-donde",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bb813f39-1796958365060-ctSqCBNHK3IJsa9nybacunsmEcCSSy.jpg"
-  },
-  {
-   "titulo": "Impugnan ante el Tribunal Constitucional normas que permiten avanzar hacia el remate de vivienda heredada mientras se discute la cobertura del seguro de desgravamen",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-normas-que-permiten-avanzar-hacia-el-remate-de-vivienda",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-normas-que-permiten-avanzar-hacia-el-remate-de-vivienda-00N8Bqhk9dFkconPvqnTh7UV2ZAmG8.jpg"
-  },
-  {
-   "titulo": "Pamela Noseda: Derecho al olvido en Chile, ¿cómo proteger la identidad digital sin borrar la memoria colectiva?",
-   "enlace": "https://www.diarioconstitucional.cl/entrevistas/pamela-noseda-derecho-al-olvido-en-chile-como-proteger-la-identidad-digital-sin-borrar-la-memoria",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fpamela-noseda-derecho-al-olvido-en-chile-como-proteger-la-identidad-digital-sin-borrar-la-memoria-fZM2At2Xk0SR81bZaLFnKcs0oQ1nbJ.jpg"
-  },
-  {
-   "titulo": "Codelco y los privados (I): 34 años de historia normativa",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/codelco-y-los-privados-i-34-anos-de-historia-normativa",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcodelco-y-los-privados-i-34-anos-de-historia-normativa-MAnd824XbqhOdG3j9Rv8OpRqPjqxqy.jpg"
-  },
-  {
-   "titulo": "¿De nacimiento o accidente?: La intimidad no es una cortesía",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/de-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fde-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia-rfRyrSb0iIEqC5IRBLwurBlrOVb1Cp.jpg"
   }
  ]
 }
