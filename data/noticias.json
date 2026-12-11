@@ -2,10 +2,34 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Pamela Noseda: Derecho al olvido en Chile, ¿cómo proteger la identidad digital sin borrar la memoria colectiva?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/pamela-noseda-derecho-al-olvido-en-chile-como-proteger-la-identidad-digital-sin-borrar-la-memoria",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fpamela-noseda-derecho-al-olvido-en-chile-como-proteger-la-identidad-digital-sin-borrar-la-memoria-fZM2At2Xk0SR81bZaLFnKcs0oQ1nbJ.jpg"
+  },
+  {
+   "titulo": "Codelco y los privados (I): 34 años de historia normativa",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/codelco-y-los-privados-i-34-anos-de-historia-normativa",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcodelco-y-los-privados-i-34-anos-de-historia-normativa-MAnd824XbqhOdG3j9Rv8OpRqPjqxqy.jpg"
+  },
+  {
+   "titulo": "¿De nacimiento o accidente?: La intimidad no es una cortesía",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/de-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fde-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia-rfRyrSb0iIEqC5IRBLwurBlrOVb1Cp.jpg"
+  },
+  {
+   "titulo": "¿Se puede tener licencia de conducir sin mínimo de escolaridad?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/se-puede-tener-licencia-de-conducir-sin-minimo-de-escolaridad",
+   "fecha": "2026-12-10",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fse-puede-tener-licencia-de-conducir-sin-minimo-de-escolaridad-S9Vqz7BVcuHrD244oVNWD8NOvc3rlX.jpg"
+  },
+  {
    "titulo": "Corte Suprema reconoce derecho a libertad condicional de condenado por maltrato animal",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-reconoce-derecho-a-libertad-condicional-de-condenado-por-maltrato-animal",
    "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-reconoce-derecho-a-libertad-condicional-de-condenado-por-maltrato-animal-sjuvANdhQkIVqRuz9bf0WArHiAfqzM.jpg"
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-eac0be60-1796945620432-pj7fjIOWgir1csiWNUhHkg7Cf4K48B.jpg"
   },
   {
    "titulo": "Corte de Talca condena a municipio por no renovar contrata de tres funcionarios con indicios de discriminación política",
@@ -48,30 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante-C1ZErLNlK6CP8zqu3sjdUtoRU9Vhyz.jpg"
-  },
-  {
-   "titulo": "Corte Suprema descarta la vía civil para reclamar indemnización por despido de docente municipal",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-descarta-la-via-civil-para-reclamar-indemnizacion-por-despido-de-docente-municipal",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-la-via-civil-para-reclamar-indemnizacion-por-despido-de-docente-municipal-bmNzBgrCNyqslyRmRkVMQN1UGMrpWG.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma nulidad de remate judicial de inmueble afecto a prohibición de enajenar",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-nulidad-de-remate-judicial-de-inmueble-afecto-a-prohibicion-de-enajenar",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-confirma-nulidad-de-remate-judicial-de-inmueble-afecto-a-prohibicion-de-enajenar-QrJpDC4Pggo1HothqHy21whdFgY3PX.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso contra negativa de la DGA sobre derecho de aguas",
-   "enlace": "https://www.diarioconstitucional.cl/nacional/corte-suprema-rechaza-recurso-contra-negativa-de-la-dga-sobre-derecho-de-aguas",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-07%2Fpexels-33698279-dCtmZn8wPQulP0mHBFhfq9G7RVlP8q.jpg"
-  },
-  {
-   "titulo": "Lo que la IA le quita al abogado no es el trabajo, es la hora",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/lo-que-la-ia-le-quita-al-abogado-no-es-el-trabajo-es-la-hora",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bf14495c-1796926200315-EwvkCrxPH5pXm0BLbMYTALYLBeWyq0.jpg"
   }
  ]
 }
