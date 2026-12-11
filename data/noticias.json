@@ -2,6 +2,54 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Supermercado debe indemnizar a aseguradora por robo de minibús en su estacionamiento de Maipú",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/supermercado-debe-indemnizar-a-aseguradora-por-robo-de-minibus-en-su-estacionamiento-de-maipu",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-81e0e507-1796956584976-wnHOyr3ikCFF6ktsuv4VtJVhLHUBWV.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago invalida sentencia arbitral que condenó a Eletrans a indemnizar por mayor ocupación de servidumbre eléctrica",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-invalida-sentencia-arbitral-que-condeno-a-eletrans-a-indemnizar-por-mayor",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3da8a7f9-1796956897623-yJg7ZH2ANymsIXxFRL3zoxnJc4XD7H.jpg"
+  },
+  {
+   "titulo": "Corte de Concepción eleva a $60 millones indemnización por tortura y detención de adolescente de 16 años en 1973",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-eleva-a-60-millones-indemnizacion-por-tortura-y-detencion-de-adolescente-de-16",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b159e5af-1796957091731-0CZdHkxk11qWTMt6XWcGoVWvppM6ra.jpg"
+  },
+  {
+   "titulo": "Contraloría habilita a Seguridad Pública a consultar el Registro de Prófugos",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-habilita-a-seguridad-publica-a-consultar-el-registro-de-profugos",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8ee8467d-1796957275537-oMpHgea02r8MajeCaIrEcEJpAgAIVQ.jpg"
+  },
+  {
+   "titulo": "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/the-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fthe-new-york-times-demanda-a-filial-de-spacex-por-uso-no-autorizado-de-articulos-para-entrenar-XPxn46QrpohZnRl60ImTxxp14DjpEw.jpg"
+  },
+  {
+   "titulo": "Condenan a guardia municipal por homicidio consumado y tres frustrados tras disparar contra motociclistas en La Reina",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-guardia-municipal-por-homicidio-consumado-y-tres-frustrados-tras-disparar-contra",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1291d272-1796957785806-u3sOuZpQQW3CZPpITGpcWBPmr08mIW.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza casación y deja firme absolución al Fisco por falta de servicio",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-y-deja-firme-absolucion-al-fisco-por-falta-de-servicio",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7df32e87-1796958144778-0jjkVGG7r81kZ0mOE2YcliSj3FRG3l.jpg"
+  },
+  {
+   "titulo": "Condenan a 12 años de presidio a hombre que participó en ataque armado en cité de Santiago donde murió un venezolano",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-12-anos-de-presidio-a-hombre-que-participo-en-ataque-armado-en-cite-de-santiago-donde",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bb813f39-1796958365060-ctSqCBNHK3IJsa9nybacunsmEcCSSy.jpg"
+  },
+  {
    "titulo": "Impugnan ante el Tribunal Constitucional normas que permiten avanzar hacia el remate de vivienda heredada mientras se discute la cobertura del seguro de desgravamen",
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-normas-que-permiten-avanzar-hacia-el-remate-de-vivienda",
    "fecha": "2026-12-11",
@@ -24,54 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/de-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fde-nacimiento-o-accidente-la-intimidad-no-es-una-cortesia-rfRyrSb0iIEqC5IRBLwurBlrOVb1Cp.jpg"
-  },
-  {
-   "titulo": "¿Se puede tener licencia de conducir sin mínimo de escolaridad?",
-   "enlace": "https://www.diarioconstitucional.cl/videos/se-puede-tener-licencia-de-conducir-sin-minimo-de-escolaridad",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fse-puede-tener-licencia-de-conducir-sin-minimo-de-escolaridad-S9Vqz7BVcuHrD244oVNWD8NOvc3rlX.jpg"
-  },
-  {
-   "titulo": "Corte Suprema reconoce derecho a libertad condicional de condenado por maltrato animal",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-reconoce-derecho-a-libertad-condicional-de-condenado-por-maltrato-animal",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-eac0be60-1796945620432-pj7fjIOWgir1csiWNUhHkg7Cf4K48B.jpg"
-  },
-  {
-   "titulo": "Corte de Talca condena a municipio por no renovar contrata de tres funcionarios con indicios de discriminación política",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-talca-condena-a-municipio-por-no-renovar-contrata-de-tres-funcionarios-con-indicios-de",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-talca-condena-a-municipio-por-no-renovar-contrata-de-tres-funcionarios-con-indicios-de-Z4OgsXBNqShE0CDrYJrHHMf72nE5C9.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso contra Isapre que negó cobertura GES a intervención cardíaca",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-contra-isapre-que-nego-cobertura-ges-a-intervencion-cardiaca",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-contra-isapre-que-nego-cobertura-ges-a-intervencion-cardiaca-6WnQ1w5TAjQthjGOXaOOcLm8O9v1gI.jpg"
-  },
-  {
-   "titulo": "Cómo quedar exentos del pago de contribuciones. Dónde solicitarlo y qué requisitos se deben acreditar",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/como-quedar-exentos-del-pago-de-contribuciones-donde-solicitarlo-y-que-requisitos-se-deben-acreditar",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fadultos-mayores-podran-quedar-exentos-del-100-por-ciento-de-las-contribuciones-de-su-vivienda-IQbywuoKiygbvqvM9joCFEKVOl8SB1.jpg"
-  },
-  {
-   "titulo": "Corte Suprema descarta recurso contra Isapre Banmédica por cobertura de implante craneal personalizado",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-descarta-recurso-contra-isapre-banmedica-por-cobertura-de-implante-craneal",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-recurso-contra-isapre-banmedica-por-cobertura-de-implante-craneal-LEMQzDNVktwJSqahQYvR9vA1ym74aP.jpg"
-  },
-  {
-   "titulo": "Corte Suprema fija en $80 millones indemnización por violaciones a los derechos humanos y anula fallo que la elevó a $120 millones",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-fija-en-80-millones-indemnizacion-por-violaciones-a-los-derechos-humanos-y-anula-fallo",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-fija-en-80-millones-indemnizacion-por-violaciones-a-los-derechos-humanos-y-anula-fallo-Cqpf1AaE2UBQ3Hl5UrD49X0mVoCeyp.jpg"
-  },
-  {
-   "titulo": "Proyecto busca incorporar en la Constitución el deber del Estado de garantizar alimentación escolar saludable y adecuada",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-busca-incorporar-en-la-constitucion-el-deber-del-estado-de-garantizar-alimentacion-escolar",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar-k208GjqFSMR2F881e7dc7T89KlsoTs.jpg"
   }
  ]
 }
