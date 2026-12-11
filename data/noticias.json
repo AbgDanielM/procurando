@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "CIDH insta a los Estados de las Américas a fortalecer la protección de los derechos humanos y garantizar el acceso a la justicia",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-los-estados-de-las-americas-a-fortalecer-la-proteccion-de-los-derechos-humanos-y",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-insta-a-los-estados-de-las-americas-a-fortalecer-la-proteccion-de-los-derechos-humanos-y-e9BqZM1JlA4DRIe76bFQbsPjlObJnx.jpg"
+  },
+  {
    "titulo": "Juez del trabajo declara injustificado despido de guardia por supuesta falta de probidad",
    "enlace": "https://www.diarioconstitucional.cl/laboral/juez-del-trabajo-declara-injustificado-despido-de-guardia-por-supuesta-falta-de-probidad",
    "fecha": "2026-12-11",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump-Q3tJpIRRQEte2GXs0bRsDEGz6UvnpY.jpg"
-  },
-  {
-   "titulo": "TC empata y no declara inaplicable el cobro de intereses en cotizaciones impagas",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-empata-y-no-declara-inaplicable-el-cobro-de-intereses-en-cotizaciones-impagas",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-74b01377-1796955486710-9nXkXkOY7ZcwFUcltKxeN2W1qc3ZEi.jpg"
   }
  ]
 }
