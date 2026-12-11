@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte de Coyhaique rechaza amparo migratorio por perdida de oportunidad",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-coyhaique-rechaza-amparo-migratorio-por-perdida-de-oportunidad",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3da04f11-1797014767215-thn852HsnsiA5q5462AHSyoFsH1Lmt.jpg"
+  },
+  {
+   "titulo": "Corte de Coyhaique confirma presidio perpetuo a hombre condenado por secuestro con violación cometido en la comuna de Aysén",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-coyhaique-confirma-presidio-perpetuo-a-hombre-condenado-por-secuestro-con-violacion",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d5a1010d-1797014641040-4XU28bC0jgDltL1JPdtBRWLCv0t3Nz.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley propone penas de hasta presidio perpetuo para el tráfico de grandes cantidades de droga por vía marítima o aérea",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-penas-de-hasta-presidio-perpetuo-para-el-trafico-de-grandes-cantidades-de",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-db2aeb42-1797014265921-mO7WUUdfXKjCrQf7tRDcMjDRj49TZU.jpg"
+  },
+  {
+   "titulo": "Australis Mar impugna rechazo de la SMA a su programa de cumplimiento por sobreproducción de salmones en Aysén",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/australis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Faustralis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de-wp9KN7DUw3ZC8UHtdXkE5mzro6SOiD.jpg"
+  },
+  {
+   "titulo": "Abogada chilena Isabel Aninat asume la presidencia del Consejo Asesor de IDEA Internacional",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/abogada-chilena-isabel-aninat-asume-la-presidencia-del-consejo-asesor-de-idea-internacional",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fabogada-chilena-isabel-aninat-asume-la-presidencia-del-consejo-asesor-de-idea-internacional-Ps0ggiNnLbULMpWPeePaGbhH7BUzLJ.jpg"
+  },
+  {
    "titulo": "Corte Suprema rechaza recurso de arrendatario que demandó por abuso del derecho en juicio de arriendo",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-arrendatario-que-demando-por-abuso-del-derecho-en-juicio-de",
    "fecha": "2026-12-11",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-club-sancionado-por-agresion-en-campeonato",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ad61e99-1797004646164-5KVYs613c3j3NGvxlb2EZisZgXbFd2.jpg"
-  },
-  {
-   "titulo": "Corte rechaza protección por demora en nacionalización de venezolano",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-proteccion-por-demora-en-nacionalizacion-de-venezolano",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d5d54184-1797003574823-ba5KS0ohqqx5gPdHisVlc4kUdnpt2t.jpg"
-  },
-  {
-   "titulo": "Contraloría fija instrucciones sobre atribuciones de concejales y consejeros regionales",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-fija-instrucciones-sobre-atribuciones-de-concejales-y-consejeros-regionales",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1d8ebdcb-1797003294454-ZcttXpVFD1VWvNRiFWQEeKA25pcl8m.jpg"
-  },
-  {
-   "titulo": "CIDH insta a los Estados de las Américas a fortalecer la protección de los derechos humanos y garantizar el acceso a la justicia",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-los-estados-de-las-americas-a-fortalecer-la-proteccion-de-los-derechos-humanos-y",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-insta-a-los-estados-de-las-americas-a-fortalecer-la-proteccion-de-los-derechos-humanos-y-e9BqZM1JlA4DRIe76bFQbsPjlObJnx.jpg"
-  },
-  {
-   "titulo": "Juez del trabajo declara injustificado despido de guardia por supuesta falta de probidad",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juez-del-trabajo-declara-injustificado-despido-de-guardia-por-supuesta-falta-de-probidad",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bd2084ed-1796959569764-m3Gf1ZfTQR7BG6Aj7xMBZxDFiaEJHP.jpg"
-  },
-  {
-   "titulo": "Juzgado se declara incompetente para revisar negativa de sustitución de multas",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-se-declara-incompetente-para-revisar-negativa-de-sustitucion-de-multas",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f4a9afda-1796960193331-n8VCPOqbEHNMJixoLl6AOoC9abXhJQ.jpg"
   }
  ]
 }
