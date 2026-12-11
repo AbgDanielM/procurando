@@ -2,6 +2,60 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Corte Suprema rechaza recurso de arrendatario que demandó por abuso del derecho en juicio de arriendo",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-arrendatario-que-demando-por-abuso-del-derecho-en-juicio-de",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-18c6c902-1797008657319-kDgck9CZECRtwvDbGcE5sbfY8fQO28.jpg"
+  },
+  {
+   "titulo": "Corte Suprema declara inadmisible recurso de casación contra rechazo de reclamo de ilegalidad municipal",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-declara-inadmisible-recurso-de-casacion-contra-rechazo-de-reclamo-de-ilegalidad",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4d143437-1797008218714-KFcKGfeFbureHlee8PvYjQvFgXfe4Q.jpg"
+  },
+  {
+   "titulo": "Corte de Temuco rechaza amparo contra orden de abandono de extranjero",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-temuco-rechaza-amparo-contra-orden-de-abandono-de-extranjero",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e1f04ac8-1797008035827-1EG1ruRTAk2paxEejtRlm8sWdAUOTF.jpg"
+  },
+  {
+   "titulo": "TC empata y rechaza reclamo contra intereses en cotizaciones impagas",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-empata-y-rechaza-reclamo-contra-intereses-en-cotizaciones-impagas",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-807451f3-1797007523830-vq0LEyFz4QwWu05i168PDP3203zYBK.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza casación y confirma rechazo de demanda contra Serviu y Municipalidad",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-y-confirma-rechazo-de-demanda-contra-serviu-y-municipalidad",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5ee29c4c-1797006565976-d8lHwy1J2iZviaZACWJobpq98ZMYGS.jpg"
+  },
+  {
+   "titulo": "Corte de Iquique rechaza recurso por demora en residencia definitiva",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-iquique-rechaza-recurso-por-demora-en-residencia-definitiva",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0e6b5c9b-1797004880175-nfeuWzTi1btVAVuseNJAWcY2km21SQ.jpg"
+  },
+  {
+   "titulo": "Corte rechaza recurso de club sancionado por agresión en campeonato",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-club-sancionado-por-agresion-en-campeonato",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ad61e99-1797004646164-5KVYs613c3j3NGvxlb2EZisZgXbFd2.jpg"
+  },
+  {
+   "titulo": "Corte rechaza protección por demora en nacionalización de venezolano",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-proteccion-por-demora-en-nacionalizacion-de-venezolano",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d5d54184-1797003574823-ba5KS0ohqqx5gPdHisVlc4kUdnpt2t.jpg"
+  },
+  {
+   "titulo": "Contraloría fija instrucciones sobre atribuciones de concejales y consejeros regionales",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-fija-instrucciones-sobre-atribuciones-de-concejales-y-consejeros-regionales",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1d8ebdcb-1797003294454-ZcttXpVFD1VWvNRiFWQEeKA25pcl8m.jpg"
+  },
+  {
    "titulo": "CIDH insta a los Estados de las Américas a fortalecer la protección de los derechos humanos y garantizar el acceso a la justicia",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-insta-a-los-estados-de-las-americas-a-fortalecer-la-proteccion-de-los-derechos-humanos-y",
    "fecha": "2026-12-11",
@@ -18,60 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-se-declara-incompetente-para-revisar-negativa-de-sustitucion-de-multas",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f4a9afda-1796960193331-n8VCPOqbEHNMJixoLl6AOoC9abXhJQ.jpg"
-  },
-  {
-   "titulo": "Corte deja sin efecto rechazo de libertad condicional por falta de ponderación",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-rechazo-de-libertad-condicional-por-falta-de-ponderacion",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4db47642-1796959829352-5JoVPck4IimXTBfHHKNY6Q2QPXapjc.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza acción de protección por demora en trámite administrativo",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-accion-de-proteccion-por-demora-en-tramite-administrativo",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-cf5e042b-1796959312762-3XBOEI1K4LePofrFEChB7yh86j1Hxo.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma indemnización de $120 millones al Fisco por prisión política y torturas durante la dictadura en Concepción",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-indemnizacion-de-120-millones-al-fisco-por-prision-politica-y-torturas",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-6f36602e-1796959069312-BtIsT87yYtLHt0fHqUi2ZHWiuKAokH.jpg"
-  },
-  {
-   "titulo": "Corte Suprema revoca fallo y rechaza acción por demora en trámite de nacionalización",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-revoca-fallo-y-rechaza-accion-por-demora-en-tramite-de-nacionalizacion",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-be5e06d9-1796958613635-kPPRk0A0e6dlkVOtzqOXb6BpDkZ23U.jpg"
-  },
-  {
-   "titulo": "Corte rechaza protección contra calificación de origen común de dolencias de hombros",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-proteccion-contra-calificacion-de-origen-comun-de-dolencias-de-hombros",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-d9760a69-1796958907186-wCqbzHmPUVpAwwl61pr70yZAXqc12x.jpg"
-  },
-  {
-   "titulo": "Tribunal Constitucional rechaza impugnación a norma que incluye como armas de fuego aquellas susceptibles de ser adaptadas o transformadas",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-rechaza-impugnacion-a-norma-que-incluye-como-armas-de-fuego-aquellas",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-67d2705e-1796955051393-UX6Djm1haux7A8jvcNg72udaE5vA93.jpg"
-  },
-  {
-   "titulo": "Corte desestima amparo a un padre por supuestos afiches difamatorios",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-desestima-amparo-a-un-padre-por-supuestos-afiches-difamatorios",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-479ebec0-1796955826676-1I1ekMQPYsXnzdRHX0AAX80KufRLFy.jpg"
-  },
-  {
-   "titulo": "Juzgado laboral declara injustificado despido de futbolista y ordena pagar más de $37 millones",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-laboral-declara-injustificado-despido-de-futbolista-y-ordena-pagar-mas-de-37-millones",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c45f735e-1796956257350-Z7tqw0ZHsjRE6ZYXpEvmWwz3SgaHex.jpg"
-  },
-  {
-   "titulo": "Tribunal de EE.UU. condena a prisión a exasesor de seguridad nacional de Donald Trump",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-de-eeuu-condena-a-prision-a-exasesor-de-seguridad-nacional-de-donald-trump-Q3tJpIRRQEte2GXs0bRsDEGz6UvnpY.jpg"
   }
  ]
 }
