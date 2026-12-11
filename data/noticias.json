@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Impugnan ante el Tribunal Constitucional normas que permiten avanzar hacia el remate de vivienda heredada mientras se discute la cobertura del seguro de desgravamen",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-normas-que-permiten-avanzar-hacia-el-remate-de-vivienda",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-normas-que-permiten-avanzar-hacia-el-remate-de-vivienda-00N8Bqhk9dFkconPvqnTh7UV2ZAmG8.jpg"
+  },
+  {
    "titulo": "Pamela Noseda: Derecho al olvido en Chile, ¿cómo proteger la identidad digital sin borrar la memoria colectiva?",
    "enlace": "https://www.diarioconstitucional.cl/entrevistas/pamela-noseda-derecho-al-olvido-en-chile-como-proteger-la-identidad-digital-sin-borrar-la-memoria",
    "fecha": "2026-12-11",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-busca-incorporar-en-la-constitucion-el-deber-del-estado-de-garantizar-alimentacion-escolar",
    "fecha": "2026-12-10",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmocion-propone-incorporar-a-la-constitucion-el-deber-estatal-de-garantizar-la-alimentacion-escolar-k208GjqFSMR2F881e7dc7T89KlsoTs.jpg"
-  },
-  {
-   "titulo": "CIDH cuestiona anulación de condena contra exministro peruano por asesinato de periodista durante conflicto armado interno",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/cidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante",
-   "fecha": "2026-12-10",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcidh-cuestiona-anulacion-de-condena-contra-exministro-peruano-por-asesinato-de-periodista-durante-C1ZErLNlK6CP8zqu3sjdUtoRU9Vhyz.jpg"
   }
  ]
 }
