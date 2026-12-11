@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Municipio no puede reconocer a pueblos originarios como naciones, dictamina Contraloría",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/municipio-no-puede-reconocer-a-pueblos-originarios-como-naciones-dictamina-contraloria",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-29897b28-1797030220704-7zjECEX5L2ad8PWd3sdIDcIiYWF9Jo.jpg"
+  },
+  {
+   "titulo": "TC rechaza por empate impugnación a normas que establecen la capitalización mensual de intereses por cotizaciones previsionales impagas",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-rechaza-por-empate-impugnacion-a-normas-que-establecen-la-capitalizacion-mensual-de-intereses-por",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-56d4555c-1797029908723-MJgHJH8ccaqnFRWwKNvgKSmiOjl9uT.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de casación y confirma rechazo de demanda reivindicatoria de retazo de terreno en Paillaco",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-casacion-y-confirma-rechazo-de-demanda-reivindicatoria-de-retazo-de",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-54b7ab0f-1797029063638-DFTy6o34IHn6fOBqss6Q55YXDRaCEd.jpg"
+  },
+  {
+   "titulo": "Corte Suprema establece que recurso de reposición no sustituye el reclamo administrativo previo exigido para impugnar la ilegalidad de actos municipales",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-establece-que-recurso-de-reposicion-no-sustituye-el-reclamo-administrativo-previo",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4293b75f-1797028740594-V3VuOY8Lgu2wdX3W4Y0cMfgaMUJZaJ.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza casación contra fallo que negó reivindicación de inmueble",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-contra-fallo-que-nego-reivindicacion-de-inmueble",
+   "fecha": "2026-12-11",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7cb1683f-1797028470759-8yqiPHK7PWadLwxXJfoRaI1YrNULny.jpg"
+  },
+  {
    "titulo": "Corte de Coyhaique rechaza amparo migratorio por perdida de oportunidad",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-coyhaique-rechaza-amparo-migratorio-por-perdida-de-oportunidad",
    "fecha": "2026-12-11",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-declara-inadmisible-recurso-de-casacion-contra-rechazo-de-reclamo-de-ilegalidad",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4d143437-1797008218714-KFcKGfeFbureHlee8PvYjQvFgXfe4Q.jpg"
-  },
-  {
-   "titulo": "Corte de Temuco rechaza amparo contra orden de abandono de extranjero",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-temuco-rechaza-amparo-contra-orden-de-abandono-de-extranjero",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e1f04ac8-1797008035827-1EG1ruRTAk2paxEejtRlm8sWdAUOTF.jpg"
-  },
-  {
-   "titulo": "TC empata y rechaza reclamo contra intereses en cotizaciones impagas",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-empata-y-rechaza-reclamo-contra-intereses-en-cotizaciones-impagas",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-807451f3-1797007523830-vq0LEyFz4QwWu05i168PDP3203zYBK.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza casación y confirma rechazo de demanda contra Serviu y Municipalidad",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-y-confirma-rechazo-de-demanda-contra-serviu-y-municipalidad",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5ee29c4c-1797006565976-d8lHwy1J2iZviaZACWJobpq98ZMYGS.jpg"
-  },
-  {
-   "titulo": "Corte de Iquique rechaza recurso por demora en residencia definitiva",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-iquique-rechaza-recurso-por-demora-en-residencia-definitiva",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0e6b5c9b-1797004880175-nfeuWzTi1btVAVuseNJAWcY2km21SQ.jpg"
-  },
-  {
-   "titulo": "Corte rechaza recurso de club sancionado por agresión en campeonato",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-recurso-de-club-sancionado-por-agresion-en-campeonato",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ad61e99-1797004646164-5KVYs613c3j3NGvxlb2EZisZgXbFd2.jpg"
   }
  ]
 }
