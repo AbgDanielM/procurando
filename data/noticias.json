@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Perú 2026: Una mirada a la segunda vuelta regional",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/peru-2026-una-mirada-a-la-segunda-vuelta-regional",
+   "fecha": "2026-12-12",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fec9860c-1797045563794-CikFgsxrAtuDSAFw27e6x1kDPOf5wE.jpg"
+  },
+  {
+   "titulo": "Otro caso de cesión “patológica”. A propósito de una sentencia de la Corte Suprema",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/otro-caso-de-cesion-patologica-a-proposito-de-una-sentencia-de-la-corte-suprema",
+   "fecha": "2026-12-12",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fotro-caso-de-cesion-patologica-a-proposito-de-una-sentencia-de-la-corte-suprema-rkHushXEMsmt8BDIUbWEnWwoTPCyDv.jpg"
+  },
+  {
+   "titulo": "Derogar no es construir",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/derogar-no-es-construir",
+   "fecha": "2026-12-12",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-709420f9-1797043357020-667OXQlG58CFQpiJUXrCuAkAGnd5oz.jpg"
+  },
+  {
    "titulo": "Municipio no puede reconocer a pueblos originarios como naciones, dictamina Contraloría",
    "enlace": "https://www.diarioconstitucional.cl/contraloria/municipio-no-puede-reconocer-a-pueblos-originarios-como-naciones-dictamina-contraloria",
    "fecha": "2026-12-11",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/ambiental/australis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Faustralis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de-wp9KN7DUw3ZC8UHtdXkE5mzro6SOiD.jpg"
-  },
-  {
-   "titulo": "Abogada chilena Isabel Aninat asume la presidencia del Consejo Asesor de IDEA Internacional",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/abogada-chilena-isabel-aninat-asume-la-presidencia-del-consejo-asesor-de-idea-internacional",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fabogada-chilena-isabel-aninat-asume-la-presidencia-del-consejo-asesor-de-idea-internacional-Ps0ggiNnLbULMpWPeePaGbhH7BUzLJ.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de arrendatario que demandó por abuso del derecho en juicio de arriendo",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-recurso-de-arrendatario-que-demando-por-abuso-del-derecho-en-juicio-de",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-18c6c902-1797008657319-kDgck9CZECRtwvDbGcE5sbfY8fQO28.jpg"
-  },
-  {
-   "titulo": "Corte Suprema declara inadmisible recurso de casación contra rechazo de reclamo de ilegalidad municipal",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-declara-inadmisible-recurso-de-casacion-contra-rechazo-de-reclamo-de-ilegalidad",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4d143437-1797008218714-KFcKGfeFbureHlee8PvYjQvFgXfe4Q.jpg"
   }
  ]
 }
