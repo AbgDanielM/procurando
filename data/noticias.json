@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contaminación del Mapocho: ¿Estamos preparados para una emergencia hídrica?",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/contaminacion-del-mapocho-estamos-preparados-para-una-emergencia-hidrica",
+   "fecha": "2026-12-12",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcontaminacion-del-mapocho-estamos-preparados-para-una-emergencia-hidrica-A9wnpzSQmyAugNlcyjni8ehiNmxI6i.jpg"
+  },
+  {
    "titulo": "Perú 2026: Una mirada a la segunda vuelta regional",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/peru-2026-una-mirada-a-la-segunda-vuelta-regional",
    "fecha": "2026-12-12",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-propone-penas-de-hasta-presidio-perpetuo-para-el-trafico-de-grandes-cantidades-de",
    "fecha": "2026-12-11",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-db2aeb42-1797014265921-mO7WUUdfXKjCrQf7tRDcMjDRj49TZU.jpg"
-  },
-  {
-   "titulo": "Australis Mar impugna rechazo de la SMA a su programa de cumplimiento por sobreproducción de salmones en Aysén",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/australis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de",
-   "fecha": "2026-12-11",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Faustralis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de-wp9KN7DUw3ZC8UHtdXkE5mzro6SOiD.jpg"
   }
  ]
 }
