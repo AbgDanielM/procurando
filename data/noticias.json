@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Cerrojos cognitivos: por qué las sociedades mantienen normas que las perjudican",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/cerrojos-cognitivos-por-que-las-sociedades-mantienen-normas-que-las-perjudican",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcerrojos-cognitivos-por-que-las-sociedades-mantienen-normas-que-las-perjudican-MdFMMJ10DrVt4yyUSbWAki2aXZBWFu.jpg"
+  },
+  {
+   "titulo": "José Acevedo: Granjas de bots y democracia, ¿cómo sancionar la manipulación digital sin vulnerar la libertad de expresión?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/jose-acevedo-granjas-de-bots-y-democracia-como-sancionar-la-manipulacion-digital-sin-vulnerar-la",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fjose-acevedo-granjas-de-bots-y-democracia-como-sancionar-la-manipulacion-digital-sin-vulnerar-la-vfI0cs0Fh5lBiC0HNUOh4xQovuNQI6.jpg"
+  },
+  {
+   "titulo": "Tribunal Supremo español: el acceso a la información pública no puede restringirse por un perjuicio hipotético a las relaciones exteriores",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-espanol-el-acceso-a-la-informacion-publica-no-puede-restringirse-por-un-perjuicio",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-supremo-espanol-el-acceso-a-la-informacion-publica-no-puede-restringirse-por-un-perjuicio-gRtmZx80EpYtTYlPZhWoypiPPKqZUU.jpg"
+  },
+  {
+   "titulo": "Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el Salar de Surire y ordena el cese definitivo de la minería en el Monumento Natural",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire-y",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire-y-fzVUyoVnMKSYeEbVfjCC8LWytl4Qmn.jpg"
+  },
+  {
+   "titulo": "Impugnan ante el Tribunal Constitucional normas que impiden declarar el abandono del procedimiento en juicios sancionatorios pesqueros",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-normas-que-impiden-declarar-el-abandono-del-procedimiento",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-normas-que-impiden-declarar-el-abandono-del-procedimiento-lUKsUjdcQ7W4au93VZGMXKjpfKEbqX.jpg"
+  },
+  {
    "titulo": "Proponen realizar la Cuenta Pública Presidencial el primer domingo de junio de cada año",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-realizar-la-cuenta-publica-presidencial-el-primer-domingo-de-junio-de-cada-ano",
    "fecha": "2026-12-16",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-declara-constitucionales-normas-que-postergan-y-flexibilizan-el-traspaso-de-la-educacion",
    "fecha": "2026-12-16",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-617ef07c-1797460258409-L2CMhr545zVWGYEsaHv5bVYFBYnYbq.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza casación de ex trabajador y confirma que empleador pagó íntegramente sus cotizaciones previsionales",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-rechaza-casacion-de-ex-trabajador-y-confirma-que-empleador-pago-integramente-sus",
-   "fecha": "2026-12-16",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f10306d5-1797460005903-nwguQ1N6qq95SmwLR0ctvUpMJr7oq2.jpg"
-  },
-  {
-   "titulo": "Tribunal Ambiental rechaza demanda contra el Fisco por daño ambiental en Arica, pero ordena medidas de protección sanitaria",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-rechaza-demanda-contra-el-fisco-por-dano-ambiental-pero-ordena-medidas-de-control",
-   "fecha": "2026-12-16",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-ambiental-rechaza-demanda-contra-el-fisco-por-dano-ambiental-pero-ordena-medidas-de-control-NIILu3n9PuuKnr5FlLrxCEqRWD8tSm.webp"
-  },
-  {
-   "titulo": "¿Te pueden despedir por faltar al trabajo si estás enfermo?",
-   "enlace": "https://www.diarioconstitucional.cl/videos/te-pueden-despedir-por-faltar-al-trabajo-si-estas-enfermo",
-   "fecha": "2026-12-16",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fte-pueden-despedir-por-faltar-al-trabajo-si-estas-enfermo-oegfJ9JgASNaH1l6YfMi30JJk0mcc8.jpg"
-  },
-  {
-   "titulo": "Cómo garantizar la accesibilidad en las reuniones virtuales",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/como-garantizar-la-accesibilidad-en-las-reuniones-virtuales",
-   "fecha": "2026-12-16",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-baca4d31-1797455652648-lUM19A8BoUPP9Q9MFMyHeTJrQYMlOA.jpg"
-  },
-  {
-   "titulo": "TC rechaza inaplicabilidad y mantiene al Tesorero como juez sustanciador",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tc-rechaza-inaplicabilidad-y-mantiene-al-tesorero-como-juez-sustanciador",
-   "fecha": "2026-12-16",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-18a24cbb-1797453532476-CBeBmFxvZj4oKpMzzRPRfIQdDcQmkx.jpg"
   }
  ]
 }
