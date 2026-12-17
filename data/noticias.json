@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Rechazan demanda de Banco por cobro de $6,7 millones tras no acreditar obligación con documentos firmados por el deudor",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/rechazan-demanda-de-banco-por-cobro-de-67-millones-tras-no-acreditar-obligacion-con-documentos",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-13476e04-1797543171103-l7buMy3jakxzUxPHmxSRVlsjWExoi2.jpg"
+  },
+  {
+   "titulo": "Corte Suprema confirma condenas por fraude al Fisco con facturas falsas en el Ejército en arista Tecnodata",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-condenas-por-fraude-al-fisco-con-facturas-falsas-en-el-ejercito-en-arista",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-4ba54a93-1797543018984-bB4uel0lYrx03i2IFa9IHA3MVAg9zK.jpg"
+  },
+  {
+   "titulo": "Corte de Santiago confirma multa a operadora de televisión por comentarios sobre la adopción de un menor en programa de farándula",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-confirma-multa-a-operadora-de-television-por-comentarios-sobre-la-adopcion-de-un",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a30c3b3e-1797541720489-TjZwiIY6J7CdC1k8kyIPf1k84KkAFA.jpg"
+  },
+  {
+   "titulo": "Impugnan ante el Tribunal Constitucional norma que restringe la apelación de autos y decretos en procedimientos civiles",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-norma-que-restringe-la-apelacion-de-autos-y-decretos-en",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-20ce2091-1797541405937-6AuBEruaArgDLQdLeHH1Hcskbpi5wJ.jpg"
+  },
+  {
+   "titulo": "Libros jurídicos de fin de año: siete novedades para leer este verano",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/libros-juridicos-de-fin-de-ano-siete-novedades-para-leer-este-verano",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f0bb3287-1797541116862-aB42W4QjfMs0EFtORquopg2PykFpmT.jpg"
+  },
+  {
+   "titulo": "Corte de Temuco rechaza protección contra instalación de escotilla frente a consulta médica lo que debe resolverse ante Juzgado de Policía Local",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-temuco-rechaza-proteccion-contra-instalacion-de-escotilla-frente-a-consulta-medica-lo-que",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-temuco-rechaza-proteccion-contra-instalacion-de-escotilla-frente-a-consulta-medica-lo-que-lCu6rYDdYYDFgomTju59i4sO97TKIo.jpg"
+  },
+  {
+   "titulo": "Proyecto elimina caducidad de listas de espera del Registro Pesquero",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-elimina-caducidad-de-listas-de-espera-del-registro-pesquero",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a2d3f41a-1797533314593-ks8yM0PTNdlHdbvzwh85rcyo9E9hXU.jpg"
+  },
+  {
    "titulo": "Pensiones de gracia: derecho a réplica de los ex trabajadores de Enacar",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/pensiones-de-gracia-derecho-a-replica-de-los-ex-trabajadores-de-enacar",
    "fecha": "2026-12-17",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-rechaza-queja-contra-laudo-arbitral-que-nego-indemnizacion-por-lucro-cesante-a",
    "fecha": "2026-12-17",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-baf8b6e1-1797522984209-ZscQJmp6rgpM0tnE7S6eIYVfNiD4VN.jpg"
-  },
-  {
-   "titulo": "Corte Suprema anula fallo y rechaza registro de marca TVM TV MAULE por similitud con la marca TVN",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-anula-fallo-y-rechaza-registro-de-marca-tvm-tv-maule-por-similitud-con-la-marca-tvn",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7c361859-1797522258248-VfsJJKUQKDZWJm98pkzcKJ6bda050B.jpg"
-  },
-  {
-   "titulo": "Decretan prisión preventiva a hombre que disparó contra carabinero durante control de identidad en La Serena",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/decretan-prision-preventiva-a-hombre-que-disparo-contra-carabinero-durante-control-de-identidad-en",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3fedc1eb-1797520868773-gUaK3zOZXDC2YHlYhfPaScYfQOuXMo.jpg"
-  },
-  {
-   "titulo": "Fisco debe pagar $35 millones a cada víctima de tortura y detención ilegal en Concepción en 1988",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/fisco-debe-pagar-35-millones-a-cada-victima-de-tortura-y-detencion-ilegal-en-concepcion-en-1988",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-382e2641-1797520723509-mmFKg3KpUxl867AjJd1IZDMtPcDfxn.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago acoge recurso de protección y ordena a la SEC exigir a Enel acreditar refacturación de una cuenta",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-santiago-acoge-recurso-de-proteccion-y-ordena-a-la-sec-exigir-a-enel-acreditar",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-9f0ebdfa-1797520560996-vIpqHNaV10KMOT1Gsy8Lvpv8y01jN8.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago confirma condena a empresa sanitaria que despidió a trabajadora de aseo por supuesto consumo ilegítimo de agua",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-santiago-confirma-condena-a-empresa-sanitaria-que-despidio-a-trabajadora-de-aseo-por",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-589ca39b-1797520422209-yWYHuZEmmcD13IGMDGV5cp3MFSi1Ce.jpg"
-  },
-  {
-   "titulo": "Juzgado declara justificado el autodespido de dos trabajadores por cotizaciones impagas y finiquitos antedatados",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-declara-justificado-el-autodespido-de-dos-trabajadores-por-cotizaciones-impagas-y-finiquitos",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8ceda537-1797520276570-jMxwSp5cIxxVPu1KAL9k689z0pUnRi.jpg"
-  },
-  {
-   "titulo": "Condenan a seis años de presidio a autor de disparo contra familia en la Vega Central y a coautor a cinco años y un día",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-seis-anos-de-presidio-a-autor-de-disparo-contra-familia-en-la-vega-central-y-a-coautor-a",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-10d2f2e1-1797520151979-cMIZ2k1hY9QP1ZM1g9l3gTLQ9kzbSu.jpg"
   }
  ]
 }
