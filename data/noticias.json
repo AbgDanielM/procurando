@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Tribunal Constitucional de Perú aclara funciones de la Fiscalía y la Policía en investigación de delitos",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-constitucional-de-peru-aclara-funciones-de-la-fiscalia-y-la-policia-en-investigacion-de-2",
+   "fecha": "2026-12-18",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-de-peru-aclara-funciones-de-la-fiscalia-y-la-policia-en-investigacion-de-2-BUIHVyK7nbQeZihFHb7UamyVyiE3eD.jpeg"
+  },
+  {
+   "titulo": "Efectos del procedimiento no afinado en la calificación funcionaria: Una crítica a la fundamentación de la jurisprudencia administrativa",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/efectos-del-procedimiento-no-afinado-en-la-calificacion-funcionaria-una-critica-a-la-fundamentacion",
+   "fecha": "2026-12-18",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcontribuciones%2Fjuan-pablo-pino-espinoza-fotoTema-1797474177364-6z6eKx1pI8Zf9AbVVb7UF2Cze7P4St.jpg"
+  },
+  {
    "titulo": "Trinidad Mendoza se incorpora a F|V Abogados",
    "enlace": "https://www.diarioconstitucional.cl/firma-legal/trinidad-mendoza-se-incorpora-a-fov-abogados",
    "fecha": "2026-12-18",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/libros-juridicos-de-fin-de-ano-siete-novedades-para-leer-este-verano",
    "fecha": "2026-12-17",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f0bb3287-1797541116862-aB42W4QjfMs0EFtORquopg2PykFpmT.jpg"
-  },
-  {
-   "titulo": "Corte de Temuco rechaza protección contra instalación de escotilla frente a consulta médica lo que debe resolverse ante Juzgado de Policía Local",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-temuco-rechaza-proteccion-contra-instalacion-de-escotilla-frente-a-consulta-medica-lo-que",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-temuco-rechaza-proteccion-contra-instalacion-de-escotilla-frente-a-consulta-medica-lo-que-lCu6rYDdYYDFgomTju59i4sO97TKIo.jpg"
-  },
-  {
-   "titulo": "Proyecto elimina caducidad de listas de espera del Registro Pesquero",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-elimina-caducidad-de-listas-de-espera-del-registro-pesquero",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a2d3f41a-1797533314593-ks8yM0PTNdlHdbvzwh85rcyo9E9hXU.jpg"
   }
  ]
 }
