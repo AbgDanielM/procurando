@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Trinidad Mendoza se incorpora a F|V Abogados",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/trinidad-mendoza-se-incorpora-a-fov-abogados",
+   "fecha": "2026-12-18",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftrinidad-mendoza-se-incorpora-a-fov-abogados-JNEi6Wf6GphUXUDWqwPiNxOvAho0hC.jpg"
+  },
+  {
+   "titulo": "Credencial e interdicción: no faltan análisis, faltan decisiones",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/credencial-e-interdiccion-no-faltan-analisis-faltan-decisiones",
+   "fecha": "2026-12-18",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcredencial-e-interdiccion-no-faltan-analisis-faltan-decisiones-ire1Vef0zGSwPqmyq2akiaO5D3c8U9.jpg"
+  },
+  {
+   "titulo": "Buscan extender la legítima defensa privilegiada a quienes impidan o repelan un femicidio",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/buscan-extender-la-legitima-defensa-privilegiada-a-quienes-impidan-o-repelan-un-femicidio",
+   "fecha": "2026-12-18",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7a11e91f-1797555842037-vXAP2iT2XyaLZHtPJiTR1Ux4bCaz8t.jpg"
+  },
+  {
+   "titulo": "Caso Anglo American Los Bronces",
+   "enlace": "https://www.diarioconstitucional.cl/videos/caso-anglo-american-los-bronces",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fmultimedia%2Fcaso-anglo-american-los-bronces-k0NbhYw6nXSIJst1Hs42FbaIOwEg9r.jpg"
+  },
+  {
+   "titulo": "Impugnan ante el Tribunal Constitucional norma que impide recurrir contra la sentencia dictada en un nuevo juicio laboral",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-norma-que-impide-recurrir-contra-la-sentencia-dictada-en-un",
+   "fecha": "2026-12-17",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f9cd8dc0-1797547410505-dcxTEIm3KDOB5U6k97L46hOIJ8r8nY.jpg"
+  },
+  {
    "titulo": "Rechazan demanda de Banco por cobro de $6,7 millones tras no acreditar obligación con documentos firmados por el deudor",
    "enlace": "https://www.diarioconstitucional.cl/judicial/rechazan-demanda-de-banco-por-cobro-de-67-millones-tras-no-acreditar-obligacion-con-documentos",
    "fecha": "2026-12-17",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-elimina-caducidad-de-listas-de-espera-del-registro-pesquero",
    "fecha": "2026-12-17",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a2d3f41a-1797533314593-ks8yM0PTNdlHdbvzwh85rcyo9E9hXU.jpg"
-  },
-  {
-   "titulo": "Pensiones de gracia: derecho a réplica de los ex trabajadores de Enacar",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/pensiones-de-gracia-derecho-a-replica-de-los-ex-trabajadores-de-enacar",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fpensiones-de-gracia-derecho-a-replica-de-los-ex-trabajadores-de-enacar-rzIXPV3ValTY6SX6fKSs6IEvAHafLb.jpg"
-  },
-  {
-   "titulo": "Proyecto de ley fortalece la persecución del abigeato y endurece las sanciones contra el comercio clandestino de ganado",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-fortalece-la-persecucion-del-abigeato-y-endurece-las-sanciones-contra-el-comercio",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3b850774-1797529013690-fP3JMsUouiLvjYlUugbjdOSv0y51Tj.jpg"
-  },
-  {
-   "titulo": "Condenan a siete años de presidio efectivo a hombre hallado junto a más de tres kilos de cocaína en su vivienda",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-siete-anos-de-presidio-efectivo-a-hombre-hallado-junto-a-mas-de-tres-kilos-de-cocaina-en",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-f20ec67e-1797525402624-FmHU4Xci5r8y6Haa0YLyXWCkhR9rv0.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza casación de comunera y mantiene fin del uso gratuito de inmueble en San Joaquín",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-casacion-de-comunera-y-mantiene-fin-del-uso-gratuito-de-inmueble-en-san",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-9b67a526-1797523447417-etequrQNyBgsRaDS25iTo13Bw5Wa3v.jpg"
-  },
-  {
-   "titulo": "Corte de Santiago rechaza queja contra laudo arbitral que negó indemnización por lucro cesante a productora audiovisual",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-santiago-rechaza-queja-contra-laudo-arbitral-que-nego-indemnizacion-por-lucro-cesante-a",
-   "fecha": "2026-12-17",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-baf8b6e1-1797522984209-ZscQJmp6rgpM0tnE7S6eIYVfNiD4VN.jpg"
   }
  ]
 }
