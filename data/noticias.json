@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El artículo 16 quinquies: el fin legítimo de la investigación y su deber de acreditar",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/el-articulo-16-quinquies-el-fin-legitimo-de-la-investigacion-y-su-deber-de-acreditar",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-articulo-16-quinquies-el-fin-legitimo-de-la-investigacion-y-su-deber-de-acreditar-U3aT3qDXR03LRGBUo0VmOn3exQVNOL.jpg"
+  },
+  {
+   "titulo": "Corte Suprema rechaza recurso de protección de clínica veterinaria por cortes de luz ante atrasos en el arriendo",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-proteccion-de-clinica-veterinaria-por-cortes-de-luz-ante-atrasos-en",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-proteccion-de-clinica-veterinaria-por-cortes-de-luz-ante-atrasos-en-xHTC0OByKTyAP9ogP1VDnvfAE8ly5Y.jpg"
+  },
+  {
+   "titulo": "Segundo Tribunal Ambiental confirma aprobación de proyecto minero que dará continuidad operacional a Planta Pullalli",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-confirma-aprobacion-de-proyecto-minero-que-dara-continuidad-operacional-a",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsegundo-tribunal-ambiental-confirma-aprobacion-de-proyecto-minero-que-dara-continuidad-operacional-a-laOUEb2VtqnoXkGjVNBPb7UaP562uR.jpg"
+  },
+  {
+   "titulo": "Corte confirma multa a colegio por no informar oportunamente a apoderada sobre lesión de alumno",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-a-colegio-por-no-informar-oportunamente-a-apoderada-sobre-lesion-de-alumno",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-a-colegio-por-no-informar-oportunamente-a-apoderada-sobre-lesion-de-alumno-6fHE8bs7MURq0nUgpjhHxB9LVMEnm8.jpg"
+  },
+  {
+   "titulo": "Corte deja sin efecto expulsión de cadete de la FACh por fallas en procedimiento disciplinario",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario-9eKFuhrSJONyfzq29vTIMR4Npw4FvS.jpg"
+  },
+  {
    "titulo": "Corte Suprema avala clausura de espacio comercial que carece de permiso de edificación y recepción definitiva",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-clausura-de-espacio-comercial-que-carece-de-permiso-de-edificacion-y-recepcion",
    "fecha": "2026-12-19",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-alemana-fija-criterios-sobre-la-responsabilidad-de-proveedores-externos-por-uso-de-cookies",
    "fecha": "2026-12-19",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-alemana-fija-criterios-sobre-la-responsabilidad-de-proveedores-externos-por-uso-de-cookies-ep4G5mCR4vkdAcfuGITFySYODQxvrK.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene condena a cadena de supermercados al pago de más de $67 millones por facturas impagas",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-a-cadena-de-supermercados-al-pago-de-mas-de-67-millones-por-facturas",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-6dacdca0-1797650274584-tXenpLzxlhla6Zmw4Tog6RrWTvL33W.jpg"
-  },
-  {
-   "titulo": "Corte Suprema reduce suspensión de licencia de conducir de cinco a dos años por no ser aplicable la agravante de reincidencia",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-reduce-suspension-de-licencia-de-conducir-de-cinco-a-dos-anos-por-no-ser-aplicable-la",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-reduce-suspension-de-licencia-de-conducir-de-cinco-a-dos-anos-por-no-ser-aplicable-la-U8epkb6k7YGZ3ZvdiH8AbKxXRjgMZm.webp"
-  },
-  {
-   "titulo": "Tribunal Tributario y Aduanero confirma multa de 210 UTM a Puerto Columbo por deficiencias de seguridad que facilitaron robo de mercancías",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-tributario-y-aduanero-confirma-multa-de-210-utm-a-puerto-columbo-por-deficiencias-de",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-tributario-y-aduanero-confirma-multa-de-210-utm-a-puerto-columbo-por-deficiencias-de-i1wTWjyuEl8POuyFptU7Rr7IzOPllz.jpg"
-  },
-  {
-   "titulo": "Justicia europea anula revisión  de compra de empresa por parte de Nvidia",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-anula-revision-de-compra-de-empresa-por-parte-de-nvidia",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-anula-revision-de-compra-de-empresa-por-parte-de-nvidia-WTNmUMbPZ8Nz1eZkEvW1sy5qAKhBhQ.jpg"
-  },
-  {
-   "titulo": "Libertad de trabajo y regionalización de la pesca artesanal",
-   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/libertad-de-trabajo-y-regionalizacion-de-la-pesca-artesanal",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-11930b9c-1797654243241-9WvHE1AWT5EuGMNUCTVDekLHeODyTo.jpeg"
   }
  ]
 }
