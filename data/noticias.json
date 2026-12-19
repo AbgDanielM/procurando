@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "«Con mi imagen no»: falta regular la prueba",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/con-mi-imagen-no-falta-regular-la-prueba",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fcon-mi-imagen-no-falta-regular-la-prueba-Uo0Ok7N4zEaLK8tK1toTAT7jdW2S0L.jpg"
+  },
+  {
+   "titulo": "Reflexión urgente sobre el derecho penal simbólico",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/reflexion-urgente-sobre-el-derecho-penal-simbolico",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Freflexion-urgente-sobre-el-derecho-penal-simbolico-L260RQur9HJLhz2yExM7Pb5jN5TTIP.jpg"
+  },
+  {
+   "titulo": "Segundo Tribunal Ambiental autoriza paralización de faenas de Anglo American en Los Bronces por 10 días",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-autoriza-paralizacion-de-faenas-de-anglo-american-en-los-bronces-por-10",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsegundo-tribunal-ambiental-autoriza-paralizacion-de-faenas-de-anglo-american-en-los-bronces-por-10-gXUHIvKcQPj1BmN3MVIArO8ON0Hxno.avif"
+  },
+  {
+   "titulo": "Universidad del Desarrollo realizará seminario sobre protección de datos personales y respuesta ante incidentes de ciberseguridad",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/universidad-del-desarrollo-realizara-seminario-sobre-proteccion-de-datos-personales-y-respuesta-ante",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Funiversidad-del-desarrollo-realizara-seminario-sobre-proteccion-de-datos-personales-y-respuesta-ante-MjLLvFPCMYMUFlSxrCainSTQdSejEi.jpg"
+  },
+  {
+   "titulo": "Pablo Pinto Valenzuela: Humedal Rocuant-Andalién, ¿hasta dónde puede llegar la protección ambiental frente al derecho de propiedad y la inversión?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/pablo-pinto-valenzuela-humedal-rocuant-andalien-hasta-donde-puede-llegar-la-proteccion-ambiental",
+   "fecha": "2026-12-19",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fpablo-pinto-valenzuela-humedal-rocuant-andalien-hasta-donde-puede-llegar-la-proteccion-ambiental-ImwR85MFZu5mHhMqk4q1icmSKGcyZB.jpg"
+  },
+  {
    "titulo": "El artículo 16 quinquies: el fin legítimo de la investigación y su deber de acreditar",
    "enlace": "https://www.diarioconstitucional.cl/opinion/el-articulo-16-quinquies-el-fin-legitimo-de-la-investigacion-y-su-deber-de-acreditar",
    "fecha": "2026-12-19",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/google-acuerda-pagar-mil-millones-de-dolares-por-acceso-de-ninos-a-ia-gemini-y-violacion-de",
    "fecha": "2026-12-19",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fgoogle-acuerda-pagar-mil-millones-de-dolares-por-acceso-de-ninos-a-ia-gemini-y-violacion-de-1H9U4BY5tH5sBWAK7f0aSWo2OhYUO6.jpg"
-  },
-  {
-   "titulo": "Corte Suprema confirma legalidad de resolución que permite el acceso vehicular a playas a través de un predio privado",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-confirma-legalidad-de-resolucion-que-permite-el-acceso-vehicular-a-playas-a-traves-de",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2Fcl%2F427269-YpqySn2nvArUVl5NkzY0ue1N6kfzXc.png"
-  },
-  {
-   "titulo": "Corte de Valdivia rechaza constitución de servidumbre de tránsito por no comprender todos los predios necesarios para acceder al camino público",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-valdivia-rechaza-constitucion-de-servidumbre-de-transito-por-no-comprender-todos-los",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-valdivia-rechaza-constitucion-de-servidumbre-de-transito-por-no-comprender-todos-los-0Q6q2JdMioq1vUGDQuoudEoN09oCPx.jpg"
-  },
-  {
-   "titulo": "Justicia europea condena a Italia por restringir contacto de reclusos con sus hijos durante la pandemia",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-europea-condena-a-italia-por-restringir-contacto-de-reclusos-con-sus-hijos-durante-la",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-europea-condena-a-italia-por-restringir-contacto-de-reclusos-con-sus-hijos-durante-la-0Ct40Q6DbUYYj5d29BHIDpuYE2Od5x.jpeg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza cobro de pagaré bancario por notificación tardía de la demanda",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-cobro-de-pagare-bancario-por-notificacion-tardia-de-la-demanda",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-cobro-de-pagare-bancario-por-notificacion-tardia-de-la-demanda-7vtuC0jyJuq3PTiueiXbsc0wwbQaRS.jpg"
-  },
-  {
-   "titulo": "Justicia alemana fija criterios sobre la responsabilidad de proveedores externos por uso de cookies sin consentimiento",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-alemana-fija-criterios-sobre-la-responsabilidad-de-proveedores-externos-por-uso-de-cookies",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-alemana-fija-criterios-sobre-la-responsabilidad-de-proveedores-externos-por-uso-de-cookies-ep4G5mCR4vkdAcfuGITFySYODQxvrK.jpg"
   }
  ]
 }
