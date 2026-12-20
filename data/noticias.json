@@ -2,10 +2,40 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "La pérdida de los placeres de la vida como categoría del daño moral: una privación, no un dolor",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/la-perdida-de-los-placeres-de-la-vida-como-categoria-del-dano-moral-una-privacion-no-un-dolor",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-perdida-de-los-placeres-de-la-vida-como-categoria-del-dano-moral-una-privacion-no-un-dolor-I977tDna1mIrBEfya0nk2mYTLEY3xE.jpg"
+  },
+  {
+   "titulo": "Ataques de especies carnívoras a la ganadería: entre la reparación del daño y la protección animal",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/ataques-de-especies-carnivoras-a-la-ganaderia-entre-la-reparacion-del-dano-y-la-proteccion-animal",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fataques-de-especies-carnivoras-a-la-ganaderia-entre-la-reparacion-del-dano-y-la-proteccion-animal-GzpHSxN3v8WxJBZyumGQVgYqgMoPlH.jpg"
+  },
+  {
+   "titulo": "La evaluación de impacto (EIPD): pensar en las personas antes de tratar sus datos",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-evaluacion-de-impacto-eipd-pensar-en-las-personas-antes-de-tratar-sus-datos",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcontribuciones%2Fdarhyng-seguel-fuentes-fotoTema-1797571822361-MRb3MgoitKdKEcIQViqgRPYeavrNx0.png"
+  },
+  {
+   "titulo": "El debate sobre la embargabilidad de los bienes municipales",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-debate-sobre-la-embargabilidad-de-los-bienes-municipales",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-32d029c9-1797736386468-fNmSPJUxVtYQ9uT6CkWD2eoGbmPSpA.jpg"
+  },
+  {
+   "titulo": "El expediente debe mostrar de dónde salió el dato",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-expediente-debe-mostrar-de-donde-salio-el-dato",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-31c2b31a-1797735833343-ZYpIun9w4SQLwYcnKUzAVKmHul0I4U.jpg"
+  },
+  {
    "titulo": "Ley N°21.850 bajo examen: ¿Agilización de proyectos de inversión o debilitamiento de la protección ambiental?",
    "enlace": "https://www.diarioconstitucional.cl/contrapunto/ley-n21850-bajo-examen-agilizacion-de-proyectos-de-inversion-o-debilitamiento-de-la-proteccion",
    "fecha": "2026-12-20",
-   "imagen": ""
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fvs-ley-n21850-bajo-examen-agilizacion-de-proyectos-de-inversion-VaswLWmb7QFCS499f6ndIOKuW6xqz8.jpg"
   },
   {
    "titulo": "Reducción de condenas y delitos sexuales contra menores: ¿Irretroactividad penal o aplicación inmediata de la ley?",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/entrevistas/pablo-pinto-valenzuela-humedal-rocuant-andalien-hasta-donde-puede-llegar-la-proteccion-ambiental",
    "fecha": "2026-12-19",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fpablo-pinto-valenzuela-humedal-rocuant-andalien-hasta-donde-puede-llegar-la-proteccion-ambiental-ImwR85MFZu5mHhMqk4q1icmSKGcyZB.jpg"
-  },
-  {
-   "titulo": "El artículo 16 quinquies: el fin legítimo de la investigación y su deber de acreditar",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/el-articulo-16-quinquies-el-fin-legitimo-de-la-investigacion-y-su-deber-de-acreditar",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fel-articulo-16-quinquies-el-fin-legitimo-de-la-investigacion-y-su-deber-de-acreditar-U3aT3qDXR03LRGBUo0VmOn3exQVNOL.jpg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza recurso de protección de clínica veterinaria por cortes de luz ante atrasos en el arriendo",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-rechaza-recurso-de-proteccion-de-clinica-veterinaria-por-cortes-de-luz-ante-atrasos-en",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-recurso-de-proteccion-de-clinica-veterinaria-por-cortes-de-luz-ante-atrasos-en-xHTC0OByKTyAP9ogP1VDnvfAE8ly5Y.jpg"
-  },
-  {
-   "titulo": "Segundo Tribunal Ambiental confirma aprobación de proyecto minero que dará continuidad operacional a Planta Pullalli",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-confirma-aprobacion-de-proyecto-minero-que-dara-continuidad-operacional-a",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsegundo-tribunal-ambiental-confirma-aprobacion-de-proyecto-minero-que-dara-continuidad-operacional-a-laOUEb2VtqnoXkGjVNBPb7UaP562uR.jpg"
-  },
-  {
-   "titulo": "Corte confirma multa a colegio por no informar oportunamente a apoderada sobre lesión de alumno",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-a-colegio-por-no-informar-oportunamente-a-apoderada-sobre-lesion-de-alumno",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-a-colegio-por-no-informar-oportunamente-a-apoderada-sobre-lesion-de-alumno-6fHE8bs7MURq0nUgpjhHxB9LVMEnm8.jpg"
-  },
-  {
-   "titulo": "Corte deja sin efecto expulsión de cadete de la FACh por fallas en procedimiento disciplinario",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario-9eKFuhrSJONyfzq29vTIMR4Npw4FvS.jpg"
   }
  ]
 }
