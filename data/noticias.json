@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Ley N°21.850 bajo examen: ¿Agilización de proyectos de inversión o debilitamiento de la protección ambiental?",
+   "enlace": "https://www.diarioconstitucional.cl/contrapunto/ley-n21850-bajo-examen-agilizacion-de-proyectos-de-inversion-o-debilitamiento-de-la-proteccion",
+   "fecha": "2026-12-20",
+   "imagen": ""
+  },
+  {
+   "titulo": "Reducción de condenas y delitos sexuales contra menores: ¿Irretroactividad penal o aplicación inmediata de la ley?",
+   "enlace": "https://www.diarioconstitucional.cl/contrapunto/reduccion-de-condenas-y-delitos-sexuales-contra-menores-irretroactividad-penal-o-aplicacion",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fvs-reduccion-de-condenas-y-delitos-sexuales-contra-menores-irre-62dW1Aoxa2OGn0xyeBxnWmHLV9OYFy.jpg"
+  },
+  {
    "titulo": "«Con mi imagen no»: falta regular la prueba",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/con-mi-imagen-no-falta-regular-la-prueba",
    "fecha": "2026-12-19",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario",
    "fecha": "2026-12-19",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-deja-sin-efecto-expulsion-de-cadete-de-la-fach-por-fallas-en-procedimiento-disciplinario-9eKFuhrSJONyfzq29vTIMR4Npw4FvS.jpg"
-  },
-  {
-   "titulo": "Corte Suprema avala clausura de espacio comercial que carece de permiso de edificación y recepción definitiva",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-clausura-de-espacio-comercial-que-carece-de-permiso-de-edificacion-y-recepcion",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-clausura-de-espacio-comercial-que-carece-de-permiso-de-edificacion-y-recepcion-vMjpQZ2xpe21OVJWYfnIHcy4A5PtYU.jpg"
-  },
-  {
-   "titulo": "Google acuerda pagar mil millones de dólares por  acceso de niños a IA Gemini y violación de privacidad",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/google-acuerda-pagar-mil-millones-de-dolares-por-acceso-de-ninos-a-ia-gemini-y-violacion-de",
-   "fecha": "2026-12-19",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fgoogle-acuerda-pagar-mil-millones-de-dolares-por-acceso-de-ninos-a-ia-gemini-y-violacion-de-1H9U4BY5tH5sBWAK7f0aSWo2OhYUO6.jpg"
   }
  ]
 }
