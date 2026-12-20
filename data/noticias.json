@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El derecho a defenderse de un algoritmo: hacia una garantía de impugnación efectiva",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-derecho-a-defenderse-de-un-algoritmo-hacia-una-garantia-de-impugnacion-efectiva",
+   "fecha": "2026-12-20",
+   "imagen": ""
+  },
+  {
+   "titulo": "Nuevo reporte de equidad de género: ¿qué debe informar su empresa?",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/nuevo-reporte-de-equidad-de-genero-que-debe-informar-su-empresa",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fnuevo-reporte-de-equidad-de-genero-que-debe-informar-su-empresa-y6YfZBpdyKPwWjHPAexpjtYN5Thrgt.jpg"
+  },
+  {
+   "titulo": "Argentina se suma al PCT: nuevas oportunidades para proteger innovaciones chilenas",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/argentina-se-suma-al-pct-nuevas-oportunidades-para-proteger-innovaciones-chilenas",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fargentina-se-suma-al-pct-nuevas-oportunidades-para-proteger-innovaciones-chilenas-DHV9LCv0vuZbdzEzX6SeDh1Em9vUen.jpg"
+  },
+  {
+   "titulo": "Luces, líderes, IP… ¡Acción!: las personas, en el centro de la era de la IA",
+   "enlace": "https://www.diarioconstitucional.cl/estudios-juridicos/luces-lideres-ip-accion-las-personas-en-el-centro-de-la-era-de-la-ia",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-23b6be86-1797783897629-tTxJsWpDzEynyKcmoMuPfNncu6jU7D.jpg"
+  },
+  {
+   "titulo": "Inteligencia artificial y perspectiva de género: ¿Cómo regular la discriminación algorítmica?",
+   "enlace": "https://www.diarioconstitucional.cl/contrapunto/inteligencia-artificial-y-perspectiva-de-genero-como-regular-la-discriminacion-algoritmica",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fvs-inteligencia-artificial-y-perspectiva-de-genero-como-regular-kmnk08NpuWzLSEfexgLNjnpbOlY3as.jpg"
+  },
+  {
+   "titulo": "Berríos Palavecino Abogados inaugura nuevas oficinas en Apoquindo 3000",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/berrios-palavecino-abogados-inaugura-nuevas-oficinas-en-apoquindo-3000",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fberrios-palavecino-abogados-inaugura-nuevas-oficinas-en-apoquindo-3000-CbFacTbgUh4NZnoiuXsHdybtjHhAKo.jpg"
+  },
+  {
+   "titulo": "Ley N°21.850 bajo examen: ¿Agilización de proyectos de inversión o debilitamiento de la protección ambiental?",
+   "enlace": "https://www.diarioconstitucional.cl/contrapunto/ley-n21850-bajo-examen-agilizacion-de-proyectos-de-inversion-o-debilitamiento-de-la-proteccion-2",
+   "fecha": "2026-12-20",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fvs-ley-n21850-bajo-examen-agilizacion-de-proyectos-de-inversion-Cd9uL4BfNp6GwILjkZOZjRbyrOXP9O.jpg"
+  },
+  {
    "titulo": "Demócratas acusan al Gobierno de Trump de eludir el control del Congreso en venta de armas a Israel por más de US$6.000 millones",
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/democratas-acusan-al-gobierno-de-trump-de-eludir-el-control-del-congreso-en-venta-de-armas-a-israel",
    "fecha": "2026-12-20",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-suprema-mantiene-anulacion-de-indemnizacion-de-25-millones-por-accidente-laboral-al-no",
    "fecha": "2026-12-20",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-mantiene-anulacion-de-indemnizacion-de-25-millones-por-accidente-laboral-al-no-qTAzsdZcOJjcI60TT1btdyJ4yvQSdd.jpg"
-  },
-  {
-   "titulo": "Demandas por despido se duplican y alarman al Gobierno y a las empresas",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/demandas-por-despido-se-duplican-y-alarman-al-gobierno-y-a-las-empresas",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e6f4e556-1797722747449-b39cnVBvqyleIoVMnn6VMuLLdhuET7.jpg"
-  },
-  {
-   "titulo": "Melania Trump rechaza acusaciones sobre archivos de Epstein en medio de controversia por nueva ley de divulgación de documentos",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/melania-trump-rechaza-acusaciones-sobre-archivos-de-epstein-en-medio-de-controversia-por-nueva-ley",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fmelania-trump-rechaza-acusaciones-sobre-archivos-de-epstein-en-medio-de-controversia-por-nueva-ley-WhlStp9QHa1dxOm5ZQVTEYV4Q2cOHV.jpg"
-  },
-  {
-   "titulo": "Proponen que apps de servicios transparenten comisiones y pagos a conductores",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-que-apps-de-servicios-transparenten-comisiones-y-pagos-a-conductores",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-4393240-4DEeqQ2UVvl5hx7zlFmxbnIgnqPkXt.jpg"
-  },
-  {
-   "titulo": "Superintendencia de Educación dicta nueva circular sobre reglamentos internos que fortalece la autonomía de los colegios y la autoridad docente",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/superintendencia-de-educacion-dicta-nueva-circular-sobre-reglamentos-internos-que-fortalece-la",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsuperintendencia-de-educacion-dicta-nueva-circular-sobre-reglamentos-internos-que-fortalece-la-pI4GbVL7zHNNOy0ihLVDlm4W6QH72N.jpg"
-  },
-  {
-   "titulo": "Detienen a conductor de aplicación investigado por violación de una joven en La Reina",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/detienen-a-conductor-de-aplicacion-investigado-por-violacion-de-una-joven-en-la-reina",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fdetienen-a-conductor-de-aplicacion-investigado-por-violacion-de-una-joven-en-la-reina-6tpd9Z7XhLKFo0EoXWpOeXnBnfMx9c.jpg"
-  },
-  {
-   "titulo": "Proyecto obliga a declarar que la ropa no usa trabajo forzoso",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-obliga-a-declarar-que-la-ropa-no-usa-trabajo-forzoso",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bdd2dd6b-1797723862270-FJ26xAzNOrqOiyVtv9T1y3iafyqFfr.jpg"
-  },
-  {
-   "titulo": "Internación provisoria para un adolescente de 16 años por la muerte de su abuelo en Los Ríos",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/internacion-provisoria-para-un-adolescente-de-16-anos-por-la-muerte-de-su-abuelo-en-los-rios",
-   "fecha": "2026-12-20",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-b322b1e6-1797728805470-X0FZjKNxarOxug8bMtQQAh0Vhpzs1M.jpg"
   }
  ]
 }
