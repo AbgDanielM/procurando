@@ -2,6 +2,48 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Iniquidad jurídica",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/iniquidad-juridica",
+   "fecha": "2026-12-22",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Finiquidad-juridica-vb6kHqpKPprMnUpWcXNMXijN3wQMFs.jpg"
+  },
+  {
+   "titulo": "El Mapocho y el máximo rigor de la ley",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-mapocho-y-el-maximo-rigor-de-la-ley",
+   "fecha": "2026-12-22",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-a1227bc7-1797897314477-VBUZyuAS5NhLLK9GCzDKKwZlpDm6qI.jpg"
+  },
+  {
+   "titulo": "¿Quién responde por auto robado en estacionamiento?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/quien-responde-por-auto-robado-en-estacionamiento",
+   "fecha": "2026-12-21",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-10849556-lnNT1Zy8aXJnmMUQQf26U9M2tqwEeg.jpg"
+  },
+  {
+   "titulo": "Seis años de cárcel por intento de robo a persona con discapacidad",
+   "enlace": "https://www.diarioconstitucional.cl/videos/seis-anos-de-carcel-por-intento-de-robo-a-persona-con-discapacidad",
+   "fecha": "2026-12-21",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-6167276-OjecakzeufyN7E2CFMFUzNBnTe4MDE.jpg"
+  },
+  {
+   "titulo": "Proyecto de ley busca garantizar plena visibilidad y derecho a acompañante de personas con discapacidad en espectáculos públicos",
+   "enlace": "https://www.diarioconstitucional.cl/legislativo/proyecto-de-ley-busca-garantizar-plena-visibilidad-y-derecho-a-acompanante-de-personas-con",
+   "fecha": "2026-12-21",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fproyecto-de-ley-busca-garantizar-plena-visibilidad-y-derecho-a-acompanante-de-personas-con-V8d4lbmi7vXnSwxIaLMwM6NskxCJ4y.jpg"
+  },
+  {
+   "titulo": "Permiso sin goce de remuneraciones en el extranjero: incompatibilidades, deber de informar y control administrativo",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/permiso-sin-goce-de-remuneraciones-en-el-extranjero-incompatibilidades-deber-de-informar-y-control",
+   "fecha": "2026-12-21",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-7ba4b6dc-1797895638047-demSLvIzZx3FuxyWVWqDAOcqUv4wdP.jpg"
+  },
+  {
+   "titulo": "Tribunal Constitucional tiene por no presentado requerimiento contra normas que regulan la tasación de inmuebles en juicios ejecutivos",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-constitucional-tiene-por-no-presentado-requerimiento-contra-normas-que-regulan-la-tasacion",
+   "fecha": "2026-12-21",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-tiene-por-no-presentado-requerimiento-contra-normas-que-regulan-la-tasacion-zUwE7Nqukj0k0Y7OdVhjhiE7RnVJ1L.jpg"
+  },
+  {
    "titulo": "Condenan a 12 años de presidio efectivo a hombre que asaltó a tres personas en Providencia y disparó contra sus perseguidores",
    "enlace": "https://www.diarioconstitucional.cl/judicial/condenan-a-12-anos-de-presidio-efectivo-a-hombre-que-asalto-a-tres-personas-en-providencia-y-disparo",
    "fecha": "2026-12-21",
@@ -30,48 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/nacional/sanitaria-no-logra-evitar-sanciones-tras-descargar-aguas-servidas-crudas-en-estero-de-quilpue-por",
    "fecha": "2026-12-21",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-61f13d90-1797884684595-5pWXEdPkRt2JnKxKgxixydheTRzj3P.jpg"
-  },
-  {
-   "titulo": "Empresa de buses deberá indemnizar a familia de trabajador fallecido tras caer de un techo sin supervisión",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/empresa-de-buses-debera-indemnizar-a-familia-de-trabajador-fallecido-tras-caer-de-un-techo-sin",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2754c2d8-1797876604288-2VGip4hmCd00iif3kilJ3L6ZsVMgSE.jpg"
-  },
-  {
-   "titulo": "Juzgado ordena a padre pagar más alimentos a hija universitaria y pone fin a la pensión de otra hija que ya es profesional titulada",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/juzgado-ordena-a-padre-pagar-mas-alimentos-a-hija-universitaria-y-pone-fin-a-la-pension-de-otra-hija",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ac276f44-1797876209192-Lg2Q36ecKeL1xjfreA7AXsVN0NQsFX.jpg"
-  },
-  {
-   "titulo": "Corte de Rancagua se declara incompetente y remite a la Corte de Santiago recurso de amparo contra expulsión de extranjera",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-rancagua-se-declara-incompetente-y-remite-a-la-corte-de-santiago-recurso-de-amparo-contra",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-246c526c-1797875745523-32kFF3RewhfKCrDnKXnhGFocyJxFO2.jpg"
-  },
-  {
-   "titulo": "Juzgado rechaza tutela de técnico universitario que reclamó por traslado de funciones tras investigación por acoso laboral",
-   "enlace": "https://www.diarioconstitucional.cl/laboral/juzgado-rechaza-tutela-de-tecnico-universitario-que-reclamo-por-traslado-de-funciones-tras",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5e0eafad-1797875006092-1ToNlG6uO87x6sdmkZc2qevDYpnRFS.jpg"
-  },
-  {
-   "titulo": "Contraloría fija que imágenes editadas con IA deben advertirse en redes oficiales",
-   "enlace": "https://www.diarioconstitucional.cl/nacional/contraloria-fija-que-imagenes-editadas-con-ia-deben-advertirse-en-redes-oficiales",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-8886104-u67M0FBGR2LwcPwZXrURl74yhYLU2H.jpg"
-  },
-  {
-   "titulo": "Proponen someter al SEIA a los centros de datos de 3 MW o más",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-someter-al-seia-a-los-centros-de-datos-de-3-mw-o-mas",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-17489160-DOcsGPb0rm0fzFuZ1dW0KxDHBACCzg.jpg"
-  },
-  {
-   "titulo": "Corte de Concepción ordena indemnizar con $80 millones a familiares de paciente que murió tras atención tardía en hospital público",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-concepcion-ordena-indemnizar-con-80-millones-a-familiares-de-paciente-que-murio-tras",
-   "fecha": "2026-12-21",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fa4394bf-1797871027479-GesCtjrw9ZecWvaBky9d5lh9C8qlk9.jpg"
   }
  ]
 }
