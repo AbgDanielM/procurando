@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "¿Las plataformas tienen que responder por delitos de menores en redes?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/las-plataformas-tienen-que-responder-por-delitos-de-menores-en-redes",
+   "fecha": "2026-12-22",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpexels-7662060-8P8mVFbIvQgoD5aoe2oubgHREvhiKV.jpg"
+  },
+  {
+   "titulo": "Tribunal absuelve a carabinero acusado de cohecho y obstrucción por falta de descripción típica en la acusación y prueba insuficiente",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-absuelve-a-carabinero-acusado-de-cohecho-y-obstruccion-por-falta-de-descripcion-tipica-en",
+   "fecha": "2026-12-22",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-acf12556-1797967024994-5xYVEMh9tBayf9pHFaTEl9nAP6H76m.jpg"
+  },
+  {
    "titulo": "Tribunal condena a nueve, diez y 12 años de cárcel a integrantes de banda que mantuvo cautivo a empresario y exigió $300 millones",
    "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-condena-a-nueve-diez-y-12-anos-de-carcel-a-integrantes-de-banda-que-mantuvo-cautivo-a",
    "fecha": "2026-12-22",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-suprema-argentina-sobresee-a-condenado-por-homicidio-tras-prolongarse-la-tramitacion-de-sus",
    "fecha": "2026-12-22",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-argentina-sobresee-a-condenado-por-homicidio-tras-prolongarse-la-tramitacion-de-sus-JO3ZsLZ9uS7cytjHPmB2spl1BPfVZl.jpg"
-  },
-  {
-   "titulo": "Proponen cupos y tarifas aéreas preferentes para viajes de salud desde zonas extremas",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-cupos-y-tarifas-aereas-preferentes-para-viajes-de-salud-desde-zonas-extremas",
-   "fecha": "2026-12-22",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-131190c8-1797956265823-Z7L67N9mOqN4f33B6mR3kdxfxpF9cA.jpg"
-  },
-  {
-   "titulo": "Gobierno propone bono de $50.000 por niño para hogares vulnerables",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/gobierno-propone-bono-de-50000-por-nino-para-hogares-vulnerables",
-   "fecha": "2026-12-22",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1ee2a7ce-1797955494255-auMuRYk7bKaFcNAedc11X8P7ix3EG8.jpg"
   }
  ]
 }
