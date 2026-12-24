@@ -2,6 +2,36 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "¿Puede un niño de doce años cambiar su sexo registral? Cinco preguntas sobre las minorías sexuales en el derecho chileno",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/puede-un-nino-de-doce-anos-cambiar-su-sexo-registral-cinco-preguntas-sobre-las-minorias-sexuales-en",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fpuede-un-nino-de-doce-anos-cambiar-su-sexo-registral-cinco-preguntas-sobre-las-minorias-sexuales-en-V8oTfMTrbGzGKrAIiWbb012t3Ipwox.jpg"
+  },
+  {
+   "titulo": "El Estado después del daño: una deuda pendiente con la prevención ambiental",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-estado-despues-del-dano-una-deuda-pendiente-con-la-prevencion-ambiental",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ec871496-1798075986706-UTFsN62qAvr8JKIIgsrlY1JcxAt1Bf.jpg"
+  },
+  {
+   "titulo": "Más allá del cumplimiento: El reconocimiento de los logros en justicia juvenil",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/mas-alla-del-cumplimiento-el-reconocimiento-de-los-logros-en-justicia-juvenil",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0c13f900-1798074989352-0ISBoLYWzfoJN4VFtHU9ApcEXefVu3.jpg"
+  },
+  {
+   "titulo": "La no comparecencia en el juicio laboral: El castigo a la rebeldia",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-no-comparecencia-en-el-juicio-laboral-el-castigo-a-la-rebeldia",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-264ea7f3-1798074478235-cY1eYA055JWdgPRfwXHZGydovMqFAS.jpg"
+  },
+  {
+   "titulo": "El rastro que falta para evaluar la Ley Karin",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-rastro-que-falta-para-evaluar-la-ley-karin",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-2b2b4c2d-1798073635453-vtr6lh7EPKmCPOUNZHex3wmjkUNbgc.jpg"
+  },
+  {
    "titulo": "El acreedor que no existe: Wilfredo Yáñez González y la importancia de pensar por cuenta propia",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-acreedor-que-no-existe-wilfredo-yanez-gonzalez-y-la-importancia-de-pensar-por-cuenta-propia",
    "fecha": "2026-12-23",
@@ -42,36 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/contraloria/jefe-de-gabinete-de-subsecretario-no-podia-suspender-despacho-sin-delegacion-expresa",
    "fecha": "2026-12-23",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-55de65fa-1798043783586-1Ef5vfMhdJSAeYMEiZ9x1hsEFq25JX.jpg"
-  },
-  {
-   "titulo": "Senadoras piden indemnizar a regantes por cortes preventivos de riego",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/senadoras-piden-indemnizar-a-regantes-por-cortes-preventivos-de-riego",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-be7d576a-1798043493364-g6eaw2a7UJWWZBQg2u2Gdlrq5kkmqx.jpg"
-  },
-  {
-   "titulo": "Corte de Punta Arenas confirma que especies incautadas se mantengan retenidas hasta concluir el procedimiento penal",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-de-punta-arenas-confirma-que-especies-incautadas-se-mantengan-retenidas-hasta-concluir-el",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c0a31b0c-1798043209092-3p2yIk1OxpunIXAk0HC03HV0lECXaE.jpg"
-  },
-  {
-   "titulo": "7 trucos para viajar con poco presupuesto que realmente funcionan",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/7-trucos-para-viajar-con-poco-presupuesto-que-realmente-funcionan",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2F7-trucos-para-viajar-con-poco-presupuesto-que-realmente-funcionan-q5TzlaqakOWQkG1wKeEfOyUVvnvGdr.jpg"
-  },
-  {
-   "titulo": "CDE demanda a Anglo American por daño ambiental y exige reparar los ecosistemas afectados por derrames de Los Bronces",
-   "enlace": "https://www.diarioconstitucional.cl/ambiental/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por-joEB4hjMKFKPmkOKLhbmQS6m8xd6S0.jpg"
-  },
-  {
-   "titulo": "TEDH evalúa si la falta de fondos justifica incumplir sentencias",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tedh-evalua-si-la-falta-de-fondos-justifica-incumplir-sentencias",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fb44cb6d-1798035752144-ahqaN5xq3A6YTRuHMS0qEDc0phsnpr.jpg"
   }
  ]
 }
