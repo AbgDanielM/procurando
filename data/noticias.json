@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Los Bronces y Anglo American: cronología de la crisis del río Mapocho",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ffallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso-yeuHTR4rYV4QGnVtxWp0mUCe7Kcb4a.jpg"
+  },
+  {
+   "titulo": "Crisis ambiental en la región metropolitana:  Responsabilidades públicas y privadas",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/crisis-ambiental-en-la-region-metropolitana-responsabilidades-publicas-y-privadas",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcrisis-ambiental-en-la-region-metropolitana-responsabilidades-publicas-y-privadas-s63YywQcoMCXNEU9kQRRkbaO5nc3Ma.jpg"
+  },
+  {
    "titulo": "Despido de cuidador con madre discapacitada fue discriminatorio y Corte de Santiago rechaza recurso de nulidad",
    "enlace": "https://www.diarioconstitucional.cl/laboral/despido-de-cuidador-con-madre-discapacitada-fue-discriminatorio-y-corte-de-santiago-rechaza-recurso",
    "fecha": "2026-12-24",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-ordena-indagar-enfermedad-de-condenado-de-82-anos-antes-de-ingresarlo-a-un-recinto",
    "fecha": "2026-12-24",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5867bf15-1798079700764-GM33RCb9DacmCbzSyYmfq5bQp5SwNV.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene condenas a 18 acusados por ataque a Molino Grollmus en Contulmo pese a uso de testigos con identidad reservada",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condenas-a-18-acusados-por-ataque-a-molino-grollmus-en-contulmo-pese-a-uso-de",
-   "fecha": "2026-12-24",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-9ca43cb8-1798080389312-tclocNyYbLJXMfmL2AhJV4fdGW7lUS.avif"
-  },
-  {
-   "titulo": "Justicia española dictamina que donaciones a nietos no pueden afectar derechos hereditarios de hijos",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-espanola-dictamina-que-donaciones-a-nietos-no-pueden-afectar-derechos-hereditarios-de-hijos",
-   "fecha": "2026-12-24",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-espanola-dictamina-que-donaciones-a-nietos-no-pueden-afectar-derechos-hereditarios-de-hijos-C3hkw7gbsJSIdc6JhhxzF1UGBw2vfT.jpeg"
   }
  ]
 }
