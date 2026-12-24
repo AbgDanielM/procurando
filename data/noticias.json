@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "El acreedor que no existe: Wilfredo Yáñez González y la importancia de pensar por cuenta propia",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/el-acreedor-que-no-existe-wilfredo-yanez-gonzalez-y-la-importancia-de-pensar-por-cuenta-propia",
+   "fecha": "2026-12-23",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Fel-acreedor-que-no-existe-wilfredo-yanez-gonzalez-y-la-importancia-de-pensar-por-cuenta-propia-dBnSCTvxzQTlodUiHERe97Lfvi4ar6.jpg"
+  },
+  {
+   "titulo": "Contraloría admite control de asistencia alternativo en zonas aisladas",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-admite-control-de-asistencia-alternativo-en-zonas-aisladas",
+   "fecha": "2026-12-23",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5d8e6bce-1798064098792-OGewK13JGtwwPyc3QQetYKOnGdcce6.jpg"
+  },
+  {
    "titulo": "Falló la electricidad en Los Bronces y el río Mapocho entró en crisis: la cronología, paso a paso",
    "enlace": "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso",
    "fecha": "2026-12-23",
@@ -51,7 +63,7 @@
   },
   {
    "titulo": "CDE demanda a Anglo American por daño ambiental y exige reparar los ecosistemas afectados por derrames de Los Bronces",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
    "fecha": "2026-12-23",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por-joEB4hjMKFKPmkOKLhbmQS6m8xd6S0.jpg"
   },
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tedh-evalua-si-la-falta-de-fondos-justifica-incumplir-sentencias",
    "fecha": "2026-12-23",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fb44cb6d-1798035752144-ahqaN5xq3A6YTRuHMS0qEDc0phsnpr.jpg"
-  },
-  {
-   "titulo": "Proponen que mineras de altura informen sobre cambio climático",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-que-mineras-de-altura-informen-sobre-cambio-climatico",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-091049de-1798035353398-fxAWXkUlpP6KhW3y0iDqIMuZIhtZjK.jpg"
-  },
-  {
-   "titulo": "Kenia se prepara para asumir exigencias en la Corte Penal Internacional",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/kenia-se-prepara-para-asumir-exigencias-en-la-corte-penal-internacional",
-   "fecha": "2026-12-23",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-48b7ee04-1798034808998-qd6FLczNUeBu9aR9jprjx0PfnIZvMA.jpg"
   }
  ]
 }
