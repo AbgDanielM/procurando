@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Publicidad en Google Ads con marca ajena confunde al consumidor y constituye infracción a la propiedad industrial",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/publicidad-en-google-ads-con-marca-ajena-confunde-al-consumidor-y-constituye-infraccion-a-la",
+   "fecha": "2026-12-25",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-37bab6be-1798214416145-0DFptG3BAvEoITPECAY5YmOqSptNc2.jpg"
+  },
+  {
+   "titulo": "Estado, nación y pueblo",
+   "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/estado-nacion-y-pueblo",
+   "fecha": "2026-12-25",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcartas%2Festado-nacion-y-pueblo-iVbnaQfSaU1dxbAblJVhnca8yRqUYl.jpg"
+  },
+  {
    "titulo": "Corte ordena reincorporar a estudiante de Medicina con trastorno del espectro autista eliminado por reprobación",
    "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-ordena-reincorporar-a-estudiante-de-medicina-con-trastorno-del-espectro-autista-eliminado-por",
    "fecha": "2026-12-25",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/tribunal-de-santiago-condena-por-robos-en-vitacura-y-sanciona-porte-ilegal-de-arma-pese-a-falta-de",
    "fecha": "2026-12-25",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bfc6c454-1798147850116-OVUxpXyYKTN8RuLhWZIFc30f9W69LE.jpg"
-  },
-  {
-   "titulo": "Tribunal argentino rechaza solicitud de un hombre que pretendía anular el reconocimiento de su hijo treinta años después",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-argentino-rechaza-solicitud-de-un-hombre-que-pretendia-anular-el-reconocimiento-de-su-hijo-2",
-   "fecha": "2026-12-25",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-argentino-rechaza-solicitud-de-un-hombre-que-pretendia-anular-el-reconocimiento-de-su-hijo-2-0sMbzfxDTPe4TlYcj2WrzfJSmSeS57.jpg"
-  },
-  {
-   "titulo": "Presidio de 20 años y ADN obligatorio para autor de femicidio de su exconviviente en la vía pública",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/presidio-de-20-anos-y-adn-obligatorio-para-autor-de-femicidio-de-su-exconviviente-en-la-via-publica",
-   "fecha": "2026-12-25",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-e833c258-1798147988182-gfFRDdx8FVKW9B7ayR6UdzE9gZ26m6.jpg"
   }
  ]
 }
