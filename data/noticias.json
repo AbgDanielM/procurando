@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Segundo Tribunal Ambiental decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+   "enlace": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsegundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los-MUIFEcaeL80qLMvRiEb0wtN6aHbrSl.jpg"
+  },
+  {
+   "titulo": "Tribunal de Países Bajos prohíbe a Meta vender lentes inteligentes por riesgos a la privacidad",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-de-paises-bajos-prohibe-a-meta-vender-lentes-inteligentes-por-riesgos-a-la-privacidad",
+   "fecha": "2026-12-24",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-de-paises-bajos-prohibe-a-meta-vender-lentes-inteligentes-por-riesgos-a-la-privacidad-yBdMr7VX1NfENdYIAs5uUlPEmjGowJ.jpg"
+  },
+  {
    "titulo": "Los Bronces y Anglo American: cronología de la crisis del río Mapocho",
    "enlace": "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso",
    "fecha": "2026-12-24",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-santiago-confirma-condena-a-municipalidad-de-quilicura-por-despedir-a-trabajador-debido-a",
    "fecha": "2026-12-24",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-de-santiago-confirma-condena-a-municipalidad-de-quilicura-por-despedir-a-trabajador-debido-a-z48VfjvJ4Ko3SpOXuV3TU5zfbtmsRE.jpg"
-  },
-  {
-   "titulo": "Tribunal Supremo de España confirma condena a Luis Rubiales por besar sin consentimiento a Jennifer Hermoso",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-supremo-de-espana-confirma-condena-a-luis-rubiales-por-besar-sin-consentimiento-a-jennifer",
-   "fecha": "2026-12-24",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-supremo-de-espana-confirma-condena-a-luis-rubiales-por-besar-sin-consentimiento-a-jennifer-3e3SjkIDc5RF3HknynKy8EZkBeG0eF.jpg"
-  },
-  {
-   "titulo": "Corte Suprema ordena indagar enfermedad de condenado de 82 años antes de ingresarlo a un recinto penitenciario",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-ordena-indagar-enfermedad-de-condenado-de-82-anos-antes-de-ingresarlo-a-un-recinto",
-   "fecha": "2026-12-24",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-5867bf15-1798079700764-GM33RCb9DacmCbzSyYmfq5bQp5SwNV.jpg"
   }
  ]
 }
