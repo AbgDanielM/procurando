@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Abogado chileno Renato Pezoa Huerta es designado miembro del Panel de Árbitros de centro internacional de arbitraje de San Marino",
+   "enlace": "https://www.diarioconstitucional.cl/firma-legal/abogado-chileno-renato-pezoa-huerta-es-designado-miembro-del-panel-de-arbitros-de-centro",
+   "fecha": "2026-12-26",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fabogado-chileno-renato-pezoa-huerta-es-designado-miembro-del-panel-de-arbitros-de-centro-aoPiARLsjjrZ3TpEqJVMsECeXffdh9.jpg"
+  },
+  {
    "titulo": "Nueva ley sanciona con penas de cárcel el ingreso ilícito de enfermedades animales y plagas vegetales a Chile",
    "enlace": "https://www.diarioconstitucional.cl/legislativo/nueva-ley-sanciona-con-penas-de-carcel-el-ingreso-ilicito-de-enfermedades-animales-y-plagas",
    "fecha": "2026-12-26",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/constructora-pierde-reclamo-contra-multa-laboral-al-presentar-su-accion-fuera-de-plazo-resuelve",
    "fecha": "2026-12-26",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-0060b086-1798250756233-1ryijgl5awf3fTh4pm1nagLVdxaV8Y.jpg"
-  },
-  {
-   "titulo": "Proponen retiro de fondos previsionales para cesantes de largo plazo",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/proponen-retiro-de-fondos-previsionales-para-cesantes-de-largo-plazo",
-   "fecha": "2026-12-26",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-24293b21-1798255436816-McXPAlHKzvUy0JA5glRYWFw5eQDb4l.jpg"
   }
  ]
 }
