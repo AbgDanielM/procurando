@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Ciudadana ecuatoriana no logró frenar su expulsión de Chile tras condena por tráfico de drogas",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/ciudadana-ecuatoriana-no-logro-frenar-su-expulsion-de-chile-tras-condena-por-trafico-de-drogas",
+   "fecha": "2026-12-27",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-22c88ea1-1798338866024-YlRbI0X7WGnWHeL8YBIpc4S2z9mLM4.jpg"
+  },
+  {
    "titulo": "SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
    "enlace": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos",
    "fecha": "2026-12-27",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/corte-de-santiago-rechaza-nulidad-de-empresa-de-seguridad-condenada-a-pagar-indemnizaciones-por",
    "fecha": "2026-12-26",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c55666a5-1798248959898-oLroXBu0o1CP5OoIaOpIkkqtqL8939.jpg"
-  },
-  {
-   "titulo": "Restaurante deberá pagar más de $5,6 millones a la SCD por derechos musicales pese a alegar cierre por pandemia",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/restaurante-debera-pagar-mas-de-56-millones-a-la-scd-por-derechos-musicales-pese-a-alegar-cierre-por",
-   "fecha": "2026-12-26",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-1dfc1e02-1798249357588-nXkI9TVVhffUS2PycAbwFceiUPkoob.jpg"
   }
  ]
 }
