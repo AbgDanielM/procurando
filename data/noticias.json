@@ -2,6 +2,18 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "TV Más deberá pagar multa de 20 UTM por expresiones denigrantes de panelista contra figura del espectáculo",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/tv-mas-debera-pagar-multa-de-20-utm-por-expresiones-denigrantes-de-panelista-contra-figura-del",
+   "fecha": "2026-12-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bf68ccf5-1798588158237-Njz0fPn6L2kfBr6WMRlRju5yxO1HRu.webp"
+  },
+  {
+   "titulo": "La pausa necesaria: El examen de conciencia en el derecho",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/la-pausa-necesaria-el-examen-de-conciencia-en-el-derecho",
+   "fecha": "2026-12-29",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-pausa-necesaria-el-examen-de-conciencia-en-el-derecho-7EsdnN5My5lXrXxd0BH5IfX9qK3Caa.jpg"
+  },
+  {
    "titulo": "Corte Suprema mantiene rechazo de marca ALAMOCHILE por su semejanza con registro de arriendo de vehículos",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-rechazo-de-marca-alamochile-por-su-semejanza-con-registro-de-arriendo-de",
    "fecha": "2026-12-29",
@@ -60,18 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/judicial/hombre-recibe-10-anos-y-un-dia-de-presidio-por-matar-a-su-hermano-durante-una-reunion-familiar",
    "fecha": "2026-12-29",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-75adeadc-1798557231751-JVqxKJ1cSmKXaPu7Xvqtfd04X0IUBh.jpg"
-  },
-  {
-   "titulo": "Dos disparos separados por ocho segundos no acreditaron alevosía en homicidio cometido en Lampa",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/dos-disparos-separados-por-ocho-segundos-no-acreditaron-alevosia-en-homicidio-cometido-en-lampa",
-   "fecha": "2026-12-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-fde19b22-1798557032385-PLlKwUFL8RTkMnT1A0H1un9Q9AxYX9.jpg"
-  },
-  {
-   "titulo": "Acusado deberá seguir en prisión preventiva pese a demora en su juicio por tráfico de drogas en Talca",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/acusado-debera-seguir-en-prision-preventiva-pese-a-demora-en-su-juicio-por-trafico-de-drogas-en",
-   "fecha": "2026-12-29",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-de43eccf-1798556813563-tMibCwic11IcOWyJlat0D1BIbuXvSN.jpg"
   }
  ]
 }
