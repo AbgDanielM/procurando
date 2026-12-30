@@ -2,6 +2,42 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "¿Hasta dónde llega la responsabilidad de los municipios frente a violencia escolar?",
+   "enlace": "https://www.diarioconstitucional.cl/videos/hasta-donde-llega-la-responsabilidad-de-los-municipios-frente-a-violencia-escolar",
+   "fecha": "2026-12-30",
+   "imagen": ""
+  },
+  {
+   "titulo": "Trabajadora despedida conserva compensación por fuero pero no se ordena su reincorporación",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/trabajadora-despedida-conserva-compensacion-por-fuero-pero-no-se-ordena-su-reincorporacion",
+   "fecha": "2026-12-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-dbad5ba7-1798650932697-tgoZKPjzNWKD6CAhj2iZva3QCHFUO5.jpg"
+  },
+  {
+   "titulo": "Entel evita demolición de antenas en Providencia tras reclamo contra orden de la municipalidad",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/entel-evita-demolicion-de-antenas-en-providencia-tras-reclamo-contra-orden-de-la-municipalidad",
+   "fecha": "2026-12-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-8e461f3f-1798650819603-PKMB3bPfHMXWKBPopUsvbz2oHzrGbr.jpg"
+  },
+  {
+   "titulo": "Trabajador no logró cobrar a Seremi por despido: tribunal consideró que presentó su demanda fuera de plazo",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/trabajador-no-logro-cobrar-a-seremi-por-despido-tribunal-considero-que-presento-su-demanda-fuera-de",
+   "fecha": "2026-12-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-ce286076-1798650711829-o0rch7PkQo1fTcjkWQSPkpZF9A1wYe.jpg"
+  },
+  {
+   "titulo": "Corte Suprema mantiene condena de 15 años y un día por homicidio y pago de $10 millones a madre de víctima",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-condena-de-15-anos-y-un-dia-por-homicidio-y-pago-de-10-millones-a-madre-de",
+   "fecha": "2026-12-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-576f159c-1798650611692-4wk2ahygynidrJikGJEfA3kPDvv3Vy.jpg"
+  },
+  {
+   "titulo": "Tesorería deberá entregar registro de pronunciamientos jurídicos tras reclamar contra acceso a información",
+   "enlace": "https://www.diarioconstitucional.cl/ley-de-transparencia/tesoreria-debera-entregar-registro-de-pronunciamientos-juridicos-tras-reclamar-contra-acceso-a",
+   "fecha": "2026-12-30",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-94130977-1798650428032-Vf6d0XMrqkNcnDcZmQk56zIjZE5T64.jpg"
+  },
+  {
    "titulo": "Corte Suprema ordena al Fisco pagar $60 millones a víctima de prisión política y torturas ocurridas en 1974",
    "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-ordena-al-fisco-pagar-60-millones-a-victima-de-prision-politica-y-torturas-ocurridas",
    "fecha": "2026-12-30",
@@ -36,42 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/cabo-de-carabineros-recurre-al-tribunal-constitucional-para-evitar-que-investigacion-por-vejaciones",
    "fecha": "2026-12-30",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcabo-de-carabineros-recurre-al-tribunal-constitucional-para-evitar-que-investigacion-por-vejaciones-BiBa2Ttjkf0pXwbeHr5rmS8Yrdv1BQ.jpg"
-  },
-  {
-   "titulo": "Corte Suprema valida el uso del reconocimiento facial para desbloquear celulares incautados en investigaciones penales",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-valida-el-uso-del-reconocimiento-facial-para-desbloquear-celulares-incautados-en",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-valida-el-uso-del-reconocimiento-facial-para-desbloquear-celulares-incautados-en-v7tcKloG67UA81spovcGJzExO7vfBY.jpg"
-  },
-  {
-   "titulo": "Corte confirma multa de 100 UTM a Municipalidad de Santiago por incumplir protocolos de seguridad en el Instituto Nacional",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-confirma-multa-de-100-utm-a-municipalidad-de-santiago-por-incumplir-protocolos-de-seguridad-en",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-confirma-multa-de-100-utm-a-municipalidad-de-santiago-por-incumplir-protocolos-de-seguridad-en-4ZYlkefc0rLyRTjrMgJYZAXcj6Cy0b.jpg"
-  },
-  {
-   "titulo": "Corte condena a multitienda a pagar más de $2 millones a consumidora por no devolver dinero de refrigerador defectuoso",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-condena-a-multitienda-a-pagar-mas-de-2-millones-a-consumidora-por-no-devolver-dinero-de",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-condena-a-multitienda-a-pagar-mas-de-2-millones-a-consumidora-por-no-devolver-dinero-de-ko2yAiZH1rhrOuQAJ1JBET5sMRa4Az.jpg"
-  },
-  {
-   "titulo": "Tribunal de EE.UU. declara ilegal envío de migrantes a base naval de Guantánamo",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/tribunal-de-eeuu-declara-ilegal-envio-de-migrantes-a-base-naval-de-guantanamo",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-de-eeuu-declara-ilegal-envio-de-migrantes-a-base-naval-de-guantanamo-zZ52o1K9gub1EqwOUA63kSpMNrvJVc.jpeg"
-  },
-  {
-   "titulo": "Corte Suprema rechaza reivindicación de ocho hectáreas por falta de individualización precisa del terreno",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-reivindicacion-de-ocho-hectareas-por-falta-de-individualizacion-precisa-del",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-rechaza-reivindicacion-de-ocho-hectareas-por-falta-de-individualizacion-precisa-del-lV9IoSPFLbbsHVMdvYmCGdx0iEhNcs.jpg"
-  },
-  {
-   "titulo": "Conflictos por asignación de estacionamientos en condominios deben ser resueltos por juzgados de policía local dictamina la Contraloría",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/conflictos-por-asignacion-de-estacionamientos-en-condominios-deben-ser-resueltos-por-juzgados-de",
-   "fecha": "2026-12-30",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fconflictos-por-asignacion-de-estacionamientos-en-condominios-deben-ser-resueltos-por-juzgados-de-cOOuMSL2IxIPDuQgkpSOWz5OZXkN6G.jpg"
   }
  ]
 }
