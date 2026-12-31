@@ -2,6 +2,66 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Contraloría no da curso a decreto para la explotación de litio en el Salar de Ollagüe por falta de justificación del trato directo y menor retribución al Estado",
+   "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-no-da-curso-a-decreto-para-la-explotacion-de-litio-en-el-salar-de-ollague-por-falta-de",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-3444f35c-1798734906578-EC8FL8KDY2b0Qsvh5zIbZmiLSSY0vo.jpg"
+  },
+  {
+   "titulo": "Carolina Carreño: Protección constitucional del medioambiente en Chile, ¿hasta dónde llega y cuáles son sus límites?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/carolina-carreno-proteccion-constitucional-del-medioambiente-en-chile-hasta-donde-llega-y-cuales-son",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fcarolina-carreno-proteccion-constitucional-del-medioambiente-en-chile-hasta-donde-llega-y-cuales-son-3KGDotTtBgQ2DjOv4LBArQ97Q53ZAJ.jpg"
+  },
+  {
+   "titulo": "Hombre que robó audífono a víctima tras golpearla en la cabeza deberá cumplir dos penas de cárcel efectiva",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/hombre-que-robo-audifono-a-victima-tras-golpearla-en-la-cabeza-debera-cumplir-dos-penas-de-carcel",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-16604f67-1798688082835-AxdQAsmRQvrPTrbNUvc9X5VVfdKQox.jpg"
+  },
+  {
+   "titulo": "Trabajadora no logra revertir rechazo de demanda contra Servicio de Salud de Osorno por enfermedad laboral",
+   "enlace": "https://www.diarioconstitucional.cl/laboral/trabajadora-no-logra-revertir-rechazo-de-demanda-contra-servicio-de-salud-de-osorno-por-enfermedad",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-bc74cc6c-1798688282002-qnlm1pRLLd397vLzf1I9IZLC4A4xAQ.jpg"
+  },
+  {
+   "titulo": "Redes sociales y menores: una cuestión pendiente",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/redes-sociales-y-menores-una-cuestion-pendiente-2",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fredes-sociales-y-menores-una-cuestion-pendiente-2-r7FLz60X813s3aOm9fSbDqLIV0JfLA.jpg"
+  },
+  {
+   "titulo": "Propietaria no logra paralizar por protección obras en inmueble vecino que se ejecutan desde 2024",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/propietaria-no-logra-paralizar-por-proteccion-obras-en-inmueble-vecino-que-se-ejecutan-desde-2024",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-dedcde84-1798687817353-KlBvus1Cp2gzx6N7oawc7B4ntfcPs7.jpg"
+  },
+  {
+   "titulo": "Tribunal Constitucional avala normas del Código Sanitario que regulan la imposición de multas por infracciones de higiene y seguridad laboral",
+   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-normas-del-codigo-sanitario-que-regulan-la-imposicion-de-multas-por",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-normas-del-codigo-sanitario-que-regulan-la-imposicion-de-multas-por-0WStnbJR3EPqQg7zMgwzTIADOnQvMe.jpg"
+  },
+  {
+   "titulo": "Anteojos inteligentes bajo escrutinio por los riesgos que representan para la protección de datos personales",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/anteojos-inteligentes-bajo-escrutinio-por-los-riesgos-que-representan-para-la-proteccion-de-datos",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fanteojos-inteligentes-bajo-escrutinio-por-los-riesgos-que-representan-para-la-proteccion-de-datos-ACIVolSL0m3pfcKSlv4CHjp4bE7IzK.jpg"
+  },
+  {
+   "titulo": "Corte Suprema descarta obligar a CGE a repactar deuda eléctrica de mujer en situación de vulnerabilidad",
+   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-descarta-obligar-a-cge-a-repactar-deuda-electrica-de-mujer-en-situacion-de",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-obligar-a-cge-a-repactar-deuda-electrica-de-mujer-en-situacion-de-Zjnk6RQvjAdAP6m062PjN3OdgZhgYZ.jpg"
+  },
+  {
+   "titulo": "Corte Suprema avala cancelación de ceremonia de licenciatura escolar tras agresión a inspector general",
+   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-avala-cancelacion-de-ceremonia-de-licenciatura-escolar-tras-agresion-a-inspector",
+   "fecha": "2026-12-31",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-cancelacion-de-ceremonia-de-licenciatura-escolar-tras-agresion-a-inspector-IEdPu5WwtqHgYiYjHdDtGQJXZjGB8W.jpg"
+  },
+  {
    "titulo": "Contraloría ordena sumario por contratación de banquetería financiada por el Presidente Kast para actividad oficial en La Moneda",
    "enlace": "https://www.diarioconstitucional.cl/contraloria/contraloria-ordena-sumario-por-contratacion-de-banqueteria-financiada-por-el-presidente-kast-para",
    "fecha": "2026-12-31",
@@ -12,66 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/corte-constitucional-de-italia-valida-aumento-de-pena-minima-por-agresion-a-policias",
    "fecha": "2026-12-31",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-constitucional-de-italia-valida-aumento-de-pena-minima-por-agresion-a-policias-UhlJyrgkoxZ5PqDk1FxA0lPHii9JSm.jpeg"
-  },
-  {
-   "titulo": "Alcaldesa de Tortel puede ser sancionada durante su mandato por infracciones cometidas como funcionaria municipal dictamina Contraloría",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/alcaldesa-de-tortel-puede-ser-sancionada-durante-su-mandato-por-infracciones-cometidas-como",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Falcaldesa-de-tortel-puede-ser-sancionada-durante-su-mandato-por-infracciones-cometidas-como-COrh5eM7ZoN6U1OGIVe9iEaO8vN1sZ.jpg"
-  },
-  {
-   "titulo": "Corte Suprema avala remoción de jefe regional de la SMA y rebaja de su grado por pérdida de confianza",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-remocion-de-jefe-regional-de-la-sma-y-rebaja-de-su-grado-por-perdida-de",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-avala-remocion-de-jefe-regional-de-la-sma-y-rebaja-de-su-grado-por-perdida-de-DSMuYENoCxttSGfaUl9Fhzym3A9qhw.jpg"
-  },
-  {
-   "titulo": "Justicia peruana invalida exención de responsabilidad penal por daño ambiental para pequeña minería",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-peruana-invalida-exencion-de-responsabilidad-penal-por-dano-ambiental-para-pequena-mineria",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-peruana-invalida-exencion-de-responsabilidad-penal-por-dano-ambiental-para-pequena-mineria-9gQcSZofR53fuQwapSeq2aZVmcwrET.jpeg"
-  },
-  {
-   "titulo": "Sanción de la ANFP a hincha de Universidad de Chile por hechos de violencia en el Estadio Sausalito se declara ilegal por Corte de Valparaíso",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/sancion-de-la-anfp-a-hincha-de-universidad-de-chile-por-hechos-de-violencia-en-el-estadio-sausalito",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fsancion-de-la-anfp-a-hincha-de-universidad-de-chile-por-hechos-de-violencia-en-el-estadio-sausalito-cBbBZSK3Nw6N8bDw5phUivz9HghOdg.jpg"
-  },
-  {
-   "titulo": "Corte Suprema descarta culpa grave de clienta que entregó coordenadas a falso ejecutivo bancario",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-descarta-culpa-grave-de-clienta-que-entrego-coordenadas-a-falso-ejecutivo-bancario",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-suprema-descarta-culpa-grave-de-clienta-que-entrego-coordenadas-a-falso-ejecutivo-bancario-BortCNqIpMB9VjVk3u95iu8hbsopSO.jpg"
-  },
-  {
-   "titulo": "Corte rechaza protección de seis funcionarios del INJUV desvinculados por ajuste presupuestario",
-   "enlace": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-rechaza-proteccion-de-seis-funcionarios-del-injuv-desvinculados-por-ajuste-presupuestario",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fcorte-rechaza-proteccion-de-seis-funcionarios-del-injuv-desvinculados-por-ajuste-presupuestario-R3WN6YMAASCag9MtetL81EouQvmo2u.jpg"
-  },
-  {
-   "titulo": "Impugnan ante el Tribunal Constitucional norma que impide recurrir contra la calificación de garantías para participar en remates judiciales",
-   "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/impugnan-ante-el-tribunal-constitucional-norma-que-impide-recurrir-contra-la-calificacion-de",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fimpugnan-ante-el-tribunal-constitucional-norma-que-impide-recurrir-contra-la-calificacion-de-ea4ENNjjfmYSoNnWeYf7t2M2ZuclF5.jpg"
-  },
-  {
-   "titulo": "No existe incompatibilidad entre prestar servicios a honorarios en el Gobierno y ejercer el cargo de concejal dictamina Contraloría",
-   "enlace": "https://www.diarioconstitucional.cl/contraloria/no-existe-incompatibilidad-entre-prestar-servicios-a-honorarios-en-el-gobierno-y-ejercer-el-cargo-de",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fno-existe-incompatibilidad-entre-prestar-servicios-a-honorarios-en-el-gobierno-y-ejercer-el-cargo-de-xbfgON7YQPqCgXwDxluYXH1xYQArKG.jpg"
-  },
-  {
-   "titulo": "¿Hasta dónde llega la libertad de expresión de los jueces y cuándo puede justificar su recusación?",
-   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/hasta-donde-llega-la-libertad-de-expresion-de-los-jueces-y-cuando-puede-justificar-su-recusacion",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fhasta-donde-llega-la-libertad-de-expresion-de-los-jueces-y-cuando-puede-justificar-su-recusacion-PLOp2SpoifvFvxeBfdt85TJmOuCIwX.jpg"
-  },
-  {
-   "titulo": "La inteligencia artificial y el derecho a ser juzgado por un ser humano",
-   "enlace": "https://www.diarioconstitucional.cl/opinion/la-inteligencia-artificial-y-el-derecho-a-ser-juzgado-por-un-ser-humano",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fla-inteligencia-artificial-y-el-derecho-a-ser-juzgado-por-un-ser-humano-do4cJYTqqklLKwKo42gDVIjdXoZCRp.jpg"
   }
  ]
 }
