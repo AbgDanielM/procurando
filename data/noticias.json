@@ -2,6 +2,24 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Libros de derecho en Chile: qué leer en cada materia",
+   "enlace": "https://www.diarioconstitucional.cl/asuntos-de-interes-publico/libros-de-derecho-en-chile-que-leer-en-cada-materia",
+   "fecha": "2027-01-01",
+   "imagen": ""
+  },
+  {
+   "titulo": "Las Madres de Cabo Frío: impunidad, violencia institucional y responsabilidad internacional del Estado brasileño",
+   "enlace": "https://www.diarioconstitucional.cl/opinion/las-madres-de-cabo-frio-impunidad-violencia-institucional-y-responsabilidad-internacional-del-estado",
+   "fecha": "2027-01-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Flas-madres-de-cabo-frio-impunidad-violencia-institucional-y-responsabilidad-internacional-del-estado-DdNCDMMQ8XxfuQZtRs2lVhlj3AXsI6.jpg"
+  },
+  {
+   "titulo": "Andrea Harlen Pérez: ¿Qué falta en Chile para aplicar la nueva ley de protección de datos personales?",
+   "enlace": "https://www.diarioconstitucional.cl/entrevistas/andrea-harlen-perez-que-falta-en-chile-para-aplicar-la-nueva-ley-de-proteccion-de-datos-personales",
+   "fecha": "2027-01-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fentrevistas%2Fandrea-harlen-perez-que-falta-en-chile-para-aplicar-la-nueva-ley-de-proteccion-de-datos-personales-2wrPwexlfa1Wv7HQNEZbROoWqg7oLF.jpg"
+  },
+  {
    "titulo": "La inteligencia artificial no tiene competencia constitucional: cuando el Estado delega decisiones en agentes de IA",
    "enlace": "https://www.diarioconstitucional.cl/cartas-al-director/la-inteligencia-artificial-no-tiene-competencia-constitucional-cuando-el-estado-delega-decisiones-en",
    "fecha": "2027-01-01",
@@ -54,24 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/laboral/afp-cuprum-no-podra-cobrar-recargos-por-cotizaciones-pagadas-tras-rechazo-de-recurso-ante-la-corte",
    "fecha": "2027-01-01",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-eedb7bcf-1798751978512-brkmJfd3B95Gbn03eBPyvIDKMbYy71.jpg"
-  },
-  {
-   "titulo": "Juez de EE.UU. desestima solicitud de Google, Meta y TikTok para bloquear normativa californiana sobre redes sociales",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/juez-de-eeuu-desestima-solicitud-de-google-meta-y-tiktok-para-bloquear-normativa-californiana-sobre",
-   "fecha": "2027-01-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjuez-de-eeuu-desestima-solicitud-de-google-meta-y-tiktok-para-bloquear-normativa-californiana-sobre-ehELI3rLFa95G4yAAvxSKfSehsGaKx.jpg"
-  },
-  {
-   "titulo": "Corte Suprema mantiene rechazo de demandas para recuperar predio en Calbuco ocupado con títulos inscritos",
-   "enlace": "https://www.diarioconstitucional.cl/judicial/corte-suprema-mantiene-rechazo-de-demandas-para-recuperar-predio-en-calbuco-ocupado-con-titulos",
-   "fecha": "2027-01-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-c3f5991d-1798752281442-PkhCrPybmaFD1WhIA17WKemj4I8Od0.jpg"
-  },
-  {
-   "titulo": "Corte Suprema advierte riesgos en notificaciones electrónicas de proyecto para agilizar la justicia civil",
-   "enlace": "https://www.diarioconstitucional.cl/legislativo/corte-suprema-advierte-riesgos-en-notificaciones-electronicas-de-proyecto-para-agilizar-la-justicia",
-   "fecha": "2027-01-01",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fimages%2F2026-12%2Fpropia-da9e7a96-1798753081384-5vd9eBDmojy7fYKRwXsIKATOcEgPFi.jpg"
   }
  ]
 }
