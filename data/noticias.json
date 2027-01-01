@@ -2,6 +2,12 @@
  "fuente": "Diario Constitucional",
  "noticias": [
   {
+   "titulo": "Justicia francesa valida presunción irrefutable de exposición a ensayos nucleares y avala indemnizaciones para víctimas",
+   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-francesa-valida-presuncion-irrefutable-de-exposicion-a-ensayos-nucleares-y-avala",
+   "fecha": "2027-01-01",
+   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fjusticia-francesa-valida-presuncion-irrefutable-de-exposicion-a-ensayos-nucleares-y-avala-1cmENrxWH55nbSzAITo1sBlvM87pg8.jpg"
+  },
+  {
    "titulo": "Crédito por pensiones de alimentos tiene preferencia sobre acreedor prendario hasta el límite de 120 UF si los demás bienes del deudor son insuficientes",
    "enlace": "https://www.diarioconstitucional.cl/judicial/credito-por-pensiones-de-alimentos-tiene-preferencia-sobre-acreedor-prendario-hasta-el-limite-de-120",
    "fecha": "2026-12-31",
@@ -66,12 +72,6 @@
    "enlace": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-avala-normas-del-codigo-sanitario-que-regulan-la-imposicion-de-multas-por",
    "fecha": "2026-12-31",
    "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Ftribunal-constitucional-avala-normas-del-codigo-sanitario-que-regulan-la-imposicion-de-multas-por-0WStnbJR3EPqQg7zMgwzTIADOnQvMe.jpg"
-  },
-  {
-   "titulo": "Anteojos inteligentes bajo escrutinio por los riesgos que representan para la protección de datos personales",
-   "enlace": "https://www.diarioconstitucional.cl/actualidad-internacional/anteojos-inteligentes-bajo-escrutinio-por-los-riesgos-que-representan-para-la-proteccion-de-datos",
-   "fecha": "2026-12-31",
-   "imagen": "https://www.diarioconstitucional.cl/api/og-foto?u=https%3A%2F%2Fzytk3mcoaiv9yvqy.public.blob.vercel-storage.com%2Fcolumnas%2Fanteojos-inteligentes-bajo-escrutinio-por-los-riesgos-que-representan-para-la-proteccion-de-datos-ACIVolSL0m3pfcKSlv4CHjp4bE7IzK.jpg"
   }
  ]
 }
